@@ -253,8 +253,8 @@ export function ServicesContent() {
                       <span className="text-sm text-muted-foreground line-through mr-2">660K</span>
                     </div>
                     <div className="text-center mb-4">
-                      <span className="text-3xl font-bold">499K</span>
-                      <p className="text-sm text-primary font-medium italic">Hemat 161k</p>
+                      <span className="text-3xl font-bold">549K</span>
+                      <p className="text-sm text-primary font-medium italic">Hemat 111k</p>
                     </div>
                     <ul className="space-y-2 mb-6">
                       <li className="flex items-start">
@@ -275,7 +275,7 @@ export function ServicesContent() {
                       </li>
                     </ul>
                     <Button className="w-full" asChild>
-                      <Link href="https://wa.me/62895808860080?text=Halo%20Aditya%2C%20saya%20tertarik%20untuk%20pesan%20Paket%20Lite%20(Rp%20499K).%20Bisa%20bantu%20informasi%20lebih%20lanjut%3F" target="_blank">Hubungi via WhatsApp</Link>
+                      <Link href="https://wa.me/62895808860080?text=Halo%20Aditya%2C%20saya%20tertarik%20untuk%20pesan%20Paket%20Lite%20(Rp%20549K).%20Bisa%20bantu%20informasi%20lebih%20lanjut%3F" target="_blank">Hubungi via WhatsApp</Link>
                     </Button>
                   </CardContent>
                 </Card>
@@ -290,8 +290,8 @@ export function ServicesContent() {
                       <span className="text-sm text-muted-foreground line-through mr-2">1.160K</span>
                     </div>
                     <div className="text-center mb-4">
-                      <span className="text-3xl font-bold">699K</span>
-                      <p className="text-sm text-primary font-medium italic">Hemat 461k</p>
+                      <span className="text-3xl font-bold">799K</span>
+                      <p className="text-sm text-primary font-medium italic">Hemat 361k</p>
                     </div>
                     <ul className="space-y-2 mb-6">
                       <li className="flex items-start">
@@ -320,7 +320,7 @@ export function ServicesContent() {
                       </li>
                     </ul>
                     <Button className="w-full" asChild>
-                      <Link href="https://wa.me/62895808860080?text=Halo%20Aditya%2C%20saya%20tertarik%20untuk%20pesan%20Paket%20Growth%20(Rp%20699K).%20Bisa%20bantu%20informasi%20lebih%20lanjut%3F" target="_blank">Hubungi via WhatsApp</Link>
+                      <Link href="https://wa.me/62895808860080?text=Halo%20Aditya%2C%20saya%20tertarik%20untuk%20pesan%20Paket%20Growth%20(Rp%20799K).%20Bisa%20bantu%20informasi%20lebih%20lanjut%3F" target="_blank">Hubungi via WhatsApp</Link>
                     </Button>
                   </CardContent>
                 </Card>
@@ -335,8 +335,8 @@ export function ServicesContent() {
                       <span className="text-sm text-muted-foreground line-through mr-2">1.840K</span>
                     </div>
                     <div className="text-center mb-4">
-                      <span className="text-3xl font-bold">999K</span>
-                      <p className="text-sm text-primary font-medium italic">Hemat 841k</p>
+                      <span className="text-3xl font-bold">1.099K</span>
+                      <p className="text-sm text-primary font-medium italic">Hemat 741k</p>
                     </div>
                     <ul className="space-y-2 mb-6">
                       <li className="flex items-start">
@@ -369,7 +369,7 @@ export function ServicesContent() {
                       </li>
                     </ul>
                     <Button className="w-full" asChild>
-                      <Link href="https://wa.me/62895808860080?text=Halo%20Aditya%2C%20saya%20tertarik%20untuk%20pesan%20Paket%20Premium%20(Rp%20999K).%20Bisa%20bantu%20informasi%20lebih%20lanjut%3F" target="_blank">Hubungi via WhatsApp</Link>
+                      <Link href="https://wa.me/62895808860080?text=Halo%20Aditya%2C%20saya%20tertarik%20untuk%20pesan%20Paket%20Premium%20(Rp%201.099K).%20Bisa%20bantu%20informasi%20lebih%20lanjut%3F" target="_blank">Hubungi via WhatsApp</Link>
                     </Button>
                   </CardContent>
                 </Card>
@@ -377,12 +377,51 @@ export function ServicesContent() {
             </ContentBlock>
 
             <ContentBlock title={t('speakingEngagement')}>
-              <div className="mb-6">
-                <p className="text-lg text-muted-foreground mb-2">
-                  {t('k_9cf5baf1')
-                  }
-                </p>
+              <div className="rounded-xl border bg-muted/30 p-6 sm:p-8 text-center space-y-4">
+                <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-primary/10 text-primary">
+                  <Mic className="h-6 w-6" aria-hidden="true" />
+                </div>
+                <div className="space-y-2 max-w-2xl mx-auto">
+                  <h3 className="text-xl font-semibold text-foreground">
+                    {t('language') === 'id'
+                      ? "Undang Sebagai Pembicara / Narasumber"
+                      : "Invite as a Speaker / Trainer"}
+                  </h3>
+                  <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
+                    {t('language') === 'id'
+                      ? "Rate pembicara untuk webinar, seminar, maupun workshop disesuaikan dengan format acara, durasi, dan kebutuhan materi. Hubungi saya langsung via WhatsApp untuk diskusi detail acara dan penawaran rate."
+                      : "Speaking rates for webinars, seminars, and workshops are tailored to your event format, duration, and topic needs. Contact me directly via WhatsApp to discuss your event details and request a rate."}
+                  </p>
+                </div>
+                <div className="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
+                  <Button size="lg" className="min-h-[44px] w-full sm:w-auto" asChild>
+                    <Link
+                      href="https://wa.me/62895808860080?text=Halo%20Aditya%2C%20saya%20tertarik%20untuk%20mengundang%20Anda%20sebagai%20pembicara.%20Boleh%20minta%20informasi%20rate%20dan%20ketersediaannya%3F"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      {t('language') === 'id'
+                        ? "Tanya Rate Pembicara via WhatsApp"
+                        : "Inquire Speaker Rate via WhatsApp"}
+                    </Link>
+                  </Button>
+                  <Button size="lg" variant="outline" className="min-h-[44px] w-full sm:w-auto" asChild>
+                    <Link href="/speaking">
+                      {t('language') === 'id' ? "Lihat Riwayat Event" : "View Past Events"}
+                    </Link>
+                  </Button>
+                </div>
               </div>
+
+              {/* Hidden temporarily — original Speaking Engagement packages preserved */}
+              {false && (
+                <>
+                  <div className="mb-6">
+                    <p className="text-lg text-muted-foreground mb-2">
+                      {t('k_9cf5baf1')
+                      }
+                    </p>
+                  </div>
 
               {/* WEBINAR PACKAGE */}
               <div className="mb-12">
@@ -865,6 +904,8 @@ export function ServicesContent() {
                   ))}
                 </div>
               </div>
+                </>
+              )}
             </ContentBlock>
 
             <ContentBlock title={t('workProcess')}>
