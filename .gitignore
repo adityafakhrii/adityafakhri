@@ -33,4 +33,5 @@ skills-lock.json
 .env
 .edgeone/*
 .tef_dist/*
-  
+
+.blogs
