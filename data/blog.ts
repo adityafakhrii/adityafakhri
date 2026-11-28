@@ -51,8 +51,8 @@ const blogs: Record<string, BlogPost> = {
         .ed-card-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem; padding-top: 0.5rem; }
         .ed-fit-text { font-size: 0.88rem; color: hsl(var(--muted-foreground)); margin: 0; }
         .ed-fit-text strong { color: hsl(var(--foreground)); }
-        .ed-ext-btn { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.45rem 0.95rem; border-radius: 0.6rem; border: 1px solid hsl(var(--border)); background: hsl(var(--background)); color: hsl(var(--foreground)) !important; font-size: 0.84rem; font-weight: 600; text-decoration: none !important; transition: all 0.15s ease; min-height: 38px; }
-        .ed-ext-btn:hover { background: hsl(var(--primary)); color: hsl(var(--primary-foreground)) !important; border-color: hsl(var(--primary)); }
+        .ed-ext-btn { display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.45rem 1rem; border-radius: 0.6rem; border: 1.5px solid hsl(var(--foreground)); background: hsl(var(--background)); color: hsl(var(--foreground)) !important; font-size: 0.84rem; font-weight: 700; text-decoration: none !important; transition: all 0.15s ease; min-height: 40px; }
+        .ed-ext-btn:hover { background: hsl(var(--foreground)); color: hsl(var(--background)) !important; border-color: hsl(var(--foreground)); }
         .ed-step-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: 1.5rem 0 2rem 0; }
         .ed-step-item { padding: 1.25rem; border-radius: 0.9rem; background: hsl(var(--card)); border: 1px solid hsl(var(--border)); }
         .ed-step-tag { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.75rem; font-weight: 700; color: hsl(var(--primary)); margin-bottom: 0.45rem; display: block; }
@@ -334,8 +334,8 @@ const blogs: Record<string, BlogPost> = {
         .stk-bullets { padding-left: 1.25rem; margin: 0 0 1rem 0; }
         .stk-bullets li { font-size: 0.95rem; line-height: 1.7; color: hsl(var(--foreground)) !important; margin-bottom: 0.4rem; }
         .stk-meta-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem; padding-top: 0.75rem; border-top: 1px solid hsl(var(--border)/0.6); font-size: 0.88rem; }
-        .stk-meta-link { display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.42rem 0.9rem; border-radius: 0.6rem; border: 1px solid hsl(var(--border)); background: hsl(var(--background)); color: hsl(var(--foreground)) !important; font-size: 0.82rem; font-weight: 600; text-decoration: none !important; transition: all 0.15s ease; min-height: 36px; }
-        .stk-meta-link:hover { background: hsl(var(--primary)); color: hsl(var(--primary-foreground)) !important; border-color: hsl(var(--primary)); }
+        .stk-meta-link { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.42rem 0.95rem; border-radius: 0.6rem; border: 1.5px solid hsl(var(--foreground)); background: hsl(var(--background)); color: hsl(var(--foreground)) !important; font-size: 0.82rem; font-weight: 700; text-decoration: none !important; transition: all 0.15s ease; min-height: 38px; }
+        .stk-meta-link:hover { background: hsl(var(--foreground)); color: hsl(var(--background)) !important; border-color: hsl(var(--foreground)); }
         .stk-dns-box { background: hsl(var(--muted)/0.6); border: 1px solid hsl(var(--border)); border-radius: 0.75rem; padding: 1.1rem 1.25rem; margin-top: 0.85rem; }
         .stk-dns-box h4 { font-size: 0.95rem; font-weight: 700; margin: 0 0 0.55rem 0 !important; color: hsl(var(--foreground)) !important; }
         .stk-dns-box ol { padding-left: 1.25rem; margin: 0; }
@@ -1277,16 +1277,16 @@ Ajarkan saya konsep [topik, misal: Laravel Queue &amp; Worker / React Server Com
         .rdm-res-section { margin-top: 1.25rem; padding: 1.1rem 1.2rem; border-radius: 0.85rem; background: hsl(var(--muted)/0.4); border: 1px solid hsl(var(--border)); }
         .rdm-res-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem; margin-bottom: 0.85rem; }
         .rdm-res-title { display: inline-flex; align-items: center; gap: 0.45rem; font-size: 0.8rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: hsl(var(--foreground)); margin: 0; }
-        .rdm-res-hint { font-size: 0.72rem; font-weight: 600; color: hsl(var(--primary)); background: hsl(var(--primary)/0.1); padding: 0.18rem 0.6rem; border-radius: 9999px; }
-        .rdm-res-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.65rem; }
-        .rdm-res-card { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; padding: 0.75rem 0.9rem; border-radius: 0.7rem; background: hsl(var(--background)); border: 1px solid hsl(var(--border)); text-decoration: none !important; transition: all 0.16s ease; min-width: 0; }
-        .rdm-res-card:hover { border-color: hsl(var(--primary)); background: hsl(var(--primary)/0.04); transform: translateY(-1px); box-shadow: 0 3px 10px rgba(0,0,0,0.04); }
+        .rdm-res-hint { font-size: 0.72rem; font-weight: 700; color: hsl(var(--foreground)); background: hsl(var(--background)); border: 1px solid hsl(var(--foreground)/0.25); padding: 0.2rem 0.65rem; border-radius: 9999px; }
+        .rdm-res-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.7rem; }
+        .rdm-res-card { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; padding: 0.8rem 0.95rem; border-radius: 0.7rem; background: hsl(var(--background)); border: 1.5px solid hsl(var(--foreground)/0.22); text-decoration: none !important; transition: all 0.16s ease; min-width: 0; }
+        .rdm-res-card:hover { border-color: hsl(var(--foreground)); background: hsl(var(--muted)/0.45); transform: translateY(-1px); box-shadow: 0 3px 10px rgba(0,0,0,0.06); }
         .rdm-res-info { min-width: 0; flex: 1; }
         .rdm-res-name { display: block; font-size: 0.88rem; font-weight: 700; color: hsl(var(--foreground)); line-height: 1.3; }
         .rdm-res-desc { display: block; font-size: 0.78rem; color: hsl(var(--muted-foreground)); line-height: 1.4; margin-top: 0.15rem; }
         .rdm-res-url { display: block; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.72rem; color: hsl(var(--primary)); margin-top: 0.25rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-        .rdm-res-arrow { display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 7px; background: hsl(var(--muted)); color: hsl(var(--foreground)); flex-shrink: 0; transition: all 0.16s ease; }
-        .rdm-res-card:hover .rdm-res-arrow { background: hsl(var(--primary)); color: hsl(var(--primary-foreground)); }
+        .rdm-res-arrow { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 8px; border: 1.5px solid hsl(var(--foreground)); background: hsl(var(--background)); color: hsl(var(--foreground)); flex-shrink: 0; transition: all 0.16s ease; }
+        .rdm-res-card:hover .rdm-res-arrow { background: hsl(var(--foreground)); color: hsl(var(--background)); border-color: hsl(var(--foreground)); }
         .rdm-formula-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin: 1.25rem 0 2rem 0; }
         .rdm-formula-card { padding: 1.2rem; border-radius: 0.9rem; background: hsl(var(--card)); border: 1px solid hsl(var(--border)); }
         .rdm-formula-card span { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.75rem; font-weight: 700; color: hsl(var(--primary)); display: block; margin-bottom: 0.35rem; }
