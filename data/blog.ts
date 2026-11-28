@@ -16,6 +16,1866 @@ export type BlogPost = {
 
 const blogs: Record<string, BlogPost> = {
 
+  "7-ai-tools-developer-2026": {
+    title: "7 AI Tools yang Wajib Dicoba Developer di 2026 (Lengkap dengan Link Resmi)",
+    excerpt: "Rekomendasi 7 AI tools paling kepake buat developer di 2026, mulai dari AI IDE, coding agent di terminal, technical research, debugging, code review PR, sampai deployment.",
+    content: `
+      <style>
+        .ed-hero { padding: 2rem 1.85rem; border-radius: 1.15rem; background: linear-gradient(135deg, hsl(var(--muted)) 0%, hsl(var(--card)) 100%); border: 1px solid hsl(var(--border)); margin-bottom: 2.25rem; box-sizing: border-box; max-width: 100%; }
+        .ed-badge { display: inline-flex; align-items: center; gap: 0.45rem; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; padding: 0.28rem 0.75rem; border-radius: 9999px; background: hsl(var(--primary)/0.1); color: hsl(var(--primary)); margin-bottom: 0.9rem; }
+        .ed-hero h2 { color: hsl(var(--foreground)) !important; font-size: 1.45rem; margin: 0 0 0.75rem 0 !important; font-weight: 800; letter-spacing: -0.02em; line-height: 1.35; }
+        .ed-hero p { color: hsl(var(--foreground)) !important; font-size: 1rem; line-height: 1.75; margin: 0 0 0.85rem 0; }
+        .ed-hero p:last-child { margin-bottom: 0; }
+        .ed-section-title { font-size: 1.35rem; font-weight: 800; margin: 2.75rem 0 1.25rem 0; color: hsl(var(--foreground)) !important; border-left: 4px solid hsl(var(--primary)); padding-left: 0.85rem; line-height: 1.25; }
+        .ed-table-wrap { width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 1.5rem 0 2.25rem 0; border-radius: 1rem; border: 1px solid hsl(var(--border)); background: hsl(var(--card)); box-sizing: border-box; }
+        .ed-table { min-width: 640px; width: 100%; border-collapse: collapse; font-size: 0.92rem; text-align: left; }
+        .ed-table thead { background: hsl(var(--muted)); }
+        .ed-table th { padding: 0.9rem 1.1rem; font-weight: 700; color: hsl(var(--foreground)) !important; border-bottom: 1px solid hsl(var(--border)); white-space: nowrap; }
+        .ed-table td { padding: 0.9rem 1.1rem; color: hsl(var(--foreground)) !important; border-bottom: 1px solid hsl(var(--border)); line-height: 1.6; vertical-align: top; }
+        .ed-table tr:last-child td { border-bottom: none; }
+        .ed-table a { color: hsl(var(--primary)); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+        .ed-card { padding: 1.65rem; border-radius: 1rem; background: hsl(var(--card)); border: 1px solid hsl(var(--border)); margin-bottom: 1.5rem; box-sizing: border-box; max-width: 100%; transition: border-color 0.2s ease; }
+        .ed-card:hover { border-color: hsl(var(--primary)/0.45); }
+        .ed-card-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem; margin-bottom: 0.9rem; padding-bottom: 0.85rem; border-bottom: 1px solid hsl(var(--border)/0.7); }
+        .ed-card-title-wrap { display: flex; align-items: center; gap: 0.75rem; }
+        .ed-num { display: inline-flex; align-items: center; justify-content: center; min-width: 34px; height: 34px; border-radius: 8px; background: hsl(var(--primary)); color: hsl(var(--primary-foreground)); font-size: 0.85rem; font-weight: 800; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; flex-shrink: 0; }
+        .ed-card-title { font-size: 1.18rem; font-weight: 800; color: hsl(var(--foreground)) !important; margin: 0 !important; line-height: 1.3 !important; }
+        .ed-cat-pill { font-size: 0.75rem; font-weight: 600; padding: 0.25rem 0.7rem; border-radius: 9999px; background: hsl(var(--muted)); color: hsl(var(--muted-foreground)); border: 1px solid hsl(var(--border)); }
+        .ed-card-desc { font-size: 0.98rem; line-height: 1.75; color: hsl(var(--foreground)) !important; margin: 0 0 1rem 0; }
+        .ed-list-box { background: hsl(var(--muted)/0.55); border: 1px solid hsl(var(--border)/0.8); border-radius: 0.75rem; padding: 1rem 1.2rem; margin-bottom: 1rem; }
+        .ed-list-label { font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: hsl(var(--muted-foreground)); margin: 0 0 0.55rem 0; }
+        .ed-check-list { list-style: none; padding: 0; margin: 0; }
+        .ed-check-list li { position: relative; padding-left: 1.45rem; font-size: 0.94rem; line-height: 1.68; color: hsl(var(--foreground)) !important; margin-bottom: 0.4rem; }
+        .ed-check-list li:last-child { margin-bottom: 0; }
+        .ed-check-list li svg { position: absolute; left: 0; top: 0.32rem; width: 15px; height: 15px; color: hsl(var(--primary)); }
+        .ed-card-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem; padding-top: 0.5rem; }
+        .ed-fit-text { font-size: 0.88rem; color: hsl(var(--muted-foreground)); margin: 0; }
+        .ed-fit-text strong { color: hsl(var(--foreground)); }
+        .ed-ext-btn { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.45rem 0.95rem; border-radius: 0.6rem; border: 1px solid hsl(var(--border)); background: hsl(var(--background)); color: hsl(var(--foreground)) !important; font-size: 0.84rem; font-weight: 600; text-decoration: none !important; transition: all 0.15s ease; min-height: 38px; }
+        .ed-ext-btn:hover { background: hsl(var(--primary)); color: hsl(var(--primary-foreground)) !important; border-color: hsl(var(--primary)); }
+        .ed-step-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: 1.5rem 0 2rem 0; }
+        .ed-step-item { padding: 1.25rem; border-radius: 0.9rem; background: hsl(var(--card)); border: 1px solid hsl(var(--border)); }
+        .ed-step-tag { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.75rem; font-weight: 700; color: hsl(var(--primary)); margin-bottom: 0.45rem; display: block; }
+        .ed-step-item p { font-size: 0.93rem; line-height: 1.65; color: hsl(var(--foreground)) !important; margin: 0; }
+        .ed-cta { margin-top: 3rem; padding: 2.25rem 1.75rem; border-radius: 1.15rem; background: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--primary)/0.88) 100%); text-align: center; color: hsl(var(--primary-foreground)); box-sizing: border-box; max-width: 100%; }
+        .ed-cta h2 { color: hsl(var(--primary-foreground)) !important; font-size: 1.4rem; margin: 0 0 0.5rem 0 !important; font-weight: 800; }
+        .ed-cta p { color: hsl(var(--primary-foreground)/0.92) !important; margin: 0 0 1.35rem 0; font-size: 0.96rem; line-height: 1.65; }
+        .ed-cta a { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; background: hsl(var(--background)); color: hsl(var(--foreground)) !important; font-weight: 700; padding: 0.8rem 1.65rem; border-radius: 9999px; text-decoration: none !important; font-size: 0.9rem; min-height: 44px; transition: transform 0.15s ease; }
+        .ed-cta a:hover { transform: translateY(-2px); }
+        @media (max-width: 768px) {
+          .ed-step-grid { grid-template-columns: 1fr; }
+        }
+        @media (max-width: 640px) {
+          .ed-hero { padding: 1.35rem 1.1rem; }
+          .ed-card { padding: 1.2rem 1rem; }
+          .ed-card-foot { flex-direction: column; align-items: stretch; }
+          .ed-ext-btn { justify-content: center; }
+        }
+      </style>
+
+      <div class="ed-hero">
+        <div class="ed-badge">Developer Toolkit 2026</div>
+        <h2>Workflow AI untuk Developer: Lebih dari Sekadar Chatbot</h2>
+        <p>Kalau lo mampir ke halaman ini gara-gara komen <strong>TOOLS</strong> di Instagram <a href="https://instagram.com/adityafakhrii" target="_blank" rel="noopener noreferrer">@adityafakhrii</a>, selamat datang!</p>
+        <p>Di 2026, memakai AI untuk coding bukan lagi soal tanya sintaks atau menyalin potongan kode dari chat. Dipakai dengan tepat, AI bisa mempercepat seluruh alur kerja lo: coding dan refactor multi-file, riset dokumentasi tanpa membuka puluhan tab, debugging production, code review Pull Request, sampai deployment.</p>
+      </div>
+
+      <h2 class="ed-section-title">Ringkasan 7 AI Tools Developer (2026)</h2>
+
+      <div class="ed-table-wrap">
+        <table class="ed-table">
+          <thead>
+            <tr>
+              <th>No</th>
+              <th>Kategori</th>
+              <th>Tool</th>
+              <th>Link Resmi</th>
+              <th>Cocok Buat</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>01</strong></td><td>Coding (AI IDE)</td><td><strong>Cursor</strong></td><td><a href="https://cursor.com" target="_blank" rel="noopener noreferrer">cursor.com</a></td><td>Daily coding frontend, backend, sampai fullstack</td></tr>
+            <tr><td><strong>02</strong></td><td>Coding Agent</td><td><strong>Claude Code</strong></td><td><a href="https://claude.ai/code" target="_blank" rel="noopener noreferrer">claude.ai/code</a></td><td>Developer yang nyaman kerja cepat lewat terminal</td></tr>
+            <tr><td><strong>03</strong></td><td>Technical Research</td><td><strong>Perplexity</strong></td><td><a href="https://perplexity.ai" target="_blank" rel="noopener noreferrer">perplexity.ai</a></td><td>Riset tech stack, API terbaru, &amp; perbandingan library</td></tr>
+            <tr><td><strong>04</strong></td><td>AI Debugging</td><td><strong>Sentry</strong></td><td><a href="https://sentry.io" target="_blank" rel="noopener noreferrer">sentry.io</a></td><td>Debugging aplikasi production biar nggak asal nebak</td></tr>
+            <tr><td><strong>05</strong></td><td>Code Review &amp; Bug Catch</td><td><strong>CodeRabbit</strong></td><td><a href="https://coderabbit.ai" target="_blank" rel="noopener noreferrer">coderabbit.ai</a></td><td>Review PR lebih rapi sebelum kode naik ke production</td></tr>
+            <tr><td><strong>06</strong></td><td>Developer Productivity</td><td><strong>Warp</strong></td><td><a href="https://warp.dev" target="_blank" rel="noopener noreferrer">warp.dev</a></td><td>Tingkatin kecepatan kerja harian di terminal</td></tr>
+            <tr><td><strong>07</strong></td><td>Deployment &amp; Cloud</td><td><strong>Vercel</strong></td><td><a href="https://vercel.com" target="_blank" rel="noopener noreferrer">vercel.com</a></td><td>Deploy portfolio, MVP, sampai AI web app ke publik</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 class="ed-section-title">Bedah Lengkap 7 AI Tools Andalan</h2>
+
+      <div class="ed-card">
+        <div class="ed-card-head">
+          <div class="ed-card-title-wrap">
+            <span class="ed-num">01</span>
+            <h3 class="ed-card-title">Cursor</h3>
+          </div>
+          <span class="ed-cat-pill">Coding (AI IDE)</span>
+        </div>
+        <p class="ed-card-desc">AI-native code editor yang memahami seluruh konteks codebase project lo, bukan cuma satu file yang sedang kebuka.</p>
+        <div class="ed-list-box">
+          <p class="ed-list-label">Kenapa Wajib Coba</p>
+          <ul class="ed-check-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Autocomplete dan refactor lintas banyak file sekaligus secara konsisten.</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Bisa bertanya langsung soal struktur repositori tanpa perlu menjelaskan ulang dari nol.</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Agent mode untuk membangun fitur dari prompt dengan tetap mengacu ke arsitektur codebase yang ada.</li>
+          </ul>
+        </div>
+        <div class="ed-card-foot">
+          <p class="ed-fit-text"><strong>Cocok buat:</strong> Daily coding frontend, backend, sampai fullstack.</p>
+          <a href="https://cursor.com" target="_blank" rel="noopener noreferrer" class="ed-ext-btn">Kunjungi cursor.com <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+        </div>
+      </div>
+
+      <div class="ed-card">
+        <div class="ed-card-head">
+          <div class="ed-card-title-wrap">
+            <span class="ed-num">02</span>
+            <h3 class="ed-card-title">Claude Code</h3>
+          </div>
+          <span class="ed-cat-pill">Coding Agent</span>
+        </div>
+        <p class="ed-card-desc">Coding agent langsung di terminal yang bisa membaca repo, mengedit file, menjalankan test, sampai membereskan bug secara end-to-end.</p>
+        <div class="ed-list-box">
+          <p class="ed-list-label">Kenapa Wajib Coba</p>
+          <ul class="ed-check-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Eksekusi perintah dan test suite langsung di CLI tanpa bolak-balik jendela aplikasi.</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Sangat kuat untuk refactor berskala besar dan penataan arsitektur project.</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Membantu meninjau diff perubahan dan menyusun commit message yang rapi.</li>
+          </ul>
+        </div>
+        <div class="ed-card-foot">
+          <p class="ed-fit-text"><strong>Cocok buat:</strong> Developer yang nyaman bekerja cepat lewat terminal.</p>
+          <a href="https://claude.ai/code" target="_blank" rel="noopener noreferrer" class="ed-ext-btn">Kunjungi claude.ai/code <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+        </div>
+      </div>
+
+      <div class="ed-card">
+        <div class="ed-card-head">
+          <div class="ed-card-title-wrap">
+            <span class="ed-num">03</span>
+            <h3 class="ed-card-title">Perplexity</h3>
+          </div>
+          <span class="ed-cat-pill">Technical Research</span>
+        </div>
+        <p class="ed-card-desc">Mesin pencari berbasis AI untuk riset dokumentasi teknis, membandingkan library, dan mencari solusi error lengkap dengan sumber resminya.</p>
+        <div class="ed-list-box">
+          <p class="ed-list-label">Kenapa Wajib Coba</p>
+          <ul class="ed-check-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Setiap jawaban disertai sitasi dokumentasi asli sehingga mudah diverifikasi.</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Cepat untuk mengecek changelog, breaking changes, dan update framework terbaru.</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Menghemat waktu riset tanpa membuka puluhan tab browser sekaligus.</li>
+          </ul>
+        </div>
+        <div class="ed-card-foot">
+          <p class="ed-fit-text"><strong>Cocok buat:</strong> Riset tech stack, API terbaru, dan perbandingan library.</p>
+          <a href="https://perplexity.ai" target="_blank" rel="noopener noreferrer" class="ed-ext-btn">Kunjungi perplexity.ai <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+        </div>
+      </div>
+
+      <div class="ed-card">
+        <div class="ed-card-head">
+          <div class="ed-card-title-wrap">
+            <span class="ed-num">04</span>
+            <h3 class="ed-card-title">Sentry</h3>
+          </div>
+          <span class="ed-cat-pill">AI Debugging</span>
+        </div>
+        <p class="ed-card-desc">Error monitoring dengan AI root-cause debugging yang langsung menunjukkan akar masalah beserta saran perbaikannya.</p>
+        <div class="ed-list-box">
+          <p class="ed-list-label">Kenapa Wajib Coba</p>
+          <ul class="ed-check-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Melacak bug production secara real-time lengkap dengan stack trace terperinci.</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Analisis AI membantu mengisolasi penyebab error jauh lebih cepat.</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Mendeteksi bottleneck performa sebelum pengguna sempat melapor.</li>
+          </ul>
+        </div>
+        <div class="ed-card-foot">
+          <p class="ed-fit-text"><strong>Cocok buat:</strong> Debugging aplikasi production agar tidak asal menebak.</p>
+          <a href="https://sentry.io" target="_blank" rel="noopener noreferrer" class="ed-ext-btn">Kunjungi sentry.io <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+        </div>
+      </div>
+
+      <div class="ed-card">
+        <div class="ed-card-head">
+          <div class="ed-card-title-wrap">
+            <span class="ed-num">05</span>
+            <h3 class="ed-card-title">CodeRabbit</h3>
+          </div>
+          <span class="ed-cat-pill">Code Review &amp; Bug Catch</span>
+        </div>
+        <p class="ed-card-desc">AI code reviewer otomatis di GitHub/GitLab yang memeriksa Pull Request baris demi baris sebelum di-merge ke branch utama.</p>
+        <div class="ed-list-box">
+          <p class="ed-list-label">Kenapa Wajib Coba</p>
+          <ul class="ed-check-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Mendeteksi bug tersembunyi dan celah keamanan sejak fase review.</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Memberikan saran refactor dan ringkasan PR secara otomatis.</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Menjaga kualitas kode tetap konsisten meski bekerja solo atau dalam tim kecil.</li>
+          </ul>
+        </div>
+        <div class="ed-card-foot">
+          <p class="ed-fit-text"><strong>Cocok buat:</strong> Review PR lebih rapi sebelum kode naik ke production.</p>
+          <a href="https://coderabbit.ai" target="_blank" rel="noopener noreferrer" class="ed-ext-btn">Kunjungi coderabbit.ai <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+        </div>
+      </div>
+
+      <div class="ed-card">
+        <div class="ed-card-head">
+          <div class="ed-card-title-wrap">
+            <span class="ed-num">06</span>
+            <h3 class="ed-card-title">Warp</h3>
+          </div>
+          <span class="ed-cat-pill">Developer Productivity</span>
+        </div>
+        <p class="ed-card-desc">Terminal modern berbasis AI yang membuat pekerjaan di command line jauh lebih cepat, rapi, dan tanpa repot menghafal banyak flag.</p>
+        <div class="ed-list-box">
+          <p class="ed-list-label">Kenapa Wajib Coba</p>
+          <ul class="ed-check-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Tulis perintah dengan bahasa natural dan langsung diubah menjadi command CLI.</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Membantu menjelaskan error terminal dalam hitungan detik.</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Menyimpan workflow dan command berulang agar eksekusi harian makin cepat.</li>
+          </ul>
+        </div>
+        <div class="ed-card-foot">
+          <p class="ed-fit-text"><strong>Cocok buat:</strong> Meningkatkan kecepatan kerja harian di terminal.</p>
+          <a href="https://warp.dev" target="_blank" rel="noopener noreferrer" class="ed-ext-btn">Kunjungi warp.dev <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+        </div>
+      </div>
+
+      <div class="ed-card">
+        <div class="ed-card-head">
+          <div class="ed-card-title-wrap">
+            <span class="ed-num">07</span>
+            <h3 class="ed-card-title">Vercel</h3>
+          </div>
+          <span class="ed-cat-pill">Deployment &amp; Cloud</span>
+        </div>
+        <p class="ed-card-desc">Platform deployment modern untuk mengirim web dan AI app ke production secepat <code>git push</code> tanpa pusing mengurus setup server dari awal.</p>
+        <div class="ed-list-box">
+          <p class="ed-list-label">Kenapa Wajib Coba</p>
+          <ul class="ed-check-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Preview URL otomatis setiap kali lo membuat Pull Request baru.</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>AI SDK bawaan untuk mengintegrasikan berbagai LLM dengan cepat.</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Performa edge global dan rollback cukup satu klik saat terjadi masalah.</li>
+          </ul>
+        </div>
+        <div class="ed-card-foot">
+          <p class="ed-fit-text"><strong>Cocok buat:</strong> Deploy portfolio, MVP, sampai AI web app ke publik.</p>
+          <a href="https://vercel.com" target="_blank" rel="noopener noreferrer" class="ed-ext-btn">Kunjungi vercel.com <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+        </div>
+      </div>
+
+      <h2 class="ed-section-title">Cara Mulai Pakainya Biar Nggak Kewalahan</h2>
+      <p>Lo nggak harus langsung memasang ketujuh tool di atas di hari yang sama. Terapkan bertahap sesuai bottleneck kerja lo sekarang:</p>
+
+      <div class="ed-step-grid">
+        <div class="ed-step-item">
+          <span class="ed-step-tag">TAHAP 01</span>
+          <p><strong>Mulai dari 1 sampai 2 tool inti</strong> yang langsung memangkas waktu kerja, misalnya <strong>Cursor</strong> atau <strong>Claude Code</strong> untuk coding, ditambah <strong>Perplexity</strong> untuk riset dokumentasi.</p>
+        </div>
+        <div class="ed-step-item">
+          <span class="ed-step-tag">TAHAP 02</span>
+          <p><strong>Tambahkan lapisan kualitas</strong> begitu alur coding mulai stabil: gunakan <strong>Warp</strong> di terminal dan aktifkan <strong>CodeRabbit</strong> di repositori untuk review Pull Request.</p>
+        </div>
+        <div class="ed-step-item">
+          <span class="ed-step-tag">TAHAP 03</span>
+          <p><strong>Pasang deploy dan monitoring</strong> saat aplikasi siap bertemu pengguna nyata menggunakan <strong>Vercel</strong> dan <strong>Sentry</strong>.</p>
+        </div>
+      </div>
+
+      <div class="ed-cta">
+        <h2>Mau Update AI Tools &amp; Workflow Developer Terbaru?</h2>
+        <p>Kalau daftar tools ini ngebantu workflow lo, follow Instagram saya untuk sharing tools, tips coding berbasis AI, dan studi kasus project nyata setiap minggu.</p>
+        <a href="https://instagram.com/adityafakhrii" target="_blank" rel="noopener noreferrer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+          Follow @adityafakhrii di Instagram
+        </a>
+      </div>
+    `,
+    date: "28 Nov 2026",
+    isoDate: "2026-11-28T08:00:00.000Z",
+    readTime: "6 min",
+    category: "AI & Technology",
+    author: "Aditya Fakhri Riansyah",
+    tags: ["AI Tools", "Developer Tools", "Cursor", "Claude Code", "Perplexity", "CodeRabbit", "2026"],
+    imageSrc: "/images/blog/7-ai-tools-developer-2026.webp",
+    relatedPosts: ["my-ai-developer-stack-2026", "10-template-prompt-ai-coding-debugging", "kumpulan-ai-tools-workflow-developer"],
+  },
+
+  "my-ai-developer-stack-2026": {
+    title: "My AI Developer Stack Saat Ini (2026): Tools Nyata yang Gue Pakai dari Ide Sampai Deploy",
+    excerpt: "Daftar jujur AI developer stack harian di 2026: mulai dari Google Gemini, Dribbble, Google Stitch, Google AI Studio, Google Antigravity, GitHub, GitGuardian, Supabase, Vercel, sampai setting domain lokal.",
+    content: `
+      <style>
+        .stk-hero { padding: 2rem 1.85rem; border-radius: 1.15rem; background: linear-gradient(135deg, hsl(var(--muted)) 0%, hsl(var(--card)) 100%); border: 1px solid hsl(var(--border)); margin-bottom: 2.25rem; box-sizing: border-box; max-width: 100%; }
+        .stk-badge { display: inline-flex; align-items: center; gap: 0.45rem; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; padding: 0.28rem 0.75rem; border-radius: 9999px; background: hsl(var(--primary)/0.1); color: hsl(var(--primary)); margin-bottom: 0.9rem; }
+        .stk-hero h2 { color: hsl(var(--foreground)) !important; font-size: 1.45rem; margin: 0 0 0.75rem 0 !important; font-weight: 800; letter-spacing: -0.02em; line-height: 1.35; }
+        .stk-hero p { color: hsl(var(--foreground)) !important; font-size: 1rem; line-height: 1.75; margin: 0 0 0.85rem 0; }
+        .stk-hero p:last-child { margin-bottom: 0; }
+        .stk-section-title { font-size: 1.35rem; font-weight: 800; margin: 2.75rem 0 1rem 0; color: hsl(var(--foreground)) !important; border-left: 4px solid hsl(var(--primary)); padding-left: 0.85rem; line-height: 1.25; }
+        .stk-lead { font-size: 0.98rem; line-height: 1.75; color: hsl(var(--muted-foreground)) !important; margin: 0 0 1.4rem 0; }
+        .stk-table-wrap { width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 1.5rem 0 2.25rem 0; border-radius: 1rem; border: 1px solid hsl(var(--border)); background: hsl(var(--card)); box-sizing: border-box; }
+        .stk-table { min-width: 660px; width: 100%; border-collapse: collapse; font-size: 0.91rem; text-align: left; }
+        .stk-table thead { background: hsl(var(--muted)); }
+        .stk-table th { padding: 0.9rem 1.1rem; font-weight: 700; color: hsl(var(--foreground)) !important; border-bottom: 1px solid hsl(var(--border)); white-space: nowrap; }
+        .stk-table td { padding: 0.85rem 1.1rem; color: hsl(var(--foreground)) !important; border-bottom: 1px solid hsl(var(--border)); line-height: 1.6; vertical-align: top; }
+        .stk-table tr:last-child td { border-bottom: none; }
+        .stk-grid { display: grid; grid-template-columns: 1fr; gap: 1.25rem; margin-bottom: 2rem; }
+        .stk-card { padding: 1.5rem; border-radius: 1rem; background: hsl(var(--card)); border: 1px solid hsl(var(--border)); box-sizing: border-box; max-width: 100%; }
+        .stk-card-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem; margin-bottom: 0.9rem; padding-bottom: 0.75rem; border-bottom: 1px solid hsl(var(--border)/0.7); }
+        .stk-card-title-row { display: flex; align-items: center; gap: 0.65rem; }
+        .stk-num { display: inline-flex; align-items: center; justify-content: center; min-width: 30px; height: 30px; border-radius: 7px; background: hsl(var(--primary)); color: hsl(var(--primary-foreground)); font-size: 0.82rem; font-weight: 800; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+        .stk-card h3 { font-size: 1.15rem; font-weight: 800; margin: 0 !important; color: hsl(var(--foreground)) !important; }
+        .stk-tier-badge { font-size: 0.75rem; font-weight: 600; padding: 0.22rem 0.65rem; border-radius: 9999px; background: rgba(16,185,129,0.12); color: #059669; border: 1px solid rgba(16,185,129,0.3); }
+        .stk-tier-paid { background: hsl(var(--muted)); color: hsl(var(--muted-foreground)); border-color: hsl(var(--border)); }
+        .stk-bullets { padding-left: 1.25rem; margin: 0 0 1rem 0; }
+        .stk-bullets li { font-size: 0.95rem; line-height: 1.7; color: hsl(var(--foreground)) !important; margin-bottom: 0.4rem; }
+        .stk-meta-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem; padding-top: 0.75rem; border-top: 1px solid hsl(var(--border)/0.6); font-size: 0.88rem; }
+        .stk-meta-link { color: hsl(var(--primary)); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+        .stk-dns-box { background: hsl(var(--muted)/0.6); border: 1px solid hsl(var(--border)); border-radius: 0.75rem; padding: 1.1rem 1.25rem; margin-top: 0.85rem; }
+        .stk-dns-box h4 { font-size: 0.95rem; font-weight: 700; margin: 0 0 0.55rem 0 !important; color: hsl(var(--foreground)) !important; }
+        .stk-dns-box ol { padding-left: 1.25rem; margin: 0; }
+        .stk-dns-box li { font-size: 0.92rem; line-height: 1.7; color: hsl(var(--foreground)) !important; margin-bottom: 0.35rem; }
+        .stk-principles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: 1.5rem 0 2rem 0; }
+        .stk-principle-card { padding: 1.25rem; border-radius: 0.9rem; background: hsl(var(--card)); border: 1px solid hsl(var(--border)); }
+        .stk-principle-card span { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.75rem; font-weight: 700; color: hsl(var(--primary)); display: block; margin-bottom: 0.4rem; }
+        .stk-principle-card h4 { font-size: 1rem; font-weight: 700; margin: 0 0 0.4rem 0 !important; color: hsl(var(--foreground)) !important; }
+        .stk-principle-card p { font-size: 0.9rem; line-height: 1.65; color: hsl(var(--muted-foreground)) !important; margin: 0; }
+        .stk-cta { margin-top: 3rem; padding: 2.25rem 1.75rem; border-radius: 1.15rem; background: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--primary)/0.88) 100%); text-align: center; color: hsl(var(--primary-foreground)); box-sizing: border-box; max-width: 100%; }
+        .stk-cta h2 { color: hsl(var(--primary-foreground)) !important; font-size: 1.4rem; margin: 0 0 0.5rem 0 !important; font-weight: 800; }
+        .stk-cta p { color: hsl(var(--primary-foreground)/0.92) !important; margin: 0 0 1.35rem 0; font-size: 0.96rem; line-height: 1.65; }
+        .stk-cta a { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; background: hsl(var(--background)); color: hsl(var(--foreground)) !important; font-weight: 700; padding: 0.8rem 1.65rem; border-radius: 9999px; text-decoration: none !important; font-size: 0.9rem; min-height: 44px; transition: transform 0.15s ease; }
+        .stk-cta a:hover { transform: translateY(-2px); }
+        @media (max-width: 768px) {
+          .stk-principles { grid-template-columns: 1fr; }
+        }
+        @media (max-width: 640px) {
+          .stk-hero { padding: 1.35rem 1.1rem; }
+          .stk-card { padding: 1.2rem 1rem; }
+        }
+      </style>
+
+      <div class="stk-hero">
+        <div class="stk-badge">End-to-End Stack 2026</div>
+        <h2>Stack Nyata dari Nol Ide Sampai Aplikasi Live di Domain Sendiri</h2>
+        <p>Kalau lo mampir ke halaman ini gara-gara komen <strong>STACK</strong> di Instagram <a href="https://instagram.com/adityafakhrii" target="_blank" rel="noopener noreferrer">@adityafakhrii</a>, selamat datang!</p>
+        <p>Tiap minggu selalu ada tools AI baru yang viral. Kalau ikut mencoba semuanya, waktu habis untuk gonta-ganti setup dan tagihan langganan membengkak sementara project-nya tidak kunjung selesai. Di sini gue rangkum stack jujur yang benar-benar gue pakai harian dari nol sampai live.</p>
+      </div>
+
+      <h2 class="stk-section-title">Ringkasan Stack End-to-End</h2>
+
+      <div class="stk-table-wrap">
+        <table class="stk-table">
+          <thead>
+            <tr>
+              <th>Fase</th>
+              <th>Tool</th>
+              <th>Peran Utama</th>
+              <th>Free Tier?</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>01. Ide &amp; UI/UX</strong></td><td>Google Gemini</td><td>Brainstorm, PRD, &amp; struktur sistem</td><td>Ya (Gratis / Pro)</td></tr>
+            <tr><td><strong>01. Ide &amp; UI/UX</strong></td><td>Dribbble</td><td>Cari referensi visual &amp; inspirasi UI</td><td>Ya (Gratis)</td></tr>
+            <tr><td><strong>01. Ide &amp; UI/UX</strong></td><td>Google Stitch</td><td>Generate desain UI/UX cepat dari prompt</td><td>Ya (Gratis via Google Labs)</td></tr>
+            <tr><td><strong>02. Coding</strong></td><td>Google AI Studio</td><td>Bikin web/landing page cepat + ambil API Key</td><td>Ya (Gratis + kuota API)</td></tr>
+            <tr><td><strong>02. Coding</strong></td><td>Google Antigravity</td><td>Agentic IDE utama buat bangun aplikasi fullstack</td><td>Ya (Tersedia tier gratis)</td></tr>
+            <tr><td><strong>03. Repo &amp; Security</strong></td><td>GitHub</td><td>Version control, branch, &amp; jembatan auto-deploy</td><td>Ya (Gratis)</td></tr>
+            <tr><td><strong>03. Repo &amp; Security</strong></td><td>GitGuardian</td><td>Deteksi otomatis API key/secret bocor di repo</td><td>Ya (Gratis buat personal/dev)</td></tr>
+            <tr><td><strong>04. Infra &amp; Deploy</strong></td><td>Supabase</td><td>Database PostgreSQL, Auth, &amp; Storage</td><td>Ya (Gratis 2 project aktif)</td></tr>
+            <tr><td><strong>04. Infra &amp; Deploy</strong></td><td>Vercel</td><td>Hosting web/AI app + Preview URL otomatis</td><td>Ya (Hobby plan gratis)</td></tr>
+            <tr><td><strong>04. Infra &amp; Deploy</strong></td><td>Provider Domain Lokal</td><td>Beli domain <code>.id</code>/<code>.com</code> &amp; kelola DNS</td><td>Berbayar per tahun</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 class="stk-section-title">Fase 01: Ide, Referensi &amp; UI/UX Cepat</h2>
+      <p class="stk-lead">Sebelum membuka IDE dan menulis kode, pastikan tiga hal sudah jelas: alur fiturnya apa, referensi visualnya seperti apa, dan layout UI-nya sudah terbayang.</p>
+
+      <div class="stk-grid">
+        <div class="stk-card">
+          <div class="stk-card-head">
+            <div class="stk-card-title-row">
+              <span class="stk-num">01</span>
+              <h3>Google Gemini</h3>
+            </div>
+            <span class="stk-tier-badge">Gratis / Opsi Pro</span>
+          </div>
+          <ul class="stk-bullets">
+            <li>Brainstorming ide produk mentah menjadi daftar fitur MVP agar scope tidak melebar.</li>
+            <li>Menyusun PRD (Product Requirements Document) singkat, user flow, dan rancangan skema tabel database.</li>
+            <li>Riset cepat trade-off arsitektur sebelum memilih pendekatan teknis.</li>
+          </ul>
+          <div class="stk-meta-row">
+            <span>Status: Gratis sudah cukup untuk mulai</span>
+            <a href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer" class="stk-meta-link">gemini.google.com</a>
+          </div>
+        </div>
+
+        <div class="stk-card">
+          <div class="stk-card-head">
+            <div class="stk-card-title-row">
+              <span class="stk-num">02</span>
+              <h3>Dribbble</h3>
+            </div>
+            <span class="stk-tier-badge">Gratis Eksplorasi</span>
+          </div>
+          <ul class="stk-bullets">
+            <li>Mencari referensi visual UI modern sebelum mendesain, terutama soal spacing, tipografi, komposisi warna, dan gaya dashboard.</li>
+            <li>Mengumpulkan 3 sampai 5 referensi yang seirama supaya arah desain tetap konsisten.</li>
+          </ul>
+          <div class="stk-meta-row">
+            <span>Status: Gratis untuk mencari referensi</span>
+            <a href="https://dribbble.com/" target="_blank" rel="noopener noreferrer" class="stk-meta-link">dribbble.com</a>
+          </div>
+        </div>
+
+        <div class="stk-card">
+          <div class="stk-card-head">
+            <div class="stk-card-title-row">
+              <span class="stk-num">03</span>
+              <h3>Google Stitch</h3>
+            </div>
+            <span class="stk-tier-badge">Gratis via Google Labs</span>
+          </div>
+          <ul class="stk-bullets">
+            <li>Membuat desain UI/UX web maupun mobile super cepat langsung dari prompt teks atau sketsa referensi.</li>
+            <li>Sangat membantu untuk melihat tampilan layar jadi dalam hitungan menit sebelum masuk ke tahap coding fullstack.</li>
+          </ul>
+          <div class="stk-meta-row">
+            <span>Status: Gratis dicoba di ekosistem Google Labs</span>
+            <a href="https://stitch.withgoogle.com/" target="_blank" rel="noopener noreferrer" class="stk-meta-link">stitch.withgoogle.com</a>
+          </div>
+        </div>
+      </div>
+
+      <h2 class="stk-section-title">Fase 02: Prototyping Cepat &amp; Coding Fullstack</h2>
+      <p class="stk-lead">Di fase eksekusi, gue sengaja menjaga setup tetap ramping dengan dua tool utama yang saling melengkapi:</p>
+
+      <div class="stk-grid">
+        <div class="stk-card">
+          <div class="stk-card-head">
+            <div class="stk-card-title-row">
+              <span class="stk-num">04</span>
+              <h3>Google AI Studio</h3>
+            </div>
+            <span class="stk-tier-badge">Gratis + Free Tier API</span>
+          </div>
+          <ul class="stk-bullets">
+            <li><strong>Quick Web / Landing Page:</strong> Ideal untuk membuat landing page cepat, demo interaktif, atau menguji ide web app ringan tanpa ribet setup environment lokal dulu.</li>
+            <li><strong>Eksperimen Prompt &amp; Model:</strong> Menguji system prompt, structured output, dan respons model Gemini sebelum dipasang ke aplikasi nyata.</li>
+            <li><strong>Kelola API Key:</strong> Tempat utama membuat Gemini API Key yang dipakai di project fullstack.</li>
+          </ul>
+          <div class="stk-meta-row">
+            <span>Status: Gratis untuk eksplorasi &amp; API free tier</span>
+            <a href="https://aistudio.google.com/" target="_blank" rel="noopener noreferrer" class="stk-meta-link">aistudio.google.com</a>
+          </div>
+        </div>
+
+        <div class="stk-card">
+          <div class="stk-card-head">
+            <div class="stk-card-title-row">
+              <span class="stk-num">05</span>
+              <h3>Google Antigravity</h3>
+            </div>
+            <span class="stk-tier-badge">Tersedia Tier Gratis</span>
+          </div>
+          <ul class="stk-bullets">
+            <li>Senjata utama untuk membangun aplikasi fullstack utuh: frontend, backend, integrasi database, autentikasi, sampai API.</li>
+            <li>Sebagai agentic IDE, agennya membaca konteks seluruh repo, mengedit lintas file secara konsisten, menjalankan perintah terminal dan build check, sampai verifikasi tampilan UI di browser.</li>
+            <li>Alur favorit: mulai dari spec atau plan yang jelas, eksekusi per fitur kecil, lalu review diff sebelum commit.</li>
+          </ul>
+          <div class="stk-meta-row">
+            <span>Status: Tersedia akses gratis untuk mulai eksplorasi</span>
+            <a href="https://antigravity.google/" target="_blank" rel="noopener noreferrer" class="stk-meta-link">antigravity.google</a>
+          </div>
+        </div>
+      </div>
+
+      <h2 class="stk-section-title">Fase 03: Version Control &amp; Security Check</h2>
+      <p class="stk-lead">Saat coding berjalan jauh lebih cepat dengan AI, risiko paling sering muncul adalah lupa menaruh <code>.env</code> di <code>.gitignore</code> atau tidak sengaja melakukan push API key ke GitHub. Pastikan aturan <code>.gitignore</code> ini selalu terpasang di root project lo:</p>
+
+      <div class="prompt-portfolio-prompt-wrapper">
+        <div class="prompt-portfolio-prompt-header">
+          <div style="display: flex; align-items: center; gap: 0.65rem;">
+            <div style="display: flex; align-items: center; gap: 0.35rem;">
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #EF4444; display: inline-block;"></span>
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #F59E0B; display: inline-block;"></span>
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #10B981; display: inline-block;"></span>
+            </div>
+            <span class="prompt-portfolio-prompt-tag">.gitignore (Env Protection)</span>
+          </div>
+          <button type="button" class="prompt-portfolio-copy-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:-2px;margin-right:4px;"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>Copy Snippet
+          </button>
+        </div>
+        <pre class="prompt-portfolio-prompt"># Environment &amp; Secrets
+.env
+.env.local
+.env.*.local
+*.pem</pre>
+      </div>
+
+      <div class="stk-grid">
+        <div class="stk-card">
+          <div class="stk-card-head">
+            <div class="stk-card-title-row">
+              <span class="stk-num">06</span>
+              <h3>GitHub</h3>
+            </div>
+            <span class="stk-tier-badge">Gratis</span>
+          </div>
+          <ul class="stk-bullets">
+            <li>Menyimpan seluruh source code dengan histori commit yang rapi per fitur agar mudah rollback jika terjadi regresi.</li>
+            <li>Penghubung auto-deploy ke Vercel: setiap kali <code>git push</code>, aplikasi langsung build dan tayang.</li>
+          </ul>
+          <div class="stk-meta-row">
+            <span>Status: Gratis termasuk private repository tanpa batas</span>
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="stk-meta-link">github.com</a>
+          </div>
+        </div>
+
+        <div class="stk-card">
+          <div class="stk-card-head">
+            <div class="stk-card-title-row">
+              <span class="stk-num">07</span>
+              <h3>GitGuardian</h3>
+            </div>
+            <span class="stk-tier-badge">Gratis Personal / Dev</span>
+          </div>
+          <ul class="stk-bullets">
+            <li>Terintegrasi ke GitHub untuk secret scanning otomatis di setiap push.</li>
+            <li>Begitu ada Gemini API key, Supabase service role key, atau token database yang tidak sengaja ter-commit, GitGuardian langsung memberi peringatan cepat sebelum disalahgunakan.</li>
+          </ul>
+          <div class="stk-meta-row">
+            <span>Status: Free plan tersedia untuk developer individu</span>
+            <a href="https://www.gitguardian.com/" target="_blank" rel="noopener noreferrer" class="stk-meta-link">gitguardian.com</a>
+          </div>
+        </div>
+      </div>
+
+      <h2 class="stk-section-title">Fase 04: Database, Deploy &amp; Manajemen Domain</h2>
+      <p class="stk-lead">Project baru terasa nyata nilainya ketika sudah live di internet dan bisa diakses publik lewat alamat domain yang profesional.</p>
+
+      <div class="stk-grid">
+        <div class="stk-card">
+          <div class="stk-card-head">
+            <div class="stk-card-title-row">
+              <span class="stk-num">08</span>
+              <h3>Supabase</h3>
+            </div>
+            <span class="stk-tier-badge">Gratis 2 Project Aktif</span>
+          </div>
+          <ul class="stk-bullets">
+            <li>Database PostgreSQL siap pakai dalam 1 menit tanpa setup server manual.</li>
+            <li>Sudah mencakup Authentication (login email dan Google), Storage (upload file/gambar), serta dashboard tabel yang nyaman untuk inspeksi data.</li>
+          </ul>
+          <div class="stk-meta-row">
+            <span>Status: Free tier cukup untuk 2 project aktif</span>
+            <a href="https://supabase.com/" target="_blank" rel="noopener noreferrer" class="stk-meta-link">supabase.com</a>
+          </div>
+        </div>
+
+        <div class="stk-card">
+          <div class="stk-card-head">
+            <div class="stk-card-title-row">
+              <span class="stk-num">09</span>
+              <h3>Vercel</h3>
+            </div>
+            <span class="stk-tier-badge">Hobby Plan Gratis</span>
+          </div>
+          <ul class="stk-bullets">
+            <li>Hubungkan repo GitHub, atur Environment Variables, lalu deploy otomatis setiap <code>git push</code>.</li>
+            <li>Preview URL otomatis untuk tiap branch atau Pull Request, praktis untuk mengirim demo sementara ke tim atau klien.</li>
+          </ul>
+          <div class="stk-meta-row">
+            <span>Status: Hobby plan gratis untuk portfolio &amp; personal</span>
+            <a href="https://vercel.com/" target="_blank" rel="noopener noreferrer" class="stk-meta-link">vercel.com</a>
+          </div>
+        </div>
+
+        <div class="stk-card">
+          <div class="stk-card-head">
+            <div class="stk-card-title-row">
+              <span class="stk-num">10</span>
+              <h3>Provider Domain Lokal Indonesia</h3>
+            </div>
+            <span class="stk-tier-badge stk-tier-paid">Berbayar per Tahun</span>
+          </div>
+          <ul class="stk-bullets">
+            <li>Pembayaran praktis (QRIS, transfer bank lokal, atau e-wallet) tanpa wajib kartu kredit.</li>
+            <li>Pilihan ekstensi lengkap termasuk <code>.id</code>, <code>.my.id</code>, <code>.web.id</code>, hingga <code>.com</code> dengan panel DNS yang memadai untuk mengatur A Record dan CNAME.</li>
+          </ul>
+          <div class="stk-dns-box">
+            <h4>Langkah Cepat Menyambungkan Domain Lokal ke Vercel</h4>
+            <ol>
+              <li>Buka dashboard project lo di <strong>Vercel &rarr; Settings &rarr; Domains</strong>, lalu masukkan domain (misal <code>namaproject.com</code>).</li>
+              <li>Salin nilai <strong>A Record</strong> (<code>76.76.21.21</code> atau IP terbaru yang tampil di dashboard Vercel) untuk root domain dan <strong>CNAME Record</strong> untuk <code>www</code>.</li>
+              <li>Masukkan kedua record tersebut di menu <strong>DNS Management</strong> provider domain lokal, tunggu propagasi 5 sampai 30 menit, dan SSL HTTPS otomatis aktif gratis.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+
+      <h2 class="stk-section-title">3 Prinsip Biar Nggak Over-Tools</h2>
+
+      <div class="stk-principles">
+        <div class="stk-principle-card">
+          <span>PRINSIP 01</span>
+          <h4>Maksimalkan Free Tier</h4>
+          <p>Hampir seluruh stack di atas bisa dipakai gratis untuk membangun portfolio, side project, sampai validasi MVP pertama.</p>
+        </div>
+        <div class="stk-principle-card">
+          <span>PRINSIP 02</span>
+          <h4>Jangan FOMO Ganti Tools</h4>
+          <p>Pahami satu alur kerja sampai benar-benar cepat dan konsisten sebelum mengevaluasi apakah perlu menambah tool baru.</p>
+        </div>
+        <div class="stk-principle-card">
+          <span>PRINSIP 03</span>
+          <h4>Produk Live Adalah Tujuan</h4>
+          <p>Stack sederhana yang lo kuasai 100% selalu menang melawan stack mahal yang cuma jadi langganan bulanan tanpa rilisan.</p>
+        </div>
+      </div>
+
+      <div class="stk-cta">
+        <h2>Butuh Referensi Setup Project &amp; AI Workflow Lainnya?</h2>
+        <p>Follow Instagram saya untuk ikutin sharing seputar AI developer stack, build in public, dan praktik engineering harian.</p>
+        <a href="https://instagram.com/adityafakhrii" target="_blank" rel="noopener noreferrer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+          Follow @adityafakhrii di Instagram
+        </a>
+      </div>
+    `,
+    date: "28 Nov 2026",
+    isoDate: "2026-11-28T07:00:00.000Z",
+    readTime: "7 min",
+    category: "AI & Technology",
+    author: "Aditya Fakhri Riansyah",
+    tags: ["AI Developer Stack", "Google Antigravity", "Google AI Studio", "Supabase", "Vercel", "GitGuardian", "2026"],
+    imageSrc: "/images/blog/my-ai-developer-stack-2026.webp",
+    relatedPosts: ["7-ai-tools-developer-2026", "10-template-prompt-ai-coding-debugging", "roadmap-belajar-coding-2026"],
+  },
+
+  "10-template-prompt-ai-coding-debugging": {
+    title: "10 Template Prompt AI untuk Coding, Debugging, & Problem Solving (Siap Copy-Paste)",
+    excerpt: "Kumpulan 10 template prompt AI berbasis RTCF + Constraints agar hasil coding AI lebih rapi, minim bug, aman dari celah keamanan, dan siap dipakai di project nyata.",
+    content: `
+      <style>
+        .ptm-hero { padding: 2rem 1.85rem; border-radius: 1.15rem; background: linear-gradient(135deg, hsl(var(--muted)) 0%, hsl(var(--card)) 100%); border: 1px solid hsl(var(--border)); margin-bottom: 2.25rem; box-sizing: border-box; max-width: 100%; }
+        .ptm-badge { display: inline-flex; align-items: center; gap: 0.45rem; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; padding: 0.28rem 0.75rem; border-radius: 9999px; background: hsl(var(--primary)/0.1); color: hsl(var(--primary)); margin-bottom: 0.9rem; }
+        .ptm-hero h2 { color: hsl(var(--foreground)) !important; font-size: 1.45rem; margin: 0 0 0.75rem 0 !important; font-weight: 800; letter-spacing: -0.02em; line-height: 1.35; }
+        .ptm-hero p { color: hsl(var(--foreground)) !important; font-size: 1rem; line-height: 1.75; margin: 0 0 0.85rem 0; }
+        .ptm-hero p:last-child { margin-bottom: 0; }
+        .ptm-section-title { font-size: 1.35rem; font-weight: 800; margin: 2.75rem 0 1rem 0; color: hsl(var(--foreground)) !important; border-left: 4px solid hsl(var(--primary)); padding-left: 0.85rem; line-height: 1.25; }
+        .ptm-rtcf-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin: 1.25rem 0 1.75rem 0; }
+        .ptm-rtcf-card { padding: 1.2rem 1.35rem; border-radius: 0.9rem; background: hsl(var(--card)); border: 1px solid hsl(var(--border)); }
+        .ptm-rtcf-key { display: inline-block; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.78rem; font-weight: 800; padding: 0.18rem 0.55rem; border-radius: 6px; background: hsl(var(--primary)/0.12); color: hsl(var(--primary)); margin-bottom: 0.5rem; }
+        .ptm-rtcf-card h4 { font-size: 1rem; font-weight: 700; margin: 0 0 0.35rem 0 !important; color: hsl(var(--foreground)) !important; }
+        .ptm-rtcf-card p { font-size: 0.92rem; line-height: 1.65; color: hsl(var(--muted-foreground)) !important; margin: 0; }
+        .ptm-guard-box { padding: 1.25rem 1.4rem; border-radius: 0.9rem; background: hsl(var(--muted)/0.55); border: 1px solid hsl(var(--border)); margin-bottom: 2rem; }
+        .ptm-guard-box h4 { font-size: 0.98rem; font-weight: 700; margin: 0 0 0.65rem 0 !important; color: hsl(var(--foreground)) !important; }
+        .ptm-guard-box ol { padding-left: 1.25rem; margin: 0; }
+        .ptm-guard-box li { font-size: 0.94rem; line-height: 1.7; color: hsl(var(--foreground)) !important; margin-bottom: 0.35rem; }
+        .ptm-tpl-block { margin-bottom: 2.25rem; }
+        .ptm-tpl-head { display: flex; align-items: flex-start; gap: 0.75rem; margin-bottom: 0.5rem; }
+        .ptm-tpl-num { display: inline-flex; align-items: center; justify-content: center; min-width: 32px; height: 32px; border-radius: 8px; background: hsl(var(--primary)); color: hsl(var(--primary-foreground)); font-size: 0.84rem; font-weight: 800; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; flex-shrink: 0; margin-top: 0.15rem; }
+        .ptm-tpl-title { font-size: 1.18rem; font-weight: 800; color: hsl(var(--foreground)) !important; margin: 0 !important; line-height: 1.35 !important; }
+        .ptm-tpl-desc { font-size: 0.95rem; line-height: 1.7; color: hsl(var(--muted-foreground)) !important; margin: 0 0 0.75rem 0; }
+        .ptm-checklist-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.85rem; margin: 1.25rem 0 1.5rem 0; }
+        .ptm-check-card { padding: 1rem 1.15rem; border-radius: 0.8rem; background: hsl(var(--card)); border: 1px solid hsl(var(--border)); display: flex; align-items: flex-start; gap: 0.7rem; }
+        .ptm-check-num { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.82rem; font-weight: 800; color: hsl(var(--primary)); flex-shrink: 0; margin-top: 0.1rem; }
+        .ptm-check-card p { font-size: 0.93rem; line-height: 1.6; color: hsl(var(--foreground)) !important; margin: 0; }
+        .ptm-callout { padding: 1.25rem 1.4rem; border-radius: 0.9rem; border-left: 4px solid hsl(var(--primary)); background: hsl(var(--muted)); margin: 1.5rem 0 2rem 0; }
+        .ptm-callout p { margin: 0; font-size: 0.98rem; line-height: 1.7; color: hsl(var(--foreground)) !important; }
+        .ptm-cta { margin-top: 3rem; padding: 2.25rem 1.75rem; border-radius: 1.15rem; background: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--primary)/0.88) 100%); text-align: center; color: hsl(var(--primary-foreground)); box-sizing: border-box; max-width: 100%; }
+        .ptm-cta h2 { color: hsl(var(--primary-foreground)) !important; font-size: 1.4rem; margin: 0 0 0.5rem 0 !important; font-weight: 800; }
+        .ptm-cta p { color: hsl(var(--primary-foreground)/0.92) !important; margin: 0 0 1.35rem 0; font-size: 0.96rem; line-height: 1.65; }
+        .ptm-cta a { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; background: hsl(var(--background)); color: hsl(var(--foreground)) !important; font-weight: 700; padding: 0.8rem 1.65rem; border-radius: 9999px; text-decoration: none !important; font-size: 0.9rem; min-height: 44px; transition: transform 0.15s ease; }
+        .ptm-cta a:hover { transform: translateY(-2px); }
+        @media (max-width: 640px) {
+          .ptm-hero { padding: 1.35rem 1.1rem; }
+          .ptm-rtcf-grid, .ptm-checklist-grid { grid-template-columns: 1fr; }
+        }
+      </style>
+
+      <div class="ptm-hero">
+        <div class="ptm-badge">Prompt Engineering Guide</div>
+        <h2>Kenapa Hasil Coding AI Sering Ngaco? Masalahnya Ada di Instruksi</h2>
+        <p>Kalau lo mampir ke halaman ini gara-gara komen <strong>PROMPT</strong> di Instagram <a href="https://instagram.com/adityafakhrii" target="_blank" rel="noopener noreferrer">@adityafakhrii</a>, selamat datang!</p>
+        <p>80% masalah hasil coding AI yang penuh halusinasi atau bikin spaghetti code bukan terletak pada modelnya, melainkan pada cara kita memberi konteks. AI bukan dukun yang otomatis tahu isi repository, versi framework, atau aturan tim lo. Di bawah ini sudah dirangkum rumus RTCF beserta <strong>10 template prompt siap copy-paste</strong> ke ChatGPT, Claude, Gemini, Cursor, atau coding agent favorit lo.</p>
+      </div>
+
+      <h2 class="ptm-section-title">Rumus Cepat: RTCF + 4 Rule Production</h2>
+
+      <div class="ptm-rtcf-grid">
+        <div class="ptm-rtcf-card">
+          <span class="ptm-rtcf-key">R — ROLE</span>
+          <h4>Tetapkan Peran Ahli</h4>
+          <p>Definisikan spesialisasi yang diharapkan, misalnya Senior Laravel 12 Engineer atau Frontend Architect.</p>
+        </div>
+        <div class="ptm-rtcf-card">
+          <span class="ptm-rtcf-key">T — TASK</span>
+          <h4>Tugas Spesifik</h4>
+          <p>Jelaskan hasil akhir secara konkret, bukan perintah umum yang terlalu luas.</p>
+        </div>
+        <div class="ptm-rtcf-card">
+          <span class="ptm-rtcf-key">C — CONTEXT</span>
+          <h4>Stack &amp; Kondisi Repo</h4>
+          <p>Sebutkan tech stack, versi framework, struktur file atau tabel, serta kondisi project saat ini.</p>
+        </div>
+        <div class="ptm-rtcf-card">
+          <span class="ptm-rtcf-key">F — FORMAT</span>
+          <h4>Bentuk Output</h4>
+          <p>Tentukan format jawaban: kode lengkap per file, diff minimal, tabel trade-off, atau langkah bertahap.</p>
+        </div>
+      </div>
+
+      <div class="ptm-guard-box">
+        <h4>4 Pengaman Tambahan untuk Kode Layak Production</h4>
+        <ol>
+          <li><strong>Constraints:</strong> Tulis batasan yang dilarang (misal: jangan ubah schema DB, jangan tambah dependency baru).</li>
+          <li><strong>Edge Cases:</strong> Minta AI menangani skenario gagal (input kosong, duplikat, timeout, token expired).</li>
+          <li><strong>Few-Shot:</strong> Tempel 1 contoh gaya kode dari repo lo supaya gaya penulisan seragam.</li>
+          <li><strong>Think First:</strong> Minta AI menjelaskan rencana atau arsitekturnya dulu sebelum menulis kode panjang.</li>
+        </ol>
+      </div>
+
+      <h2 class="ptm-section-title">10 Template Prompt Siap Copy-Paste</h2>
+
+      <div class="ptm-tpl-block">
+        <div class="ptm-tpl-head">
+          <span class="ptm-tpl-num">01</span>
+          <h3 class="ptm-tpl-title">Template Bikin Fitur / Endpoint Baru (RTCF + Constraints)</h3>
+        </div>
+        <p class="ptm-tpl-desc">Cocok untuk membuat API, CRUD kompleks, atau fitur baru yang harus langsung rapi dan aman.</p>
+        <div class="prompt-portfolio-prompt-wrapper">
+          <div class="prompt-portfolio-prompt-header">
+            <div style="display: flex; align-items: center; gap: 0.65rem;">
+              <div style="display: flex; align-items: center; gap: 0.35rem;">
+                <span style="width: 10px; height: 10px; border-radius: 50%; background: #EF4444; display: inline-block;"></span>
+                <span style="width: 10px; height: 10px; border-radius: 50%; background: #F59E0B; display: inline-block;"></span>
+                <span style="width: 10px; height: 10px; border-radius: 50%; background: #10B981; display: inline-block;"></span>
+              </div>
+              <span class="prompt-portfolio-prompt-tag">Template 01 / Feature &amp; Endpoint</span>
+            </div>
+            <button type="button" class="prompt-portfolio-copy-btn">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:-2px;margin-right:4px;"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>Copy Prompt
+            </button>
+          </div>
+          <pre class="prompt-portfolio-prompt">[Role]
+Bertindak sebagai Senior [Tech Stack &amp; Versi, misal: Laravel 12 / Next.js 15] Engineer.
+
+[Task]
+Buat fitur [nama fitur spesifik, misal: endpoint POST /api/login dengan autentikasi Sanctum].
+
+[Context]
+- Tech stack: [sebutkan framework, DB, library utama]
+- Aturan bisnis: [jelaskan alur &amp; validasi yang wajib ada, misal: rate limit 5x/menit, cek status user aktif]
+- Struktur terkait: [tempel nama model/tabel/interface yang relevan]
+
+[Constraints]
+- Ikuti best practice keamanan (validasi input, hindari N+1 query, jangan hardcode secret).
+- Jangan tambahkan package eksternal baru kecuali benar-benar wajib.
+- Tangani edge cases: [misal: input tidak valid, akun diblokir, server error].
+
+[Format]
+1. Jelaskan singkat arsitektur/alur kerjanya (maks 5 poin).
+2. Tampilkan kode lengkap per file dengan nama path-nya.
+3. Berikan contoh request &amp; response JSON untuk skenario sukses dan error.</pre>
+        </div>
+      </div>
+
+      <div class="ptm-tpl-block">
+        <div class="ptm-tpl-head">
+          <span class="ptm-tpl-num">02</span>
+          <h3 class="ptm-tpl-title">Template Debugging Error Tanpa Rewrite Semua Kode (Root-Cause Rule)</h3>
+        </div>
+        <p class="ptm-tpl-desc">Wajib dipakai saat ketemu bug supaya AI tidak membongkar seluruh file dan malah memunculkan bug baru.</p>
+        <div class="prompt-portfolio-prompt-wrapper">
+          <div class="prompt-portfolio-prompt-header">
+            <div style="display: flex; align-items: center; gap: 0.65rem;">
+              <div style="display: flex; align-items: center; gap: 0.35rem;">
+                <span style="width: 10px; height: 10px; border-radius: 50%; background: #EF4444; display: inline-block;"></span>
+                <span style="width: 10px; height: 10px; border-radius: 50%; background: #F59E0B; display: inline-block;"></span>
+                <span style="width: 10px; height: 10px; border-radius: 50%; background: #10B981; display: inline-block;"></span>
+              </div>
+              <span class="prompt-portfolio-prompt-tag">Template 02 / Root-Cause Debugging</span>
+            </div>
+            <button type="button" class="prompt-portfolio-copy-btn">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:-2px;margin-right:4px;"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>Copy Prompt
+            </button>
+          </div>
+          <pre class="prompt-portfolio-prompt">[Context]
+- Stack &amp; versi: [misal: Next.js 15 App Router + TypeScript + Tailwind v4]
+- Yang seharusnya terjadi: [jelaskan ekspektasi]
+- Yang sebenarnya terjadi: [jelaskan bug yang muncul]
+- Pesan error / stack trace:
+"""
+[tempel pesan error lengkap di sini]
+"""
+
+- Potongan kode terkait:
+"""
+[tempel hanya bagian kode/fungsi yang relevan]
+"""
+
+[Task]
+Analisis 2-3 kemungkinan akar masalah (root cause) paling masuk akal, lalu tentukan penyebab utamanya.
+
+[Constraints]
+- JANGAN rewrite seluruh file.
+- Berikan perbaikan paling minimal dan aman tanpa mengubah behavior fitur lain.
+- Jika ada informasi yang masih kurang, tanya dulu sebelum menebak.
+
+[Format]
+1. Akar masalah (jelaskan singkat biar gue paham kenapa error ini muncul).
+2. Perbaikan minimal (tampilkan dalam bentuk diff atau baris yang berubah saja).
+3. Cara memverifikasi bahwa bug sudah benar-benar beres.</pre>
+        </div>
+      </div>
+
+      <div class="ptm-tpl-block">
+        <div class="ptm-tpl-head">
+          <span class="ptm-tpl-num">03</span>
+          <h3 class="ptm-tpl-title">Template Refactoring &amp; Clean Code (Constraints + Few-Shot)</h3>
+        </div>
+        <p class="ptm-tpl-desc">Dipakai untuk merapikan kode lama yang mulai sulit dibaca tanpa merusak logika bisnisnya.</p>
+        <div class="prompt-portfolio-prompt-wrapper">
+          <div class="prompt-portfolio-prompt-header">
+            <div style="display: flex; align-items: center; gap: 0.65rem;">
+              <div style="display: flex; align-items: center; gap: 0.35rem;">
+                <span style="width: 10px; height: 10px; border-radius: 50%; background: #EF4444; display: inline-block;"></span>
+                <span style="width: 10px; height: 10px; border-radius: 50%; background: #F59E0B; display: inline-block;"></span>
+                <span style="width: 10px; height: 10px; border-radius: 50%; background: #10B981; display: inline-block;"></span>
+              </div>
+              <span class="prompt-portfolio-prompt-tag">Template 03 / Refactoring &amp; Clean Code</span>
+            </div>
+            <button type="button" class="prompt-portfolio-copy-btn">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:-2px;margin-right:4px;"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>Copy Prompt
+            </button>
+          </div>
+          <pre class="prompt-portfolio-prompt">[Role]
+Bertindak sebagai Staff Software Engineer yang fokus pada maintainability dan clean code.
+
+[Task]
+Refactor kode di bawah ini agar lebih modular, mudah dibaca, dan gampang di-test.
+
+[Context]
+- Bahasa/Framework: [misal: TypeScript / PHP Laravel]
+- Masalah saat ini: [misal: fungsi terlalu panjang, nested if terlalu dalam, duplikasi logic]
+- Gaya kode di repo gue (Few-Shot):
+"""
+[opsional: tempel 10-20 baris contoh gaya coding di project lo]
+"""
+
+- Kode yang mau di-refactor:
+"""
+[tempel kode target di sini]
+"""
+
+[Constraints]
+- Behavior input &amp; output HARUS 100% sama (zero breaking change).
+- Jangan lakukan over-engineering (jangan bikin abstraksi berlebihan kalau belum perlu).
+
+[Format]
+1. Daftar masalah utama di kode lama (poin singkat).
+2. Kode hasil refactor yang sudah rapi.
+3. Ringkasan perubahan yang dilakukan dan alasannya.</pre>
+        </div>
+      </div>
+
+      <div class="ptm-tpl-block">
+        <div class="ptm-tpl-head">
+          <span class="ptm-tpl-num">04</span>
+          <h3 class="ptm-tpl-title">Template Code Review &amp; Security Audit Sebelum Merge</h3>
+        </div>
+        <p class="ptm-tpl-desc">Jadikan AI sebagai senior reviewer sebelum lo membuka Pull Request atau melakukan deploy ke production.</p>
+        <div class="prompt-portfolio-prompt-wrapper">
+          <div class="prompt-portfolio-prompt-header">
+            <div style="display: flex; align-items: center; gap: 0.65rem;">
+              <div style="display: flex; align-items: center; gap: 0.35rem;">
+                <span style="width: 10px; height: 10px; border-radius: 50%; background: #EF4444; display: inline-block;"></span>
+                <span style="width: 10px; height: 10px; border-radius: 50%; background: #F59E0B; display: inline-block;"></span>
+                <span style="width: 10px; height: 10px; border-radius: 50%; background: #10B981; display: inline-block;"></span>
+              </div>
+              <span class="prompt-portfolio-prompt-tag">Template 04 / Code Review &amp; Security</span>
+            </div>
+            <button type="button" class="prompt-portfolio-copy-btn">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:-2px;margin-right:4px;"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>Copy Prompt
+            </button>
+          </div>
+          <pre class="prompt-portfolio-prompt">[Role]
+Bertindak sebagai Principal Engineer &amp; Application Security Reviewer.
+
+[Task]
+Review potongan kode / git diff di bawah ini sebelum saya merge ke production.
+
+[Context]
+- Fitur: [jelaskan singkat fungsi perubahan ini]
+- Lingkungan: [misal: API publik dengan trafik menengah, menyimpan data transaksi]
+- Kode / Diff:
+"""
+[tempel kode atau git diff]
+"""
+
+[Fokus Audit]
+1. Bug tersembunyi &amp; race condition.
+2. Celah keamanan (auth, authorization/IDOR, SQL injection, XSS, validasi input, rate limit).
+3. Performa (N+1 query, memory leak, bottleneck).
+4. Edge cases yang belum ditangani.
+
+[Format]
+Kelompokkan temuan berdasarkan prioritas:
+- [CRITICAL] (wajib fix sebelum deploy)
+- [WARNING] (sebaiknya diperbaiki)
+- [NICE TO HAVE] (opsional)
+Sertakan saran perbaikan konkret untuk setiap temuan Critical &amp; Warning.</pre>
+        </div>
+      </div>
+
+      <div class="ptm-tpl-block">
+        <div class="ptm-tpl-head">
+          <span class="ptm-tpl-num">05</span>
+          <h3 class="ptm-tpl-title">Template System Design &amp; Pilih Arsitektur (Think-First + Trade-Off)</h3>
+        </div>
+        <p class="ptm-tpl-desc">Cocok untuk problem solving arsitektur supaya AI tidak berhenti di jawaban normatif "tergantung kebutuhan".</p>
+        <div class="prompt-portfolio-prompt-wrapper">
+          <div class="prompt-portfolio-prompt-header">
+            <div style="display: flex; align-items: center; gap: 0.65rem;">
+              <div style="display: flex; align-items: center; gap: 0.35rem;">
+                <span style="width: 10px; height: 10px; border-radius: 50%; background: #EF4444; display: inline-block;"></span>
+                <span style="width: 10px; height: 10px; border-radius: 50%; background: #F59E0B; display: inline-block;"></span>
+                <span style="width: 10px; height: 10px; border-radius: 50%; background: #10B981; display: inline-block;"></span>
+              </div>
+              <span class="prompt-portfolio-prompt-tag">Template 05 / System Design Trade-Off</span>
+            </div>
+            <button type="button" class="prompt-portfolio-copy-btn">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:-2px;margin-right:4px;"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>Copy Prompt
+            </button>
+          </div>
+          <pre class="prompt-portfolio-prompt">[Role]
+Bertindak sebagai Pragmatic Software Architect.
+
+[Context]
+- Produk: [misal: aplikasi SaaS kasir UMKM]
+- Skala saat ini: [misal: 5.000 user aktif/hari, tim developer 2 orang, budget infra terbatas]
+- Masalah / keputusan yang dihadapi: [misal: dashboard laporan mulai lambat 6 detik, bingung antara tambah Redis cache atau optimasi index PostgreSQL dulu]
+
+[Task]
+Bandingkan opsi [Opsi A] vs [Opsi B] (dan sebutkan jika ada Opsi C yang lebih masuk akal untuk skala kami).
+
+[Constraints]
+- Hindari jawaban normatif "tergantung kebutuhan".
+- Prioritaskan solusi yang paling realistis untuk ukuran tim dan budget saat ini.
+
+[Format]
+1. Tabel perbandingan (Kompleksitas, Biaya Infra, Dampak Performa, Risiko Maintenance).
+2. Rekomendasi keputusan paling masuk akal untuk sekarang.
+3. Roadmap bertahap: apa yang dikerjakan minggu ini vs kapan baru perlu naik skala.</pre>
+        </div>
+      </div>
+
+      <div class="ptm-tpl-block">
+        <div class="ptm-tpl-head">
+          <span class="ptm-tpl-num">06</span>
+          <h3 class="ptm-tpl-title">Template Bikin UI Komponen Modern &amp; Responsive</h3>
+        </div>
+        <p class="ptm-tpl-desc">Agar output frontend dari AI tidak kaku, lengkap state-nya, dan rapi di semua ukuran layar.</p>
+        <div class="prompt-portfolio-prompt-wrapper">
+          <div class="prompt-portfolio-prompt-header">
+            <div style="display: flex; align-items: center; gap: 0.65rem;">
+              <div style="display: flex; align-items: center; gap: 0.35rem;">
+                <span style="width: 10px; height: 10px; border-radius: 50%; background: #EF4444; display: inline-block;"></span>
+                <span style="width: 10px; height: 10px; border-radius: 50%; background: #F59E0B; display: inline-block;"></span>
+                <span style="width: 10px; height: 10px; border-radius: 50%; background: #10B981; display: inline-block;"></span>
+              </div>
+              <span class="prompt-portfolio-prompt-tag">Template 06 / Modern UI Component</span>
+            </div>
+            <button type="button" class="prompt-portfolio-copy-btn">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:-2px;margin-right:4px;"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>Copy Prompt
+            </button>
+          </div>
+          <pre class="prompt-portfolio-prompt">[Role]
+Bertindak sebagai Senior Frontend Engineer &amp; UI Designer.
+
+[Task]
+Buat komponen [nama komponen, misal: Pricing Card / Dashboard Table dengan filter &amp; pagination].
+
+[Context]
+- Stack: [misal: React + TypeScript + Tailwind CSS v4]
+- Arah visual: [misal: dark mode minimalis, base #131313, accent emerald, tipografi bersih, tanpa gradient berlebihan]
+- Data yang ditampilkan: [sebutkan field datanya]
+
+[Constraints]
+- Wajib responsive untuk mobile (375px) dan desktop (1440px).
+- Sertakan state lengkap: default, loading (skeleton), empty state, dan error state.
+- Pastikan aksesibilitas dasar (kontras teks jelas, keyboard-friendly, semantic HTML).
+
+[Format]
+Berikan kode komponen siap pakai + contoh dummy data untuk langsung dicoba.</pre>
+        </div>
+      </div>
+
+      <div class="ptm-tpl-block">
+        <div class="ptm-tpl-head">
+          <span class="ptm-tpl-num">07</span>
+          <h3 class="ptm-tpl-title">Template Bikin Unit &amp; Feature Test Cases</h3>
+        </div>
+        <p class="ptm-tpl-desc">Daripada cuma mengetes skenario normal (happy path), paksa AI memetakan skenario validasi, keamanan, dan edge cases.</p>
+        <div class="prompt-portfolio-prompt-wrapper">
+          <div class="prompt-portfolio-prompt-header">
+            <div style="display: flex; align-items: center; gap: 0.65rem;">
+              <div style="display: flex; align-items: center; gap: 0.35rem;">
+                <span style="width: 10px; height: 10px; border-radius: 50%; background: #EF4444; display: inline-block;"></span>
+                <span style="width: 10px; height: 10px; border-radius: 50%; background: #F59E0B; display: inline-block;"></span>
+                <span style="width: 10px; height: 10px; border-radius: 50%; background: #10B981; display: inline-block;"></span>
+              </div>
+              <span class="prompt-portfolio-prompt-tag">Template 07 / Automated Test Suite</span>
+            </div>
+            <button type="button" class="prompt-portfolio-copy-btn">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:-2px;margin-right:4px;"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>Copy Prompt
+            </button>
+          </div>
+          <pre class="prompt-portfolio-prompt">[Role]
+Bertindak sebagai QA Automation &amp; Backend Engineer.
+
+[Task]
+Buatkan daftar skenario test sekaligus kode automated test untuk fitur [nama fitur].
+
+[Context]
+- Framework test: [misal: Pest / PHPUnit / Vitest / Playwright]
+- Kode yang diuji:
+"""
+[tempel fungsi / controller / service]
+"""
+
+[Constraints]
+Wajib mencakup 4 kategori:
+1. Happy path (alur normal berhasil).
+2. Validation failure (input kosong, format salah, tipe data keliru).
+3. Authorization / security (akses tanpa login, akses data milik user lain).
+4. Edge cases (data duplikat, batas karakter maksimum, null value).
+
+[Format]
+1. Ringkasan matriks test cases (bullet singkat).
+2. Kode test lengkap yang siap dijalankan.</pre>
+        </div>
+      </div>
+
+      <div class="ptm-tpl-block">
+        <div class="ptm-tpl-head">
+          <span class="ptm-tpl-num">08</span>
+          <h3 class="ptm-tpl-title">Template Optimasi Query Database Lambat</h3>
+        </div>
+        <p class="ptm-tpl-desc">Sangat berguna ketika aplikasi mulai terasa lambat seiring bertambahnya jumlah baris di database.</p>
+        <div class="prompt-portfolio-prompt-wrapper">
+          <div class="prompt-portfolio-prompt-header">
+            <div style="display: flex; align-items: center; gap: 0.65rem;">
+              <div style="display: flex; align-items: center; gap: 0.35rem;">
+                <span style="width: 10px; height: 10px; border-radius: 50%; background: #EF4444; display: inline-block;"></span>
+                <span style="width: 10px; height: 10px; border-radius: 50%; background: #F59E0B; display: inline-block;"></span>
+                <span style="width: 10px; height: 10px; border-radius: 50%; background: #10B981; display: inline-block;"></span>
+              </div>
+              <span class="prompt-portfolio-prompt-tag">Template 08 / Database Query Tuning</span>
+            </div>
+            <button type="button" class="prompt-portfolio-copy-btn">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:-2px;margin-right:4px;"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>Copy Prompt
+            </button>
+          </div>
+          <pre class="prompt-portfolio-prompt">[Role]
+Bertindak sebagai Database Performance Engineer ([PostgreSQL / MySQL]).
+
+[Task]
+Analisis dan optimasi query berikut karena waktu eksekusinya lambat ([sebutkan durasi, misal: &gt;3 detik]).
+
+[Context]
+- Jumlah data: [misal: tabel orders 1,2 juta baris, users 80 ribu baris]
+- Query / ORM saat ini:
+"""
+[tempel SQL atau query Eloquent/Prisma]
+"""
+- Schema &amp; index saat ini:
+"""
+[tempel struktur kolom &amp; index yang sudah ada]
+"""
+
+[Format]
+1. Penyebab utama query ini lambat.
+2. Query versi optimal (SQL dan/atau versi ORM).
+3. Rekomendasi composite index yang tepat (beserta alasan urutan kolomnya).
+4. Hal yang perlu dicek menggunakan EXPLAIN ANALYZE.</pre>
+        </div>
+      </div>
+
+      <div class="ptm-tpl-block">
+        <div class="ptm-tpl-head">
+          <span class="ptm-tpl-num">09</span>
+          <h3 class="ptm-tpl-title">Template Bikin Dokumentasi Teknis &amp; README Project</h3>
+        </div>
+        <p class="ptm-tpl-desc">Membantu repo portfolio atau project kantor tampil profesional tanpa menyita waktu berjam-jam.</p>
+        <div class="prompt-portfolio-prompt-wrapper">
+          <div class="prompt-portfolio-prompt-header">
+            <div style="display: flex; align-items: center; gap: 0.65rem;">
+              <div style="display: flex; align-items: center; gap: 0.35rem;">
+                <span style="width: 10px; height: 10px; border-radius: 50%; background: #EF4444; display: inline-block;"></span>
+                <span style="width: 10px; height: 10px; border-radius: 50%; background: #F59E0B; display: inline-block;"></span>
+                <span style="width: 10px; height: 10px; border-radius: 50%; background: #10B981; display: inline-block;"></span>
+              </div>
+              <span class="prompt-portfolio-prompt-tag">Template 09 / Technical README</span>
+            </div>
+            <button type="button" class="prompt-portfolio-copy-btn">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:-2px;margin-right:4px;"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>Copy Prompt
+            </button>
+          </div>
+          <pre class="prompt-portfolio-prompt">[Role]
+Bertindak sebagai Technical Writer untuk tim engineering.
+
+[Task]
+Susun file README.md yang jelas dan rapi agar developer baru bisa menjalankan project ini dalam waktu kurang dari 5 menit.
+
+[Context]
+- Nama project &amp; tujuan singkat: [isi di sini]
+- Tech stack: [isi di sini]
+- Struktur folder / package.json / .env.example:
+"""
+[tempel struktur singkat &amp; daftar env variable tanpa nilai rahasia]
+"""
+
+[Format]
+Gunakan format Markdown rapi dengan bagian:
+1. Ringkasan &amp; Fitur Utama
+2. Tech Stack
+3. Prasyarat &amp; Cara Instalasi Lokal (step-by-step)
+4. Daftar Environment Variables (dalam bentuk tabel)
+5. Daftar Endpoint / Perintah Penting</pre>
+        </div>
+      </div>
+
+      <div class="ptm-tpl-block">
+        <div class="ptm-tpl-head">
+          <span class="ptm-tpl-num">10</span>
+          <h3 class="ptm-tpl-title">Template Belajar Konsep Baru (AI sebagai Mentor, Bukan Tukang Jawab)</h3>
+        </div>
+        <p class="ptm-tpl-desc">Gunakan template ini supaya AI benar-benar menajamkan pemahaman lo, bukan membuat ketergantungan.</p>
+        <div class="prompt-portfolio-prompt-wrapper">
+          <div class="prompt-portfolio-prompt-header">
+            <div style="display: flex; align-items: center; gap: 0.65rem;">
+              <div style="display: flex; align-items: center; gap: 0.35rem;">
+                <span style="width: 10px; height: 10px; border-radius: 50%; background: #EF4444; display: inline-block;"></span>
+                <span style="width: 10px; height: 10px; border-radius: 50%; background: #F59E0B; display: inline-block;"></span>
+                <span style="width: 10px; height: 10px; border-radius: 50%; background: #10B981; display: inline-block;"></span>
+              </div>
+              <span class="prompt-portfolio-prompt-tag">Template 10 / Mentor Mode</span>
+            </div>
+            <button type="button" class="prompt-portfolio-copy-btn">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:-2px;margin-right:4px;"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>Copy Prompt
+            </button>
+          </div>
+          <pre class="prompt-portfolio-prompt">[Role]
+Bertindak sebagai Mentor Engineering yang sabar, praktikal, dan menjelaskan konsep rumit dengan analogi sederhana.
+
+[Task]
+Ajarkan saya konsep [topik, misal: Laravel Queue &amp; Worker / React Server Components / JWT vs Session] dari dasar sampai paham cara pakainya di dunia nyata.
+
+[Context]
+- Level saya saat ini: [misal: sudah paham CRUD dasar, tapi belum pernah pakai di production]
+- Tujuan belajar: [misal: mau implementasi di project SaaS sendiri]
+
+[Constraints]
+- JANGAN langsung beri solusi kode lengkap tanpa penjelasan.
+- Jelaskan pakai bahasa Indonesia santai, analogi nyata, dan 1 contoh kode paling sederhana.
+
+[Format]
+1. Penjelasan inti (kenapa konsep ini ada dan masalah apa yang diselesaikannya).
+2. Contoh implementasi paling sederhana.
+3. Kesalahan umum pemula yang harus dihindari.
+4. Berikan 3 soal latihan bertahap untuk menguji pemahaman saya (tanpa jawabannya dulu).</pre>
+        </div>
+      </div>
+
+      <h2 class="ptm-section-title">Checklist 5 Detik Sebelum Tekan Enter</h2>
+      <p>Tidak semua prompt harus sepanjang template di atas. Sebelum mengirim prompt coding apa pun, pastikan minimal 4 hal ini terjawab:</p>
+
+      <div class="ptm-checklist-grid">
+        <div class="ptm-check-card">
+          <span class="ptm-check-num">01</span>
+          <p><strong>Stack &amp; versi</strong> sudah disebutkan secara jelas?</p>
+        </div>
+        <div class="ptm-check-card">
+          <span class="ptm-check-num">02</span>
+          <p><strong>Task spesifik</strong>, bukan kalimat perintah yang mengambang?</p>
+        </div>
+        <div class="ptm-check-card">
+          <span class="ptm-check-num">03</span>
+          <p><strong>Constraints</strong> (hal yang tidak boleh diubah AI) sudah ditulis?</p>
+        </div>
+        <div class="ptm-check-card">
+          <span class="ptm-check-num">04</span>
+          <p><strong>Format output</strong> sudah sesuai dengan kebutuhan lo?</p>
+        </div>
+      </div>
+
+      <div class="ptm-callout">
+        <p><strong>Ingat:</strong> Prompt yang bagus bukan soal seberapa panjang kalimatnya, melainkan seberapa jernih lo memahami masalah yang mau diselesaikan.</p>
+      </div>
+
+      <div class="ptm-cta">
+        <h2>Punya Template Prompt Andalan Sendiri?</h2>
+        <p>Bagikan di kolom komentar Instagram atau follow saya untuk dapetin lebih banyak template prompt engineering dan workflow coding AI yang teruji di project nyata.</p>
+        <a href="https://instagram.com/adityafakhrii" target="_blank" rel="noopener noreferrer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+          Follow @adityafakhrii di Instagram
+        </a>
+      </div>
+    `,
+    date: "28 Nov 2026",
+    isoDate: "2026-11-28T06:00:00.000Z",
+    readTime: "10 min",
+    category: "AI & Technology",
+    author: "Aditya Fakhri Riansyah",
+    tags: ["Prompt Engineering", "AI Coding", "Debugging", "Code Review", "RTCF", "2026"],
+    imageSrc: "/images/blog/10-template-prompt-ai-coding-debugging.webp",
+    relatedPosts: ["prompt-engineering-guide-2026", "my-ai-developer-stack-2026", "7-ai-tools-developer-2026"],
+  },
+
+  "roadmap-belajar-coding-2026": {
+    title: "Roadmap Belajar Coding dari Nol di 2026 (Realistis, Anti Tutorial Hell, & AI-Ready)",
+    excerpt: "Panduan lengkap step-by-step belajar coding dari nol di era AI: mulai dari logika, HTML/CSS, JavaScript, Git, 1 framework, hingga cara sehat pakai AI sebagai co-pilot lengkap dengan resource gratis dan prompt tutor.",
+    content: `
+      <style>
+        .rdm-hero { padding: 2rem 1.85rem; border-radius: 1.15rem; background: linear-gradient(135deg, hsl(var(--muted)) 0%, hsl(var(--card)) 100%); border: 1px solid hsl(var(--border)); margin-bottom: 2.25rem; box-sizing: border-box; max-width: 100%; }
+        .rdm-badge { display: inline-flex; align-items: center; gap: 0.45rem; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; padding: 0.28rem 0.75rem; border-radius: 9999px; background: hsl(var(--primary)/0.1); color: hsl(var(--primary)); margin-bottom: 0.9rem; }
+        .rdm-hero h2 { color: hsl(var(--foreground)) !important; font-size: 1.45rem; margin: 0 0 0.75rem 0 !important; font-weight: 800; letter-spacing: -0.02em; line-height: 1.35; }
+        .rdm-hero p { color: hsl(var(--foreground)) !important; font-size: 1rem; line-height: 1.75; margin: 0 0 0.85rem 0; }
+        .rdm-hero ol { padding-left: 1.25rem; margin: 0.5rem 0 0.85rem 0; }
+        .rdm-hero li { font-size: 0.96rem; line-height: 1.7; color: hsl(var(--foreground)) !important; margin-bottom: 0.25rem; }
+        .rdm-section-title { font-size: 1.35rem; font-weight: 800; margin: 2.75rem 0 1rem 0; color: hsl(var(--foreground)) !important; border-left: 4px solid hsl(var(--primary)); padding-left: 0.85rem; line-height: 1.25; }
+        .rdm-table-wrap { width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 1.5rem 0 1.25rem 0; border-radius: 1rem; border: 1px solid hsl(var(--border)); background: hsl(var(--card)); box-sizing: border-box; }
+        .rdm-table { min-width: 640px; width: 100%; border-collapse: collapse; font-size: 0.91rem; text-align: left; }
+        .rdm-table thead { background: hsl(var(--muted)); }
+        .rdm-table th { padding: 0.9rem 1.1rem; font-weight: 700; color: hsl(var(--foreground)) !important; border-bottom: 1px solid hsl(var(--border)); white-space: nowrap; }
+        .rdm-table td { padding: 0.85rem 1.1rem; color: hsl(var(--foreground)) !important; border-bottom: 1px solid hsl(var(--border)); line-height: 1.6; vertical-align: top; }
+        .rdm-table tr:last-child td { border-bottom: none; }
+        .rdm-callout { padding: 1.2rem 1.35rem; border-radius: 0.9rem; border-left: 4px solid hsl(var(--primary)); background: hsl(var(--muted)); margin: 1.25rem 0 2rem 0; }
+        .rdm-callout p { margin: 0; font-size: 0.96rem; line-height: 1.7; color: hsl(var(--foreground)) !important; }
+        .rdm-stage-card { padding: 1.65rem; border-radius: 1rem; background: hsl(var(--card)); border: 1px solid hsl(var(--border)); margin-bottom: 1.65rem; box-sizing: border-box; max-width: 100%; }
+        .rdm-stage-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem; margin-bottom: 0.9rem; padding-bottom: 0.8rem; border-bottom: 1px solid hsl(var(--border)/0.7); }
+        .rdm-stage-title-wrap { display: flex; align-items: center; gap: 0.75rem; }
+        .rdm-stage-num { display: inline-flex; align-items: center; justify-content: center; min-width: 34px; height: 34px; border-radius: 8px; background: hsl(var(--primary)); color: hsl(var(--primary-foreground)); font-size: 0.85rem; font-weight: 800; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; flex-shrink: 0; }
+        .rdm-stage-card h3 { font-size: 1.18rem; font-weight: 800; margin: 0 !important; color: hsl(var(--foreground)) !important; }
+        .rdm-duration { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.75rem; font-weight: 700; padding: 0.25rem 0.7rem; border-radius: 9999px; background: hsl(var(--muted)); color: hsl(var(--muted-foreground)); border: 1px solid hsl(var(--border)); }
+        .rdm-subhead { font-size: 0.84rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: hsl(var(--muted-foreground)); margin: 1rem 0 0.45rem 0 !important; }
+        .rdm-list { padding-left: 1.25rem; margin: 0 0 0.85rem 0; }
+        .rdm-list li { font-size: 0.95rem; line-height: 1.7; color: hsl(var(--foreground)) !important; margin-bottom: 0.35rem; }
+        .rdm-output-box { padding: 1rem 1.2rem; border-radius: 0.75rem; background: hsl(var(--muted)/0.55); border: 1px solid hsl(var(--border)); margin: 1rem 0; }
+        .rdm-output-box p, .rdm-output-box li { font-size: 0.93rem; line-height: 1.65; color: hsl(var(--foreground)) !important; margin: 0; }
+        .rdm-output-box ol { padding-left: 1.25rem; margin: 0.45rem 0 0 0; }
+        .rdm-res-links { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.65rem; }
+        .rdm-res-link { display: inline-flex; align-items: center; gap: 0.35rem; font-size: 0.84rem; font-weight: 600; padding: 0.4rem 0.8rem; border-radius: 0.55rem; background: hsl(var(--background)); border: 1px solid hsl(var(--border)); color: hsl(var(--foreground)) !important; text-decoration: none !important; transition: border-color 0.15s ease; }
+        .rdm-res-link:hover { border-color: hsl(var(--primary)); color: hsl(var(--primary)) !important; }
+        .rdm-formula-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin: 1.25rem 0 2rem 0; }
+        .rdm-formula-card { padding: 1.2rem; border-radius: 0.9rem; background: hsl(var(--card)); border: 1px solid hsl(var(--border)); }
+        .rdm-formula-card span { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.75rem; font-weight: 700; color: hsl(var(--primary)); display: block; margin-bottom: 0.35rem; }
+        .rdm-formula-card p { font-size: 0.93rem; line-height: 1.65; color: hsl(var(--foreground)) !important; margin: 0; }
+        .rdm-checklist { display: flex; flex-direction: column; gap: 0.75rem; margin: 1.25rem 0 2rem 0; }
+        .rdm-check-item { display: flex; align-items: flex-start; gap: 0.8rem; padding: 1rem 1.2rem; border-radius: 0.85rem; background: hsl(var(--card)); border: 1px solid hsl(var(--border)); cursor: pointer; font-size: 0.95rem; line-height: 1.65; color: hsl(var(--foreground)); transition: border-color 0.15s ease; }
+        .rdm-check-item:hover { border-color: hsl(var(--primary)/0.5); }
+        .rdm-check-item input[type="checkbox"] { width: 18px; height: 18px; margin-top: 0.2rem; accent-color: hsl(var(--primary)); cursor: pointer; flex-shrink: 0; }
+        .rdm-cta { margin-top: 3rem; padding: 2.25rem 1.75rem; border-radius: 1.15rem; background: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--primary)/0.88) 100%); text-align: center; color: hsl(var(--primary-foreground)); box-sizing: border-box; max-width: 100%; }
+        .rdm-cta h2 { color: hsl(var(--primary-foreground)) !important; font-size: 1.4rem; margin: 0 0 0.5rem 0 !important; font-weight: 800; }
+        .rdm-cta p { color: hsl(var(--primary-foreground)/0.92) !important; margin: 0 0 1.35rem 0; font-size: 0.96rem; line-height: 1.65; }
+        .rdm-cta a { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; background: hsl(var(--background)); color: hsl(var(--foreground)) !important; font-weight: 700; padding: 0.8rem 1.65rem; border-radius: 9999px; text-decoration: none !important; font-size: 0.9rem; min-height: 44px; transition: transform 0.15s ease; }
+        .rdm-cta a:hover { transform: translateY(-2px); }
+        @media (max-width: 640px) {
+          .rdm-hero { padding: 1.35rem 1.1rem; }
+          .rdm-stage-card { padding: 1.2rem 1rem; }
+          .rdm-formula-grid { grid-template-columns: 1fr; }
+        }
+      </style>
+
+      <div class="rdm-hero">
+        <div class="rdm-badge">Learning Roadmap 2026</div>
+        <h2>Belajar Coding dari Nol Tanpa Terjebak Tutorial Hell</h2>
+        <p>Kalau lo mampir ke halaman ini gara-gara komen <strong>ROADMAP</strong> di Instagram <a href="https://instagram.com/adityafakhrii" target="_blank" rel="noopener noreferrer">@adityafakhrii</a>, selamat datang!</p>
+        <p>Banyak pemula hari ini bingung mulai dari mana. AI bisa menulis ratusan baris kode dalam hitungan detik, sementara tutorial YouTube jumlahnya ribuan. Akibatnya banyak yang terjebak di tiga pola ini:</p>
+        <ol>
+          <li>Langsung loncat ke framework sebelum paham pondasi.</li>
+          <li>Menonton 50 video tutorial, tetapi belum punya satu pun project yang selesai.</li>
+          <li>Memakai AI untuk copy-paste kode tanpa mengerti cara kerjanya.</li>
+        </ol>
+        <p style="margin-bottom:0;">Kalau hari ini gue harus mengulang belajar coding dari nol di 2026, ini peta jalan paling realistis yang bakal gue jalankan.</p>
+      </div>
+
+      <h2 class="rdm-section-title">Ringkasan Peta Jalan (6 Tahap • ~4 Bulan Fokus)</h2>
+
+      <div class="rdm-table-wrap">
+        <table class="rdm-table">
+          <thead>
+            <tr>
+              <th>Tahap</th>
+              <th>Fokus Utama</th>
+              <th>Estimasi Waktu</th>
+              <th>Output Wajib (Bukti Paham)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>01</strong></td><td>Logika &amp; Dasar Pemrograman</td><td>Minggu 1–2</td><td>15–20 soal algoritma dasar dikerjakan sendiri</td></tr>
+            <tr><td><strong>02</strong></td><td>HTML &amp; CSS Modern</td><td>Minggu 3–4</td><td>2 landing page responsif (mobile &amp; desktop)</td></tr>
+            <tr><td><strong>03</strong></td><td>JavaScript Fundamental</td><td>Bulan 2</td><td>1 web app interaktif pakai Public API</td></tr>
+            <tr><td><strong>04</strong></td><td>Git, GitHub &amp; Terminal</td><td>Paralel (1 Minggu)</td><td>Semua project ada di repo GitHub + README rapi</td></tr>
+            <tr><td><strong>05</strong></td><td>Pilih 1 Framework + Database &amp; Deploy</td><td>Bulan 3–4</td><td>1 aplikasi fullstack live online</td></tr>
+            <tr><td><strong>06</strong></td><td>AI sebagai Co-Pilot, Bukan Joki</td><td>Bulan 4+</td><td>Workflow coding 3x lebih cepat &amp; tetap paham 100% kode</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="rdm-callout">
+        <p><strong>Catatan:</strong> Estimasi di atas mengasumsikan konsistensi belajar <strong>1,5 sampai 2 jam per hari</strong>. Kalau waktunya lebih terbatas karena kuliah atau bekerja, tidak masalah. Yang menentukan hasil adalah konsistensi membangun project, bukan balapan cepat-cepatan.</p>
+      </div>
+
+      <h2 class="rdm-section-title">Panduan Detail Setiap Tahap</h2>
+
+      <div class="rdm-stage-card">
+        <div class="rdm-stage-head">
+          <div class="rdm-stage-title-wrap">
+            <span class="rdm-stage-num">01</span>
+            <h3>Logika &amp; Dasar Pemrograman</h3>
+          </div>
+          <span class="rdm-duration">Minggu 1–2</span>
+        </div>
+        <p>Sebelum memilih bahasa pemrograman terbaik, pahami dulu cara komputer berpikir. Bahasa bisa berganti, tetapi logika pemrograman berlaku di mana saja.</p>
+        <p class="rdm-subhead">Materi Wajib</p>
+        <ul class="rdm-list">
+          <li>Variabel dan tipe data (string, number, boolean, array/list, object/map).</li>
+          <li>Operator perbandingan dan logika (<code>&amp;&amp;</code>, <code>||</code>, <code>!</code>).</li>
+          <li>Percabangan (<code>if / else</code>, <code>switch</code>) serta perulangan (<code>for</code>, <code>while</code>).</li>
+          <li>Fungsi (parameter, return value, memecah masalah besar menjadi fungsi kecil).</li>
+          <li>Cara membaca pesan error tanpa panik.</li>
+        </ul>
+        <div class="rdm-output-box">
+          <p><strong>Output Wajib:</strong> Selesaikan 15 sampai 20 soal logika dasar sendiri tanpa menyontek AI (FizzBuzz, cek bilangan prima, hitung total keranjang belanja + diskon, balik string, cari nilai terbesar di array).</p>
+        </div>
+        <p class="rdm-subhead">Resource Gratis Rekomendasi</p>
+        <div class="rdm-res-links">
+          <a href="https://cs50.harvard.edu/x/" target="_blank" rel="noopener noreferrer" class="rdm-res-link">CS50x Harvard (Week 0–1)</a>
+          <a href="https://exercism.org/" target="_blank" rel="noopener noreferrer" class="rdm-res-link">Exercism Track</a>
+          <a href="https://www.youtube.com/@sandhikagalihWPU" target="_blank" rel="noopener noreferrer" class="rdm-res-link">Web Programming UNPAS</a>
+        </div>
+      </div>
+
+      <div class="rdm-stage-card">
+        <div class="rdm-stage-head">
+          <div class="rdm-stage-title-wrap">
+            <span class="rdm-stage-num">02</span>
+            <h3>HTML &amp; CSS Modern</h3>
+          </div>
+          <span class="rdm-duration">Minggu 3–4</span>
+        </div>
+        <p>Target tahap ini bukan menghafal semua properti CSS, melainkan mampu menerjemahkan desain antarmuka menjadi halaman web yang rapi di HP maupun laptop.</p>
+        <p class="rdm-subhead">Materi Wajib</p>
+        <ul class="rdm-list">
+          <li>Semantic HTML (<code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;article&gt;</code>, <code>&lt;footer&gt;</code>), form, dan aksesibilitas dasar.</li>
+          <li>CSS Box Model (<code>margin</code>, <code>padding</code>, <code>border</code>, <code>box-sizing: border-box</code>).</li>
+          <li>Layout modern dengan Flexbox (1 dimensi) dan CSS Grid (2 dimensi).</li>
+          <li>Responsive design: media queries, satuan relatif (<code>rem</code>, <code>%</code>, <code>vw/vh</code>), dan pendekatan mobile-first.</li>
+          <li>Chrome DevTools untuk inspeksi elemen saat layout berantakan.</li>
+        </ul>
+        <div class="rdm-output-box">
+          <p><strong>Output Wajib:</strong> Slicing 2 halaman web nyata dari nol tanpa copy-paste template:</p>
+          <ol>
+            <li>Personal Link-in-Bio atau portfolio sederhana (profil, daftar project, kontak).</li>
+            <li>Landing page produk UMKM / SaaS (hero, 3 fitur, testimoni, pricing, footer) yang rapi di layar HP.</li>
+          </ol>
+        </div>
+        <p class="rdm-subhead">Resource Gratis Rekomendasi</p>
+        <div class="rdm-res-links">
+          <a href="https://developer.mozilla.org/en-US/docs/Learn" target="_blank" rel="noopener noreferrer" class="rdm-res-link">MDN Learn HTML &amp; CSS</a>
+          <a href="https://flexboxfroggy.com/" target="_blank" rel="noopener noreferrer" class="rdm-res-link">Flexbox Froggy</a>
+          <a href="https://cssgridgarden.com/" target="_blank" rel="noopener noreferrer" class="rdm-res-link">Grid Garden</a>
+          <a href="https://www.frontendmentor.io/" target="_blank" rel="noopener noreferrer" class="rdm-res-link">Frontend Mentor</a>
+        </div>
+      </div>
+
+      <div class="rdm-stage-card">
+        <div class="rdm-stage-head">
+          <div class="rdm-stage-title-wrap">
+            <span class="rdm-stage-num">03</span>
+            <h3>JavaScript Fundamental</h3>
+          </div>
+          <span class="rdm-duration">Bulan 2</span>
+        </div>
+        <p>Jembatan terpenting dalam web development. Jangan terburu-buru masuk ke React, Next.js, atau Vue sebelum nyaman dengan JavaScript murni.</p>
+        <p class="rdm-subhead">Materi Wajib</p>
+        <ul class="rdm-list">
+          <li>Modern JS (ES6+): <code>let</code>/<code>const</code>, arrow function, template literal, destructuring, spread/rest operator.</li>
+          <li>Array methods paling terpakai di dunia kerja: <code>.map()</code>, <code>.filter()</code>, <code>.reduce()</code>, <code>.find()</code>.</li>
+          <li>DOM Manipulation &amp; Events: menangkap klik tombol, membaca input form, mengubah isi HTML secara dinamis.</li>
+          <li>Asynchronous JS: Promise, <code>async/await</code>, <code>try/catch</code>, dan <code>fetch()</code> API + format JSON.</li>
+          <li><code>localStorage</code> untuk menyimpan data sederhana di browser.</li>
+        </ul>
+        <div class="rdm-output-box">
+          <p><strong>Output Wajib:</strong> Bangun 1 web app interaktif yang terhubung ke Public API asli, seperti pencari film (OMDb / TMDB), aplikasi cuaca 5 hari (Open-Meteo API), atau expense tracker pribadi dengan filter dan <code>localStorage</code>.</p>
+        </div>
+        <p class="rdm-subhead">Resource Gratis Rekomendasi</p>
+        <div class="rdm-res-links">
+          <a href="https://javascript.info/" target="_blank" rel="noopener noreferrer" class="rdm-res-link">JavaScript.info</a>
+          <a href="https://www.freecodecamp.org/" target="_blank" rel="noopener noreferrer" class="rdm-res-link">freeCodeCamp</a>
+          <a href="https://www.theodinproject.com/" target="_blank" rel="noopener noreferrer" class="rdm-res-link">The Odin Project</a>
+        </div>
+      </div>
+
+      <div class="rdm-stage-card">
+        <div class="rdm-stage-head">
+          <div class="rdm-stage-title-wrap">
+            <span class="rdm-stage-num">04</span>
+            <h3>Git, GitHub &amp; Terminal</h3>
+          </div>
+          <span class="rdm-duration">Paralel • 1 Minggu</span>
+        </div>
+        <p>Bisa dipelajari paralel saat masuk JavaScript. Di dunia kerja, developer yang tidak menguasai Git akan kesulitan berkolaborasi di dalam tim.</p>
+        <p class="rdm-subhead">Materi Wajib</p>
+        <ul class="rdm-list">
+          <li>Navigasi dasar terminal (<code>cd</code>, <code>ls</code>/<code>dir</code>, <code>mkdir</code>, menjalankan script).</li>
+          <li>Alur dasar Git: <code>git init</code>, <code>git status</code>, <code>git add</code>, <code>git commit</code>, <code>git log</code>.</li>
+          <li>Kolaborasi: <code>git branch</code>, <code>git checkout</code>/<code>switch</code>, <code>git merge</code>, <code>git pull</code>, <code>git push</code>, dan menyelesaikan merge conflict sederhana.</li>
+          <li>Menulis <code>README.md</code> yang jelas berisi deskripsi project, screenshot, cara jalanin lokal, dan link demo.</li>
+        </ul>
+
+        <div class="prompt-portfolio-prompt-wrapper" style="margin: 1rem 0;">
+          <div class="prompt-portfolio-prompt-header">
+            <div style="display: flex; align-items: center; gap: 0.65rem;">
+              <div style="display: flex; align-items: center; gap: 0.35rem;">
+                <span style="width: 10px; height: 10px; border-radius: 50%; background: #EF4444; display: inline-block;"></span>
+                <span style="width: 10px; height: 10px; border-radius: 50%; background: #F59E0B; display: inline-block;"></span>
+                <span style="width: 10px; height: 10px; border-radius: 50%; background: #10B981; display: inline-block;"></span>
+              </div>
+              <span class="prompt-portfolio-prompt-tag">Git Daily Workflow</span>
+            </div>
+            <button type="button" class="prompt-portfolio-copy-btn">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:-2px;margin-right:4px;"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>Copy Commands
+            </button>
+          </div>
+          <pre class="prompt-portfolio-prompt">git status
+git checkout -b feat/nama-fitur
+git add .
+git commit -m "feat: deskripsi perubahan yang jelas"
+git push -u origin feat/nama-fitur</pre>
+        </div>
+
+        <div class="rdm-output-box">
+          <p><strong>Output Wajib:</strong> Semua project dari Tahap 02 dan 03 sudah masuk ke GitHub dengan pesan commit yang rapi (hindari pesan seperti "update" atau "final beneran"), lengkap dengan README dan link live demo.</p>
+        </div>
+        <p class="rdm-subhead">Resource Gratis Rekomendasi</p>
+        <div class="rdm-res-links">
+          <a href="https://learngitbranching.js.org/" target="_blank" rel="noopener noreferrer" class="rdm-res-link">Learn Git Branching</a>
+          <a href="https://skills.github.com/" target="_blank" rel="noopener noreferrer" class="rdm-res-link">GitHub Skills</a>
+        </div>
+      </div>
+
+      <div class="rdm-stage-card">
+        <div class="rdm-stage-head">
+          <div class="rdm-stage-title-wrap">
+            <span class="rdm-stage-num">05</span>
+            <h3>Pilih 1 Framework + Database &amp; Deploy</h3>
+          </div>
+          <span class="rdm-duration">Bulan 3–4</span>
+        </div>
+        <p>Kesalahan paling umum pemula adalah mencoba belajar lima framework sekaligus. Cukup pilih SATU jalur dulu sampai berhasil meluncurkan satu aplikasi fullstack ke internet.</p>
+        <p class="rdm-subhead">Pilih Salah Satu Jalur</p>
+        <ul class="rdm-list">
+          <li><strong>Jalur A (JavaScript Fullstack):</strong> Tailwind CSS + React / Next.js + TypeScript + PostgreSQL (Supabase / Neon) &rarr; deploy ke Vercel.</li>
+          <li><strong>Jalur B (PHP Fullstack):</strong> Laravel 12 + Tailwind CSS + MySQL / PostgreSQL &rarr; deploy ke VPS / Laravel Cloud (sangat kuat di pasar kerja lokal &amp; UMKM).</li>
+        </ul>
+        <p class="rdm-subhead">Materi Inti yang Wajib Dikuasai</p>
+        <ul class="rdm-list">
+          <li>Routing, struktur folder rapi, state management, dan alur data frontend &harr; backend.</li>
+          <li>Desain tabel database sederhana serta relasi (<code>1-to-many</code>, <code>many-to-many</code>).</li>
+          <li>Authentication &amp; Authorization (login, register, proteksi halaman).</li>
+          <li>Validasi input, penanganan error, serta deployment ke production (environment variables &amp; log error).</li>
+        </ul>
+        <div class="rdm-output-box">
+          <p><strong>Output Wajib:</strong> 1 Fullstack MVP yang benar-benar live online, seperti aplikasi kasir/stok UMKM, sistem peminjaman ruangan kampus, atau habit/job tracker dengan autentikasi akun.</p>
+        </div>
+        <p class="rdm-subhead">Resource Gratis Rekomendasi</p>
+        <div class="rdm-res-links">
+          <a href="https://nextjs.org/learn" target="_blank" rel="noopener noreferrer" class="rdm-res-link">Next.js Learn</a>
+          <a href="https://laravel.com/docs" target="_blank" rel="noopener noreferrer" class="rdm-res-link">Laravel Docs</a>
+          <a href="https://www.postgresqltutorial.com/" target="_blank" rel="noopener noreferrer" class="rdm-res-link">PostgreSQL Tutorial</a>
+          <a href="https://roadmap.sh/" target="_blank" rel="noopener noreferrer" class="rdm-res-link">Roadmap.sh</a>
+        </div>
+      </div>
+
+      <div class="rdm-stage-card">
+        <div class="rdm-stage-head">
+          <div class="rdm-stage-title-wrap">
+            <span class="rdm-stage-num">06</span>
+            <h3>AI sebagai Co-Pilot, Bukan Joki</h3>
+          </div>
+          <span class="rdm-duration">Bulan 4+</span>
+        </div>
+        <p>Setelah mampu membaca kode, paham alur data, dan sanggup debug error dasar sendiri, barulah AI berfungsi sebagai pengganda kecepatan yang sangat efektif.</p>
+        <ul class="rdm-list">
+          <li><strong>Tools AI untuk dieksplor:</strong> Cursor, Claude Code, GitHub Copilot, Gemini CLI, Perplexity untuk riset, dan review diff otomatis sebelum commit.</li>
+          <li><strong>Aturan main #1:</strong> Jangan terima kode yang tidak bisa lo jelaskan ulang baris per baris.</li>
+          <li><strong>Aturan main #2:</strong> Selalu mulai dari rancangan alur dan struktur data sebelum menyuruh AI menulis kode.</li>
+          <li><strong>Aturan main #3:</strong> Pakai AI untuk boilerplate, unit test, refactor, dan dokumentasi; keputusan arsitektur tetap di tangan lo.</li>
+        </ul>
+      </div>
+
+      <h2 class="rdm-section-title">Rumus Anti Tutorial Hell: 20% Nonton, 80% Bikin</h2>
+      <div class="rdm-formula-grid">
+        <div class="rdm-formula-card">
+          <span>LANGKAH 01</span>
+          <p><strong>Tonton 15–20 menit</strong> sampai paham satu konsep kecil saja (misalnya cara kerja <code>fetch</code> API).</p>
+        </div>
+        <div class="rdm-formula-card">
+          <span>LANGKAH 02</span>
+          <p><strong>Pause videonya.</strong> Jangan langsung lanjut ke episode berikutnya sebelum dipraktikkan.</p>
+        </div>
+        <div class="rdm-formula-card">
+          <span>LANGKAH 03</span>
+          <p><strong>Buka editor dan bikin sesuatu sendiri</strong> memakai konsep tersebut selama 60 menit, biarpun hasilnya sederhana atau error.</p>
+        </div>
+        <div class="rdm-formula-card">
+          <span>LANGKAH 04</span>
+          <p><strong>Catat error yang lo temuin</strong> beserta cara beresinya. Di situlah otot problem solving terbentuk.</p>
+        </div>
+      </div>
+
+      <h2 class="rdm-section-title">Bonus: 3 Prompt AI Sehat Khusus Pemula</h2>
+      <p>Salin prompt berikut supaya AI berperan sebagai mentor belajar, bukan sekadar tukang kerjain PR:</p>
+
+      <div class="prompt-portfolio-prompt-wrapper">
+        <div class="prompt-portfolio-prompt-header">
+          <div style="display: flex; align-items: center; gap: 0.65rem;">
+            <div style="display: flex; align-items: center; gap: 0.35rem;">
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #EF4444; display: inline-block;"></span>
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #F59E0B; display: inline-block;"></span>
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #10B981; display: inline-block;"></span>
+            </div>
+            <span class="prompt-portfolio-prompt-tag">Prompt 01 / Socratic Tutor (Saat Mentok Error)</span>
+          </div>
+          <button type="button" class="prompt-portfolio-copy-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:-2px;margin-right:4px;"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>Copy Prompt
+          </button>
+        </div>
+        <pre class="prompt-portfolio-prompt">Gue pemula yang lagi belajar [HTML/CSS/JavaScript/Laravel/Next.js].
+Gue dapat error ini: [tempel pesan error]
+Di potongan kode ini: [tempel kode]
+
+Tolong JANGAN langsung kasih kode fix lengkapnya.
+1. Jelaskan dengan bahasa sederhana kenapa error ini terjadi.
+2. Kasih 1-2 petunjuk (hint) arah perbaikannya biar gue bisa coba benerin sendiri dulu.</pre>
+      </div>
+
+      <div class="prompt-portfolio-prompt-wrapper">
+        <div class="prompt-portfolio-prompt-header">
+          <div style="display: flex; align-items: center; gap: 0.65rem;">
+            <div style="display: flex; align-items: center; gap: 0.35rem;">
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #EF4444; display: inline-block;"></span>
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #F59E0B; display: inline-block;"></span>
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #10B981; display: inline-block;"></span>
+            </div>
+            <span class="prompt-portfolio-prompt-tag">Prompt 02 / Bedah Kode (Paham 100%)</span>
+          </div>
+          <button type="button" class="prompt-portfolio-copy-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:-2px;margin-right:4px;"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>Copy Prompt
+          </button>
+        </div>
+        <pre class="prompt-portfolio-prompt">Tolong jelaskan alur kerja kode ini langkah demi langkah seperti ke mahasiswa IT semester awal:
+[tempel kode]
+
+Sertakan:
+- Apa input dan output utamanya
+- Bagian mana yang paling rawan bug kalau datanya kosong/error
+- 1 pertanyaan kuis singkat di akhir buat ngetes apakah gue beneran paham.</pre>
+      </div>
+
+      <div class="prompt-portfolio-prompt-wrapper">
+        <div class="prompt-portfolio-prompt-header">
+          <div style="display: flex; align-items: center; gap: 0.65rem;">
+            <div style="display: flex; align-items: center; gap: 0.35rem;">
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #EF4444; display: inline-block;"></span>
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #F59E0B; display: inline-block;"></span>
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #10B981; display: inline-block;"></span>
+            </div>
+            <span class="prompt-portfolio-prompt-tag">Prompt 03 / Ide Mini-Project Sesuai Level</span>
+          </div>
+          <button type="button" class="prompt-portfolio-copy-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:-2px;margin-right:4px;"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>Copy Prompt
+          </button>
+        </div>
+        <pre class="prompt-portfolio-prompt">Gue baru selesai belajar topik: [sebutkan topik, misal: JavaScript DOM + fetch API].
+Buatkan 3 ide mini-project realistis yang bisa selesai dalam 2-3 hari tanpa framework.
+Untuk tiap ide, jelaskan:
+- Masalah nyata yang diselesaikan
+- 4 fitur inti (MVP)
+- 2 fitur bonus kalau udah selesai lebih cepat.</pre>
+      </div>
+
+      <h2 class="rdm-section-title">Checklist Progres 90+ Hari Pertama</h2>
+      <p>Simpan halaman ini dan centang setiap kali lo berhasil menembus satu milestone:</p>
+
+      <div class="rdm-checklist">
+        <label class="rdm-check-item">
+          <input type="checkbox" />
+          <span><strong>Bulan 1 (Pondasi):</strong> Selesai 15–20 latihan logika mandiri dan 2 halaman HTML/CSS responsif.</span>
+        </label>
+        <label class="rdm-check-item">
+          <input type="checkbox" />
+          <span><strong>Bulan 2 (Interaksi &amp; Git):</strong> Punya minimal 1 web app JavaScript + Public API, semua repo rapi di GitHub.</span>
+        </label>
+        <label class="rdm-check-item">
+          <input type="checkbox" />
+          <span><strong>Bulan 3–4 (Production):</strong> 1 aplikasi fullstack memakai 1 framework + database sudah live online.</span>
+        </label>
+        <label class="rdm-check-item">
+          <input type="checkbox" />
+          <span><strong>Bulan 4+ (AI-Powered Dev):</strong> Nyaman memakai AI IDE untuk akselerasi, tetap jago debug manual, dan punya 3 project nyata di portfolio.</span>
+        </label>
+      </div>
+
+      <div class="rdm-callout">
+        <p><strong>Penutup:</strong> Di 2026, peluang buat developer pemula yang mau serius belajar justru terbuka lebar, asal disiplin membangun pondasi dari awal. Mulai dari langkah kecil hari ini: buka editor lo, kerjakan satu latihan kecil, dan push ke GitHub.</p>
+      </div>
+
+      <div class="rdm-cta">
+        <h2>Butuh Pendampingan Belajar Coding &amp; AI Workflow?</h2>
+        <p>Kalau panduan ini kepake, follow Instagram saya untuk ikutin materi belajar coding terstruktur, sharing mentor, dan diskusi karier IT.</p>
+        <a href="https://instagram.com/adityafakhrii" target="_blank" rel="noopener noreferrer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+          Follow @adityafakhrii di Instagram
+        </a>
+      </div>
+    `,
+    date: "28 Nov 2026",
+    isoDate: "2026-11-28T05:00:00.000Z",
+    readTime: "9 min",
+    category: "Web Development",
+    author: "Aditya Fakhri Riansyah",
+    tags: ["Roadmap Coding", "Belajar Coding", "Web Development", "Anti Tutorial Hell", "AI Co-Pilot", "2026"],
+    imageSrc: "/images/blog/roadmap-belajar-coding-2026.webp",
+    relatedPosts: ["awal-perjalanan-webinar-coding-2024-2025", "website-belajar-programming-gratis", "roadmap-fullstack-developer-ai-2026"],
+  },
+
+  "awal-perjalanan-webinar-coding-2024-2025": {
+    title: "Awal Perjalanan Ngisi Webinar Coding (2024–2025): Insight & Roadmap Belajar dari Nol",
+    excerpt: "Cerita di balik 3 webinar awal di 2024 bareng GDSC Polines x Widyatama, UIUXINDO, dan GAMELAB Indonesia, lengkap dengan 4 fondasi dan roadmap belajar coding plus soft skill di era AI.",
+    content: `
+      <style>
+        .spj-hero { padding: 2rem 1.85rem; border-radius: 1.15rem; background: linear-gradient(135deg, hsl(var(--muted)) 0%, hsl(var(--card)) 100%); border: 1px solid hsl(var(--border)); margin-bottom: 2.25rem; box-sizing: border-box; max-width: 100%; }
+        .spj-badge { display: inline-flex; align-items: center; gap: 0.45rem; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; padding: 0.28rem 0.75rem; border-radius: 9999px; background: hsl(var(--primary)/0.1); color: hsl(var(--primary)); margin-bottom: 0.9rem; }
+        .spj-hero h2 { color: hsl(var(--foreground)) !important; font-size: 1.45rem; margin: 0 0 0.75rem 0 !important; font-weight: 800; letter-spacing: -0.02em; line-height: 1.35; }
+        .spj-hero p { color: hsl(var(--foreground)) !important; font-size: 1rem; line-height: 1.75; margin: 0 0 0.85rem 0; }
+        .spj-hero p:last-child { margin-bottom: 0; }
+        .spj-section-title { font-size: 1.35rem; font-weight: 800; margin: 2.75rem 0 1rem 0; color: hsl(var(--foreground)) !important; border-left: 4px solid hsl(var(--primary)); padding-left: 0.85rem; line-height: 1.25; }
+        .spj-topic-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: 1.25rem 0 1.5rem 0; }
+        .spj-topic-card { padding: 1.2rem; border-radius: 0.9rem; background: hsl(var(--card)); border: 1px solid hsl(var(--border)); }
+        .spj-topic-card span { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.74rem; font-weight: 700; color: hsl(var(--primary)); display: block; margin-bottom: 0.4rem; }
+        .spj-topic-card h4 { font-size: 0.98rem; font-weight: 700; margin: 0 0 0.35rem 0 !important; color: hsl(var(--foreground)) !important; }
+        .spj-topic-card p { font-size: 0.9rem; line-height: 1.6; color: hsl(var(--muted-foreground)) !important; margin: 0; }
+        .spj-table-wrap { width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 1.5rem 0 2rem 0; border-radius: 1rem; border: 1px solid hsl(var(--border)); background: hsl(var(--card)); box-sizing: border-box; }
+        .spj-table { min-width: 660px; width: 100%; border-collapse: collapse; font-size: 0.9rem; text-align: left; }
+        .spj-table thead { background: hsl(var(--muted)); }
+        .spj-table th { padding: 0.9rem 1.05rem; font-weight: 700; color: hsl(var(--foreground)) !important; border-bottom: 1px solid hsl(var(--border)); white-space: nowrap; }
+        .spj-table td { padding: 0.85rem 1.05rem; color: hsl(var(--foreground)) !important; border-bottom: 1px solid hsl(var(--border)); line-height: 1.6; vertical-align: top; }
+        .spj-table tr:last-child td { border-bottom: none; }
+        .spj-session-card { padding: 1.5rem; border-radius: 1rem; background: hsl(var(--card)); border: 1px solid hsl(var(--border)); margin-bottom: 1.35rem; box-sizing: border-box; max-width: 100%; }
+        .spj-session-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem; margin-bottom: 0.85rem; padding-bottom: 0.75rem; border-bottom: 1px solid hsl(var(--border)/0.7); }
+        .spj-session-title { display: flex; align-items: center; gap: 0.7rem; }
+        .spj-num { display: inline-flex; align-items: center; justify-content: center; min-width: 32px; height: 32px; border-radius: 8px; background: hsl(var(--primary)); color: hsl(var(--primary-foreground)); font-size: 0.84rem; font-weight: 800; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; flex-shrink: 0; }
+        .spj-session-card h3 { font-size: 1.12rem; font-weight: 800; margin: 0 !important; color: hsl(var(--foreground)) !important; line-height: 1.35 !important; }
+        .spj-date-pill { font-size: 0.75rem; font-weight: 600; padding: 0.25rem 0.7rem; border-radius: 9999px; background: hsl(var(--muted)); color: hsl(var(--muted-foreground)); border: 1px solid hsl(var(--border)); }
+        .spj-session-card p { font-size: 0.96rem; line-height: 1.72; color: hsl(var(--foreground)) !important; margin: 0 0 0.85rem 0; }
+        .spj-session-card ol { padding-left: 1.25rem; margin: 0; }
+        .spj-session-card li { font-size: 0.94rem; line-height: 1.7; color: hsl(var(--foreground)) !important; margin-bottom: 0.35rem; }
+        .spj-foundation-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.1rem; margin: 1.5rem 0 2rem 0; }
+        .spj-foundation-card { padding: 1.35rem; border-radius: 0.95rem; background: hsl(var(--card)); border: 1px solid hsl(var(--border)); }
+        .spj-foundation-card span { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.76rem; font-weight: 800; color: hsl(var(--primary)); display: block; margin-bottom: 0.4rem; }
+        .spj-foundation-card h4 { font-size: 1.04rem; font-weight: 800; margin: 0 0 0.5rem 0 !important; color: hsl(var(--foreground)) !important; }
+        .spj-foundation-card ul { padding-left: 1.15rem; margin: 0; }
+        .spj-foundation-card li { font-size: 0.92rem; line-height: 1.68; color: hsl(var(--muted-foreground)) !important; margin-bottom: 0.35rem; }
+        .spj-callout { padding: 1.35rem 1.5rem; border-radius: 0.95rem; border-left: 4px solid hsl(var(--primary)); background: hsl(var(--muted)); margin: 1.5rem 0 2rem 0; }
+        .spj-callout p { margin: 0 0 0.6rem 0; font-size: 0.98rem; line-height: 1.75; color: hsl(var(--foreground)) !important; }
+        .spj-callout p:last-child { margin-bottom: 0; }
+        .spj-cta { margin-top: 3rem; padding: 2.25rem 1.75rem; border-radius: 1.15rem; background: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--primary)/0.88) 100%); text-align: center; color: hsl(var(--primary-foreground)); box-sizing: border-box; max-width: 100%; }
+        .spj-cta h2 { color: hsl(var(--primary-foreground)) !important; font-size: 1.4rem; margin: 0 0 0.5rem 0 !important; font-weight: 800; }
+        .spj-cta p { color: hsl(var(--primary-foreground)/0.92) !important; margin: 0 0 1.35rem 0; font-size: 0.96rem; line-height: 1.65; }
+        .spj-cta a { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; background: hsl(var(--background)); color: hsl(var(--foreground)) !important; font-weight: 700; padding: 0.8rem 1.65rem; border-radius: 9999px; text-decoration: none !important; font-size: 0.9rem; min-height: 44px; transition: transform 0.15s ease; }
+        .spj-cta a:hover { transform: translateY(-2px); }
+        @media (max-width: 768px) {
+          .spj-topic-grid, .spj-foundation-grid { grid-template-columns: 1fr; }
+        }
+        @media (max-width: 640px) {
+          .spj-hero { padding: 1.35rem 1.1rem; }
+          .spj-session-card { padding: 1.2rem 1rem; }
+        }
+      </style>
+
+      <div class="spj-hero">
+        <div class="spj-badge">Speaker Journey 2024–2025</div>
+        <h2>Dari Webinar Online Kecil Menuju Panggung Tech Nasional</h2>
+        <p>Kalau lo mampir ke halaman ini gara-gara komen <strong>ROADMAP</strong> di Instagram <a href="https://instagram.com/adityafakhrii" target="_blank" rel="noopener noreferrer">@adityafakhrii</a>, selamat datang!</p>
+        <p>Banyak orang mengira perjalanan menjadi tech speaker langsung dimulai dari panggung besar atau workshop ratusan peserta. Padahal kenyataannya dimulai dari sesi webinar online kecil lewat Zoom dan Discord bersama mahasiswa IT dan pemula yang baru merintis karier. Di artikel ini gue rangkum kisah 3 webinar awal era 2024 plus 4 fondasi belajar paling krusial di era AI.</p>
+      </div>
+
+      <h2 class="spj-section-title">Setelah Webinar Pertama, Pintu Lain Mulai Kebuka</h2>
+      <p>Di fase 2024–2025, topik yang gue bawakan berkembang secara alami dari satu sesi ke sesi berikutnya, dengan satu benang merah: <strong>bukan cuma soal sintaks kode, tapi bagaimana cara bertumbuh di industri tech.</strong></p>
+
+      <div class="spj-topic-grid">
+        <div class="spj-topic-card">
+          <span>FOKUS 01</span>
+          <h4>Mindset Mahasiswa IT</h4>
+          <p>Cara memaksimalkan masa kuliah di luar kelas agar tidak kaget saat lulus.</p>
+        </div>
+        <div class="spj-topic-card">
+          <span>FOKUS 02</span>
+          <h4>Front-End Otodidak</h4>
+          <p>Strategi belajar mandiri memanfaatkan resource gratis tanpa modal besar.</p>
+        </div>
+        <div class="spj-topic-card">
+          <span>FOKUS 03</span>
+          <h4>Soft Skill di Era AI</h4>
+          <p>Kenapa komunikasi dan problem solving kini lebih bernilai dibanding hafal sintaks.</p>
+        </div>
+      </div>
+
+      <h2 class="spj-section-title">Rekap 3 Webinar Awal di Era 2024</h2>
+
+      <div class="spj-table-wrap">
+        <table class="spj-table">
+          <thead>
+            <tr>
+              <th>No</th>
+              <th>Tanggal</th>
+              <th>Event &amp; Komunitas</th>
+              <th>Topik Utama</th>
+              <th>Platform / Skala</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>01</strong></td><td>22 Maret 2024</td><td>GDSC Polines x GDSC Widyatama (<em>Tech Ramadan Series</em>)</td><td><em>Unleashing Your Potential as an IT Student</em></td><td>Zoom Meeting</td></tr>
+            <tr><td><strong>02</strong></td><td>30 April 2024</td><td>UIUXINDO (<em>Mindo-Talk Technology Series #1</em>)</td><td><em>Kiat Praktis Belajar Front-End Development Secara Otodidak Tanpa Modal</em></td><td>Live via Discord</td></tr>
+            <tr><td><strong>03</strong></td><td>14 Juni 2024</td><td>GAMELAB Indonesia (<em>GLOW#240</em>)</td><td><em>Softskill untuk Raih Karier Software Engineer di Era AI</em></td><td>Online Webinar (150 Peserta)</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="spj-session-card">
+        <div class="spj-session-head">
+          <div class="spj-session-title">
+            <span class="spj-num">01</span>
+            <h3>GDSC Polines x GDSC Widyatama — Unleashing Your Potential as an IT Student</h3>
+          </div>
+          <span class="spj-date-pill">22 Maret 2024 • Zoom</span>
+        </div>
+        <p><strong>Inti materi:</strong> Menjadi mahasiswa IT tidak cukup hanya mengikuti materi di kelas karena industri bergerak jauh lebih cepat daripada silabus kampus.</p>
+        <ol>
+          <li><strong>Aktif di komunitas tech</strong> (seperti GDSC atau komunitas lokal) untuk mendapatkan lingkungan belajar dan mentor.</li>
+          <li><strong>Berani eksplor di luar kelas</strong> lewat program seperti Bangkit, bootcamp, atau mengerjakan project kecil bersama teman.</li>
+          <li><strong>Susun arah karier sejak kuliah</strong>, jangan menunggu wisuda baru bingung menentukan jalur Frontend, Backend, Mobile, atau AI Engineer.</li>
+        </ol>
+      </div>
+
+      <div class="spj-session-card">
+        <div class="spj-session-head">
+          <div class="spj-session-title">
+            <span class="spj-num">02</span>
+            <h3>UIUXINDO (Mindo-Talk Series #1) — Belajar Front-End Otodidak Tanpa Modal</h3>
+          </div>
+          <span class="spj-date-pill">30 April 2024 • Discord</span>
+        </div>
+        <p><strong>Inti materi:</strong> Banyak pemula merasa harus membeli course mahal atau laptop kelas atas dulu untuk mulai ngoding, padahal sumber belajar gratis sudah sangat melimpah.</p>
+        <ol>
+          <li><strong>Roadmap belajar yang realistis:</strong> Fokus pada fondasi HTML, CSS, dan JavaScript sebelum melompat ke framework.</li>
+          <li><strong>Maksimalkan resource gratis:</strong> Dokumentasi resmi, MDN Web Docs, YouTube terstruktur, dan praktik langsung.</li>
+          <li><strong>Demo case study:</strong> Memahami alur membangun tampilan web dari nol sampai jadi, bukan sekadar menghafal tag HTML.</li>
+        </ol>
+      </div>
+
+      <div class="spj-session-card">
+        <div class="spj-session-head">
+          <div class="spj-session-title">
+            <span class="spj-num">03</span>
+            <h3>GAMELAB Indonesia (GLOW#240) — Softskill Software Engineer di Era AI</h3>
+          </div>
+          <span class="spj-date-pill">14 Juni 2024 • 150 Peserta</span>
+        </div>
+        <p><strong>Inti materi:</strong> Ketika AI makin dalam masuk ke alur kerja coding, keahlian menulis sintaks saja tidak lagi cukup tanpa nilai tambah sebagai engineer manusia.</p>
+        <ol>
+          <li><strong>Komunikasi teknis yang jelas:</strong> Mampu menjelaskan masalah, arsitektur, dan trade-off ke sesama developer maupun non-tech.</li>
+          <li><strong>Problem solving &amp; adaptasi cepat:</strong> Tetap tenang saat bertemu error baru atau perubahan teknologi.</li>
+          <li><strong>Kolaborasi efektif di tim nyata:</strong> Memahami Git workflow, code review, dan terbuka menerima feedback.</li>
+        </ol>
+      </div>
+
+      <h2 class="spj-section-title">4 Fondasi &amp; Roadmap Belajar dari Fase Awal Ini</h2>
+      <p>Jika lo sedang berada di fase awal belajar coding atau menata arah karier teknologi, empat fondasi ini paling sering menjadi pembeda:</p>
+
+      <div class="spj-foundation-grid">
+        <div class="spj-foundation-card">
+          <span>FONDASI 01</span>
+          <h4>Coding Fundamental</h4>
+          <ul>
+            <li>Pahami logika dasar, struktur data sederhana, cara kerja HTTP/API, dan debugging manual sebelum bergantung pada AI.</li>
+            <li>AI adalah akselerator kecepatan, bukan pengganti pemahaman lo.</li>
+          </ul>
+        </div>
+        <div class="spj-foundation-card">
+          <span>FONDASI 02</span>
+          <h4>Self-Development</h4>
+          <ul>
+            <li>Error, bug, dan rasa imposter syndrome adalah bagian normal dalam proses belajar coding.</li>
+            <li>Belajar 1 jam per hari secara konsisten jauh lebih efektif daripada maraton 10 jam sekali sebulan lalu berhenti.</li>
+          </ul>
+        </div>
+        <div class="spj-foundation-card">
+          <span>FONDASI 03</span>
+          <h4>Arah Karier &amp; Portfolio</h4>
+          <ul>
+            <li>Jangan hanya mengoleksi sertifikat webinar. Ubah materi menjadi mini-project nyata di GitHub lengkap dengan live demo.</li>
+            <li>Bergabung dengan komunitas membantu lo mengenal standar industri dan peluang magang lebih cepat.</li>
+          </ul>
+        </div>
+        <div class="spj-foundation-card">
+          <span>FONDASI 04</span>
+          <h4>Soft Skill di Era AI</h4>
+          <ul>
+            <li>Hard skill membuat profil lo dilirik saat seleksi awal.</li>
+            <li>Soft skill membuat lo dipercaya, bertahan lama, dan naik level di tim engineering.</li>
+          </ul>
+        </div>
+      </div>
+
+      <h2 class="spj-section-title">Penutup: Dari Panggung Kecil ke Panggung Lebih Besar</h2>
+
+      <div class="spj-callout">
+        <p>Fase 2024–2025 menjadi fondasi penting sebelum gue makin sering mengisi workshop coding, Laravel, sampai AI &amp; Vibe Coding di berbagai kampus dan perusahaan.</p>
+        <p><strong>Pesan sederhana buat lo:</strong> Setiap panggung kecil atau langkah kecil yang lo ambil hari ini bisa menjadi batu loncatan menuju panggung yang jauh lebih besar di masa depan.</p>
+      </div>
+
+      <div class="spj-cta">
+        <h2>Ikuti Perjalanan Speaker &amp; Sharing Tech Lainnya</h2>
+        <p>Kalau tulisan ini bermanfaat untuk perjalanan belajar lo, follow Instagram saya untuk mengikuti Speaker Journey, tips karier IT, dan konten teknologi terbaru.</p>
+        <a href="https://instagram.com/adityafakhrii" target="_blank" rel="noopener noreferrer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+          Follow @adityafakhrii di Instagram
+        </a>
+      </div>
+    `,
+    date: "28 Nov 2026",
+    isoDate: "2026-11-28T04:00:00.000Z",
+    readTime: "6 min",
+    category: "Career",
+    author: "Aditya Fakhri Riansyah",
+    tags: ["Tech Speaker", "Webinar Coding", "Career", "Soft Skill", "GDSC", "Roadmap", "2026"],
+    imageSrc: "/images/blog/awal-perjalanan-webinar-coding-2024-2025.webp",
+    relatedPosts: ["roadmap-belajar-coding-2026", "bukan-cuma-jago-ngoding-4-soft-skills-mahal-developer-2026", "personal-branding-developer-era-ai-2026"],
+  },
+
   "ide-judul-skripsi-informatika-ai": {
     title: "Skripsi Informatika Bertema AI: 10 Ide Judul yang Realistis Dikerjain",
     excerpt: "Pengen skripsi bertema AI tapi takut kegedean dan nggak kelar? Ini 10 ide judul skripsi Informatika bertema AI yang realistis buat mahasiswa S1, lengkap dengan dataset, metode, tech stack, tingkat kesulitan, dan tips biar lolos sidang.",

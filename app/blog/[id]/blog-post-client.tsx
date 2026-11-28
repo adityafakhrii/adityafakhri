@@ -49,18 +49,24 @@ export function BlogPostClient({ id, post, relatedPosts }: BlogPostClientProps) 
       const btn = (e.target as HTMLElement).closest(
         ".prompt-portfolio-copy-btn"
       ) as HTMLButtonElement | null
-      if (!btn) return
+      if (!btn || btn.dataset.copying === "true") return
       const wrapper = btn.closest(".prompt-portfolio-prompt-wrapper")
       const promptEl = wrapper?.querySelector(".prompt-portfolio-prompt")
       if (!promptEl) return
       const text = promptEl.textContent?.trim() || ""
+      const originalHtml = btn.dataset.originalHtml || btn.innerHTML
+      btn.dataset.originalHtml = originalHtml
+      btn.dataset.copying = "true"
       navigator.clipboard.writeText(text).then(() => {
         btn.classList.add("copied")
         btn.innerHTML = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:-2px;margin-right:4px;"><polyline points="20 6 9 17 4 12"/></svg>Copied!`
         setTimeout(() => {
           btn.classList.remove("copied")
-          btn.innerHTML = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:-2px;margin-right:4px;"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>Copy Prompt`
+          btn.innerHTML = originalHtml
+          delete btn.dataset.copying
         }, 2000)
+      }).catch(() => {
+        delete btn.dataset.copying
       })
     }
     container.addEventListener("click", handleClick)
