@@ -334,7 +334,8 @@ const blogs: Record<string, BlogPost> = {
         .stk-bullets { padding-left: 1.25rem; margin: 0 0 1rem 0; }
         .stk-bullets li { font-size: 0.95rem; line-height: 1.7; color: hsl(var(--foreground)) !important; margin-bottom: 0.4rem; }
         .stk-meta-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem; padding-top: 0.75rem; border-top: 1px solid hsl(var(--border)/0.6); font-size: 0.88rem; }
-        .stk-meta-link { color: hsl(var(--primary)); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+        .stk-meta-link { display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.42rem 0.9rem; border-radius: 0.6rem; border: 1px solid hsl(var(--border)); background: hsl(var(--background)); color: hsl(var(--foreground)) !important; font-size: 0.82rem; font-weight: 600; text-decoration: none !important; transition: all 0.15s ease; min-height: 36px; }
+        .stk-meta-link:hover { background: hsl(var(--primary)); color: hsl(var(--primary-foreground)) !important; border-color: hsl(var(--primary)); }
         .stk-dns-box { background: hsl(var(--muted)/0.6); border: 1px solid hsl(var(--border)); border-radius: 0.75rem; padding: 1.1rem 1.25rem; margin-top: 0.85rem; }
         .stk-dns-box h4 { font-size: 0.95rem; font-weight: 700; margin: 0 0 0.55rem 0 !important; color: hsl(var(--foreground)) !important; }
         .stk-dns-box ol { padding-left: 1.25rem; margin: 0; }
@@ -411,7 +412,7 @@ const blogs: Record<string, BlogPost> = {
           </ul>
           <div class="stk-meta-row">
             <span>Status: Gratis sudah cukup untuk mulai</span>
-            <a href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer" class="stk-meta-link">gemini.google.com</a>
+            <a href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer" class="stk-meta-link">Kunjungi gemini.google.com <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
           </div>
         </div>
 
@@ -429,7 +430,7 @@ const blogs: Record<string, BlogPost> = {
           </ul>
           <div class="stk-meta-row">
             <span>Status: Gratis untuk mencari referensi</span>
-            <a href="https://dribbble.com/" target="_blank" rel="noopener noreferrer" class="stk-meta-link">dribbble.com</a>
+            <a href="https://dribbble.com/" target="_blank" rel="noopener noreferrer" class="stk-meta-link">Kunjungi dribbble.com <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
           </div>
         </div>
 
@@ -447,7 +448,7 @@ const blogs: Record<string, BlogPost> = {
           </ul>
           <div class="stk-meta-row">
             <span>Status: Gratis dicoba di ekosistem Google Labs</span>
-            <a href="https://stitch.withgoogle.com/" target="_blank" rel="noopener noreferrer" class="stk-meta-link">stitch.withgoogle.com</a>
+            <a href="https://stitch.withgoogle.com/" target="_blank" rel="noopener noreferrer" class="stk-meta-link">Kunjungi stitch.withgoogle.com <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
           </div>
         </div>
       </div>
@@ -471,7 +472,7 @@ const blogs: Record<string, BlogPost> = {
           </ul>
           <div class="stk-meta-row">
             <span>Status: Gratis untuk eksplorasi &amp; API free tier</span>
-            <a href="https://aistudio.google.com/" target="_blank" rel="noopener noreferrer" class="stk-meta-link">aistudio.google.com</a>
+            <a href="https://aistudio.google.com/" target="_blank" rel="noopener noreferrer" class="stk-meta-link">Kunjungi aistudio.google.com <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
           </div>
         </div>
 
@@ -490,7 +491,7 @@ const blogs: Record<string, BlogPost> = {
           </ul>
           <div class="stk-meta-row">
             <span>Status: Tersedia akses gratis untuk mulai eksplorasi</span>
-            <a href="https://antigravity.google/" target="_blank" rel="noopener noreferrer" class="stk-meta-link">antigravity.google</a>
+            <a href="https://antigravity.google/" target="_blank" rel="noopener noreferrer" class="stk-meta-link">Kunjungi antigravity.google <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
           </div>
         </div>
       </div>
@@ -534,7 +535,7 @@ const blogs: Record<string, BlogPost> = {
           </ul>
           <div class="stk-meta-row">
             <span>Status: Gratis termasuk private repository tanpa batas</span>
-            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="stk-meta-link">github.com</a>
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="stk-meta-link">Kunjungi github.com <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
           </div>
         </div>
 
@@ -552,7 +553,7 @@ const blogs: Record<string, BlogPost> = {
           </ul>
           <div class="stk-meta-row">
             <span>Status: Free plan tersedia untuk developer individu</span>
-            <a href="https://www.gitguardian.com/" target="_blank" rel="noopener noreferrer" class="stk-meta-link">gitguardian.com</a>
+            <a href="https://www.gitguardian.com/" target="_blank" rel="noopener noreferrer" class="stk-meta-link">Kunjungi gitguardian.com <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
           </div>
         </div>
       </div>
@@ -575,7 +576,7 @@ const blogs: Record<string, BlogPost> = {
           </ul>
           <div class="stk-meta-row">
             <span>Status: Free tier cukup untuk 2 project aktif</span>
-            <a href="https://supabase.com/" target="_blank" rel="noopener noreferrer" class="stk-meta-link">supabase.com</a>
+            <a href="https://supabase.com/" target="_blank" rel="noopener noreferrer" class="stk-meta-link">Kunjungi supabase.com <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
           </div>
         </div>
 
@@ -593,7 +594,7 @@ const blogs: Record<string, BlogPost> = {
           </ul>
           <div class="stk-meta-row">
             <span>Status: Hobby plan gratis untuk portfolio &amp; personal</span>
-            <a href="https://vercel.com/" target="_blank" rel="noopener noreferrer" class="stk-meta-link">vercel.com</a>
+            <a href="https://vercel.com/" target="_blank" rel="noopener noreferrer" class="stk-meta-link">Kunjungi vercel.com <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
           </div>
         </div>
 
@@ -1273,9 +1274,19 @@ Ajarkan saya konsep [topik, misal: Laravel Queue &amp; Worker / React Server Com
         .rdm-output-box { padding: 1rem 1.2rem; border-radius: 0.75rem; background: hsl(var(--muted)/0.55); border: 1px solid hsl(var(--border)); margin: 1rem 0; }
         .rdm-output-box p, .rdm-output-box li { font-size: 0.93rem; line-height: 1.65; color: hsl(var(--foreground)) !important; margin: 0; }
         .rdm-output-box ol { padding-left: 1.25rem; margin: 0.45rem 0 0 0; }
-        .rdm-res-links { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.65rem; }
-        .rdm-res-link { display: inline-flex; align-items: center; gap: 0.35rem; font-size: 0.84rem; font-weight: 600; padding: 0.4rem 0.8rem; border-radius: 0.55rem; background: hsl(var(--background)); border: 1px solid hsl(var(--border)); color: hsl(var(--foreground)) !important; text-decoration: none !important; transition: border-color 0.15s ease; }
-        .rdm-res-link:hover { border-color: hsl(var(--primary)); color: hsl(var(--primary)) !important; }
+        .rdm-res-section { margin-top: 1.25rem; padding: 1.1rem 1.2rem; border-radius: 0.85rem; background: hsl(var(--muted)/0.4); border: 1px solid hsl(var(--border)); }
+        .rdm-res-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem; margin-bottom: 0.85rem; }
+        .rdm-res-title { display: inline-flex; align-items: center; gap: 0.45rem; font-size: 0.8rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: hsl(var(--foreground)); margin: 0; }
+        .rdm-res-hint { font-size: 0.72rem; font-weight: 600; color: hsl(var(--primary)); background: hsl(var(--primary)/0.1); padding: 0.18rem 0.6rem; border-radius: 9999px; }
+        .rdm-res-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.65rem; }
+        .rdm-res-card { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; padding: 0.75rem 0.9rem; border-radius: 0.7rem; background: hsl(var(--background)); border: 1px solid hsl(var(--border)); text-decoration: none !important; transition: all 0.16s ease; min-width: 0; }
+        .rdm-res-card:hover { border-color: hsl(var(--primary)); background: hsl(var(--primary)/0.04); transform: translateY(-1px); box-shadow: 0 3px 10px rgba(0,0,0,0.04); }
+        .rdm-res-info { min-width: 0; flex: 1; }
+        .rdm-res-name { display: block; font-size: 0.88rem; font-weight: 700; color: hsl(var(--foreground)); line-height: 1.3; }
+        .rdm-res-desc { display: block; font-size: 0.78rem; color: hsl(var(--muted-foreground)); line-height: 1.4; margin-top: 0.15rem; }
+        .rdm-res-url { display: block; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.72rem; color: hsl(var(--primary)); margin-top: 0.25rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+        .rdm-res-arrow { display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 7px; background: hsl(var(--muted)); color: hsl(var(--foreground)); flex-shrink: 0; transition: all 0.16s ease; }
+        .rdm-res-card:hover .rdm-res-arrow { background: hsl(var(--primary)); color: hsl(var(--primary-foreground)); }
         .rdm-formula-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin: 1.25rem 0 2rem 0; }
         .rdm-formula-card { padding: 1.2rem; border-radius: 0.9rem; background: hsl(var(--card)); border: 1px solid hsl(var(--border)); }
         .rdm-formula-card span { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.75rem; font-weight: 700; color: hsl(var(--primary)); display: block; margin-bottom: 0.35rem; }
@@ -1292,7 +1303,8 @@ Ajarkan saya konsep [topik, misal: Laravel Queue &amp; Worker / React Server Com
         @media (max-width: 640px) {
           .rdm-hero { padding: 1.35rem 1.1rem; }
           .rdm-stage-card { padding: 1.2rem 1rem; }
-          .rdm-formula-grid { grid-template-columns: 1fr; }
+          .rdm-formula-grid, .rdm-res-grid { grid-template-columns: 1fr; }
+          .rdm-res-section { padding: 0.9rem; }
         }
       </style>
 
@@ -1358,11 +1370,40 @@ Ajarkan saya konsep [topik, misal: Laravel Queue &amp; Worker / React Server Com
         <div class="rdm-output-box">
           <p><strong>Output Wajib:</strong> Selesaikan 15 sampai 20 soal logika dasar sendiri tanpa menyontek AI (FizzBuzz, cek bilangan prima, hitung total keranjang belanja + diskon, balik string, cari nilai terbesar di array).</p>
         </div>
-        <p class="rdm-subhead">Resource Gratis Rekomendasi</p>
-        <div class="rdm-res-links">
-          <a href="https://cs50.harvard.edu/x/" target="_blank" rel="noopener noreferrer" class="rdm-res-link">CS50x Harvard (Week 0–1)</a>
-          <a href="https://exercism.org/" target="_blank" rel="noopener noreferrer" class="rdm-res-link">Exercism Track</a>
-          <a href="https://www.youtube.com/@sandhikagalihWPU" target="_blank" rel="noopener noreferrer" class="rdm-res-link">Web Programming UNPAS</a>
+        <div class="rdm-res-section">
+          <div class="rdm-res-header">
+            <span class="rdm-res-title">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+              Resource Gratis Rekomendasi
+            </span>
+            <span class="rdm-res-hint">Gratis • Klik untuk Akses</span>
+          </div>
+          <div class="rdm-res-grid">
+            <a href="https://cs50.harvard.edu/x/" target="_blank" rel="noopener noreferrer" class="rdm-res-card">
+              <span class="rdm-res-info">
+                <span class="rdm-res-name">CS50x Harvard (Week 0–1)</span>
+                <span class="rdm-res-desc">Penjelasan logika komputer paling jernih untuk pemula.</span>
+                <span class="rdm-res-url">cs50.harvard.edu/x</span>
+              </span>
+              <span class="rdm-res-arrow" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
+            </a>
+            <a href="https://exercism.org/" target="_blank" rel="noopener noreferrer" class="rdm-res-card">
+              <span class="rdm-res-info">
+                <span class="rdm-res-name">Exercism (JS / Python)</span>
+                <span class="rdm-res-desc">Latihan soal logika terstruktur dari nol.</span>
+                <span class="rdm-res-url">exercism.org</span>
+              </span>
+              <span class="rdm-res-arrow" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
+            </a>
+            <a href="https://www.youtube.com/@sandhikagalihWPU" target="_blank" rel="noopener noreferrer" class="rdm-res-card">
+              <span class="rdm-res-info">
+                <span class="rdm-res-name">Web Programming UNPAS</span>
+                <span class="rdm-res-desc">Penjelasan dasar pemrograman berbahasa Indonesia.</span>
+                <span class="rdm-res-url">youtube.com/@sandhikagalihWPU</span>
+              </span>
+              <span class="rdm-res-arrow" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
+            </a>
+          </div>
         </div>
       </div>
 
@@ -1390,12 +1431,48 @@ Ajarkan saya konsep [topik, misal: Laravel Queue &amp; Worker / React Server Com
             <li>Landing page produk UMKM / SaaS (hero, 3 fitur, testimoni, pricing, footer) yang rapi di layar HP.</li>
           </ol>
         </div>
-        <p class="rdm-subhead">Resource Gratis Rekomendasi</p>
-        <div class="rdm-res-links">
-          <a href="https://developer.mozilla.org/en-US/docs/Learn" target="_blank" rel="noopener noreferrer" class="rdm-res-link">MDN Learn HTML &amp; CSS</a>
-          <a href="https://flexboxfroggy.com/" target="_blank" rel="noopener noreferrer" class="rdm-res-link">Flexbox Froggy</a>
-          <a href="https://cssgridgarden.com/" target="_blank" rel="noopener noreferrer" class="rdm-res-link">Grid Garden</a>
-          <a href="https://www.frontendmentor.io/" target="_blank" rel="noopener noreferrer" class="rdm-res-link">Frontend Mentor</a>
+        <div class="rdm-res-section">
+          <div class="rdm-res-header">
+            <span class="rdm-res-title">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+              Resource Gratis Rekomendasi
+            </span>
+            <span class="rdm-res-hint">Gratis • Klik untuk Akses</span>
+          </div>
+          <div class="rdm-res-grid">
+            <a href="https://developer.mozilla.org/en-US/docs/Learn" target="_blank" rel="noopener noreferrer" class="rdm-res-card">
+              <span class="rdm-res-info">
+                <span class="rdm-res-name">MDN Learn HTML &amp; CSS</span>
+                <span class="rdm-res-desc">Dokumentasi standar web paling lengkap &amp; terstruktur.</span>
+                <span class="rdm-res-url">developer.mozilla.org</span>
+              </span>
+              <span class="rdm-res-arrow" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
+            </a>
+            <a href="https://flexboxfroggy.com/" target="_blank" rel="noopener noreferrer" class="rdm-res-card">
+              <span class="rdm-res-info">
+                <span class="rdm-res-name">Flexbox Froggy</span>
+                <span class="rdm-res-desc">Latihan layout CSS Flexbox sambil bermain game interaktif.</span>
+                <span class="rdm-res-url">flexboxfroggy.com</span>
+              </span>
+              <span class="rdm-res-arrow" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
+            </a>
+            <a href="https://cssgridgarden.com/" target="_blank" rel="noopener noreferrer" class="rdm-res-card">
+              <span class="rdm-res-info">
+                <span class="rdm-res-name">Grid Garden</span>
+                <span class="rdm-res-desc">Latihan CSS Grid 2 dimensi secara visual.</span>
+                <span class="rdm-res-url">cssgridgarden.com</span>
+              </span>
+              <span class="rdm-res-arrow" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
+            </a>
+            <a href="https://www.frontendmentor.io/" target="_blank" rel="noopener noreferrer" class="rdm-res-card">
+              <span class="rdm-res-info">
+                <span class="rdm-res-name">Frontend Mentor</span>
+                <span class="rdm-res-desc">Ambil desain nyata gratis untuk latihan slicing UI.</span>
+                <span class="rdm-res-url">frontendmentor.io</span>
+              </span>
+              <span class="rdm-res-arrow" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
+            </a>
+          </div>
         </div>
       </div>
 
@@ -1419,11 +1496,40 @@ Ajarkan saya konsep [topik, misal: Laravel Queue &amp; Worker / React Server Com
         <div class="rdm-output-box">
           <p><strong>Output Wajib:</strong> Bangun 1 web app interaktif yang terhubung ke Public API asli, seperti pencari film (OMDb / TMDB), aplikasi cuaca 5 hari (Open-Meteo API), atau expense tracker pribadi dengan filter dan <code>localStorage</code>.</p>
         </div>
-        <p class="rdm-subhead">Resource Gratis Rekomendasi</p>
-        <div class="rdm-res-links">
-          <a href="https://javascript.info/" target="_blank" rel="noopener noreferrer" class="rdm-res-link">JavaScript.info</a>
-          <a href="https://www.freecodecamp.org/" target="_blank" rel="noopener noreferrer" class="rdm-res-link">freeCodeCamp</a>
-          <a href="https://www.theodinproject.com/" target="_blank" rel="noopener noreferrer" class="rdm-res-link">The Odin Project</a>
+        <div class="rdm-res-section">
+          <div class="rdm-res-header">
+            <span class="rdm-res-title">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+              Resource Gratis Rekomendasi
+            </span>
+            <span class="rdm-res-hint">Gratis • Klik untuk Akses</span>
+          </div>
+          <div class="rdm-res-grid">
+            <a href="https://javascript.info/" target="_blank" rel="noopener noreferrer" class="rdm-res-card">
+              <span class="rdm-res-info">
+                <span class="rdm-res-name">JavaScript.info</span>
+                <span class="rdm-res-desc">Referensi modern JavaScript paling rapi dan mendalam.</span>
+                <span class="rdm-res-url">javascript.info</span>
+              </span>
+              <span class="rdm-res-arrow" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
+            </a>
+            <a href="https://www.freecodecamp.org/" target="_blank" rel="noopener noreferrer" class="rdm-res-card">
+              <span class="rdm-res-info">
+                <span class="rdm-res-name">freeCodeCamp</span>
+                <span class="rdm-res-desc">Kurikulum algoritma &amp; struktur data JS interaktif.</span>
+                <span class="rdm-res-url">freecodecamp.org</span>
+              </span>
+              <span class="rdm-res-arrow" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
+            </a>
+            <a href="https://www.theodinproject.com/" target="_blank" rel="noopener noreferrer" class="rdm-res-card">
+              <span class="rdm-res-info">
+                <span class="rdm-res-name">The Odin Project</span>
+                <span class="rdm-res-desc">Track belajar berbasis project nyata yang solid.</span>
+                <span class="rdm-res-url">theodinproject.com</span>
+              </span>
+              <span class="rdm-res-arrow" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
+            </a>
+          </div>
         </div>
       </div>
 
@@ -1468,10 +1574,32 @@ git push -u origin feat/nama-fitur</pre>
         <div class="rdm-output-box">
           <p><strong>Output Wajib:</strong> Semua project dari Tahap 02 dan 03 sudah masuk ke GitHub dengan pesan commit yang rapi (hindari pesan seperti "update" atau "final beneran"), lengkap dengan README dan link live demo.</p>
         </div>
-        <p class="rdm-subhead">Resource Gratis Rekomendasi</p>
-        <div class="rdm-res-links">
-          <a href="https://learngitbranching.js.org/" target="_blank" rel="noopener noreferrer" class="rdm-res-link">Learn Git Branching</a>
-          <a href="https://skills.github.com/" target="_blank" rel="noopener noreferrer" class="rdm-res-link">GitHub Skills</a>
+        <div class="rdm-res-section">
+          <div class="rdm-res-header">
+            <span class="rdm-res-title">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+              Resource Gratis Rekomendasi
+            </span>
+            <span class="rdm-res-hint">Gratis • Klik untuk Akses</span>
+          </div>
+          <div class="rdm-res-grid">
+            <a href="https://learngitbranching.js.org/" target="_blank" rel="noopener noreferrer" class="rdm-res-card">
+              <span class="rdm-res-info">
+                <span class="rdm-res-name">Learn Git Branching</span>
+                <span class="rdm-res-desc">Simulator visual interaktif untuk branch &amp; merge.</span>
+                <span class="rdm-res-url">learngitbranching.js.org</span>
+              </span>
+              <span class="rdm-res-arrow" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
+            </a>
+            <a href="https://skills.github.com/" target="_blank" rel="noopener noreferrer" class="rdm-res-card">
+              <span class="rdm-res-info">
+                <span class="rdm-res-name">GitHub Skills</span>
+                <span class="rdm-res-desc">Kursus praktis langsung di dalam repository GitHub.</span>
+                <span class="rdm-res-url">skills.github.com</span>
+              </span>
+              <span class="rdm-res-arrow" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
+            </a>
+          </div>
         </div>
       </div>
 
@@ -1499,12 +1627,48 @@ git push -u origin feat/nama-fitur</pre>
         <div class="rdm-output-box">
           <p><strong>Output Wajib:</strong> 1 Fullstack MVP yang benar-benar live online, seperti aplikasi kasir/stok UMKM, sistem peminjaman ruangan kampus, atau habit/job tracker dengan autentikasi akun.</p>
         </div>
-        <p class="rdm-subhead">Resource Gratis Rekomendasi</p>
-        <div class="rdm-res-links">
-          <a href="https://nextjs.org/learn" target="_blank" rel="noopener noreferrer" class="rdm-res-link">Next.js Learn</a>
-          <a href="https://laravel.com/docs" target="_blank" rel="noopener noreferrer" class="rdm-res-link">Laravel Docs</a>
-          <a href="https://www.postgresqltutorial.com/" target="_blank" rel="noopener noreferrer" class="rdm-res-link">PostgreSQL Tutorial</a>
-          <a href="https://roadmap.sh/" target="_blank" rel="noopener noreferrer" class="rdm-res-link">Roadmap.sh</a>
+        <div class="rdm-res-section">
+          <div class="rdm-res-header">
+            <span class="rdm-res-title">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+              Resource Gratis Rekomendasi
+            </span>
+            <span class="rdm-res-hint">Gratis • Klik untuk Akses</span>
+          </div>
+          <div class="rdm-res-grid">
+            <a href="https://nextjs.org/learn" target="_blank" rel="noopener noreferrer" class="rdm-res-card">
+              <span class="rdm-res-info">
+                <span class="rdm-res-name">Next.js Learn</span>
+                <span class="rdm-res-desc">Panduan interaktif resmi membangun app Next.js dari nol.</span>
+                <span class="rdm-res-url">nextjs.org/learn</span>
+              </span>
+              <span class="rdm-res-arrow" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
+            </a>
+            <a href="https://laravel.com/docs" target="_blank" rel="noopener noreferrer" class="rdm-res-card">
+              <span class="rdm-res-info">
+                <span class="rdm-res-name">Laravel Bootcamp &amp; Docs</span>
+                <span class="rdm-res-desc">Dokumentasi dan tutorial resmi PHP Fullstack Laravel.</span>
+                <span class="rdm-res-url">laravel.com/docs</span>
+              </span>
+              <span class="rdm-res-arrow" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
+            </a>
+            <a href="https://www.postgresqltutorial.com/" target="_blank" rel="noopener noreferrer" class="rdm-res-card">
+              <span class="rdm-res-info">
+                <span class="rdm-res-name">PostgreSQL Tutorial</span>
+                <span class="rdm-res-desc">Panduan praktis SQL, query relasional, dan indexing.</span>
+                <span class="rdm-res-url">postgresqltutorial.com</span>
+              </span>
+              <span class="rdm-res-arrow" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
+            </a>
+            <a href="https://roadmap.sh/" target="_blank" rel="noopener noreferrer" class="rdm-res-card">
+              <span class="rdm-res-info">
+                <span class="rdm-res-name">Roadmap.sh</span>
+                <span class="rdm-res-desc">Peta visual referensi lengkap tiap role developer.</span>
+                <span class="rdm-res-url">roadmap.sh</span>
+              </span>
+              <span class="rdm-res-arrow" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
+            </a>
+          </div>
         </div>
       </div>
 
