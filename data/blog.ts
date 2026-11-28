@@ -94,13 +94,13 @@ const blogs: Record<string, BlogPost> = {
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>01</strong></td><td>Coding (AI IDE)</td><td><strong>Cursor</strong></td><td><a href="https://cursor.com" target="_blank" rel="noopener noreferrer">cursor.com</a></td><td>Daily coding frontend, backend, sampai fullstack</td></tr>
-            <tr><td><strong>02</strong></td><td>Coding Agent</td><td><strong>Claude Code</strong></td><td><a href="https://claude.ai/code" target="_blank" rel="noopener noreferrer">claude.ai/code</a></td><td>Developer yang nyaman kerja cepat lewat terminal</td></tr>
-            <tr><td><strong>03</strong></td><td>Technical Research</td><td><strong>Perplexity</strong></td><td><a href="https://perplexity.ai" target="_blank" rel="noopener noreferrer">perplexity.ai</a></td><td>Riset tech stack, API terbaru, &amp; perbandingan library</td></tr>
-            <tr><td><strong>04</strong></td><td>AI Debugging</td><td><strong>Sentry</strong></td><td><a href="https://sentry.io" target="_blank" rel="noopener noreferrer">sentry.io</a></td><td>Debugging aplikasi production biar nggak asal nebak</td></tr>
-            <tr><td><strong>05</strong></td><td>Code Review &amp; Bug Catch</td><td><strong>CodeRabbit</strong></td><td><a href="https://coderabbit.ai" target="_blank" rel="noopener noreferrer">coderabbit.ai</a></td><td>Review PR lebih rapi sebelum kode naik ke production</td></tr>
-            <tr><td><strong>06</strong></td><td>Developer Productivity</td><td><strong>Warp</strong></td><td><a href="https://warp.dev" target="_blank" rel="noopener noreferrer">warp.dev</a></td><td>Tingkatin kecepatan kerja harian di terminal</td></tr>
-            <tr><td><strong>07</strong></td><td>Deployment &amp; Cloud</td><td><strong>Vercel</strong></td><td><a href="https://vercel.com" target="_blank" rel="noopener noreferrer">vercel.com</a></td><td>Deploy portfolio, MVP, sampai AI web app ke publik</td></tr>
+            <tr><td><strong>01</strong></td><td>Coding (AI IDE)</td><td><strong>Cursor</strong></td><td><a href="https://cursor.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer">cursor.com</a></td><td>Daily coding frontend, backend, sampai fullstack</td></tr>
+            <tr><td><strong>02</strong></td><td>Coding Agent</td><td><strong>Claude Code</strong></td><td><a href="https://claude.ai/code?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer">claude.ai/code</a></td><td>Developer yang nyaman kerja cepat lewat terminal</td></tr>
+            <tr><td><strong>03</strong></td><td>Technical Research</td><td><strong>Perplexity</strong></td><td><a href="https://perplexity.ai/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer">perplexity.ai</a></td><td>Riset tech stack, API terbaru, &amp; perbandingan library</td></tr>
+            <tr><td><strong>04</strong></td><td>AI Debugging</td><td><strong>Sentry</strong></td><td><a href="https://sentry.io/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer">sentry.io</a></td><td>Debugging aplikasi production biar nggak asal nebak</td></tr>
+            <tr><td><strong>05</strong></td><td>Code Review &amp; Bug Catch</td><td><strong>CodeRabbit</strong></td><td><a href="https://coderabbit.ai/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer">coderabbit.ai</a></td><td>Review PR lebih rapi sebelum kode naik ke production</td></tr>
+            <tr><td><strong>06</strong></td><td>Developer Productivity</td><td><strong>Warp</strong></td><td><a href="https://warp.dev/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer">warp.dev</a></td><td>Tingkatin kecepatan kerja harian di terminal</td></tr>
+            <tr><td><strong>07</strong></td><td>Deployment &amp; Cloud</td><td><strong>Vercel</strong></td><td><a href="https://vercel.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer">vercel.com</a></td><td>Deploy portfolio, MVP, sampai AI web app ke publik</td></tr>
           </tbody>
         </table>
       </div>
@@ -126,7 +126,7 @@ const blogs: Record<string, BlogPost> = {
         </div>
         <div class="ed-card-foot">
           <p class="ed-fit-text"><strong>Cocok buat:</strong> Daily coding frontend, backend, sampai fullstack.</p>
-          <a href="https://cursor.com" target="_blank" rel="noopener noreferrer" class="ed-ext-btn">Kunjungi cursor.com <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a href="https://cursor.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="ed-ext-btn">Kunjungi cursor.com <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
         </div>
       </div>
 
@@ -149,7 +149,7 @@ const blogs: Record<string, BlogPost> = {
         </div>
         <div class="ed-card-foot">
           <p class="ed-fit-text"><strong>Cocok buat:</strong> Developer yang nyaman bekerja cepat lewat terminal.</p>
-          <a href="https://claude.ai/code" target="_blank" rel="noopener noreferrer" class="ed-ext-btn">Kunjungi claude.ai/code <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a href="https://claude.ai/code?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="ed-ext-btn">Kunjungi claude.ai/code <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
         </div>
       </div>
 
@@ -172,7 +172,7 @@ const blogs: Record<string, BlogPost> = {
         </div>
         <div class="ed-card-foot">
           <p class="ed-fit-text"><strong>Cocok buat:</strong> Riset tech stack, API terbaru, dan perbandingan library.</p>
-          <a href="https://perplexity.ai" target="_blank" rel="noopener noreferrer" class="ed-ext-btn">Kunjungi perplexity.ai <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a href="https://perplexity.ai/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="ed-ext-btn">Kunjungi perplexity.ai <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
         </div>
       </div>
 
@@ -195,7 +195,7 @@ const blogs: Record<string, BlogPost> = {
         </div>
         <div class="ed-card-foot">
           <p class="ed-fit-text"><strong>Cocok buat:</strong> Debugging aplikasi production agar tidak asal menebak.</p>
-          <a href="https://sentry.io" target="_blank" rel="noopener noreferrer" class="ed-ext-btn">Kunjungi sentry.io <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a href="https://sentry.io/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="ed-ext-btn">Kunjungi sentry.io <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
         </div>
       </div>
 
@@ -218,7 +218,7 @@ const blogs: Record<string, BlogPost> = {
         </div>
         <div class="ed-card-foot">
           <p class="ed-fit-text"><strong>Cocok buat:</strong> Review PR lebih rapi sebelum kode naik ke production.</p>
-          <a href="https://coderabbit.ai" target="_blank" rel="noopener noreferrer" class="ed-ext-btn">Kunjungi coderabbit.ai <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a href="https://coderabbit.ai/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="ed-ext-btn">Kunjungi coderabbit.ai <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
         </div>
       </div>
 
@@ -241,7 +241,7 @@ const blogs: Record<string, BlogPost> = {
         </div>
         <div class="ed-card-foot">
           <p class="ed-fit-text"><strong>Cocok buat:</strong> Meningkatkan kecepatan kerja harian di terminal.</p>
-          <a href="https://warp.dev" target="_blank" rel="noopener noreferrer" class="ed-ext-btn">Kunjungi warp.dev <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a href="https://warp.dev/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="ed-ext-btn">Kunjungi warp.dev <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
         </div>
       </div>
 
@@ -264,7 +264,7 @@ const blogs: Record<string, BlogPost> = {
         </div>
         <div class="ed-card-foot">
           <p class="ed-fit-text"><strong>Cocok buat:</strong> Deploy portfolio, MVP, sampai AI web app ke publik.</p>
-          <a href="https://vercel.com" target="_blank" rel="noopener noreferrer" class="ed-ext-btn">Kunjungi vercel.com <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a href="https://vercel.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="ed-ext-btn">Kunjungi vercel.com <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
         </div>
       </div>
 
@@ -412,7 +412,7 @@ const blogs: Record<string, BlogPost> = {
           </ul>
           <div class="stk-meta-row">
             <span>Status: Gratis sudah cukup untuk mulai</span>
-            <a href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer" class="stk-meta-link">Kunjungi gemini.google.com <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+            <a href="https://gemini.google.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="stk-meta-link">Kunjungi gemini.google.com <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
           </div>
         </div>
 
@@ -430,7 +430,7 @@ const blogs: Record<string, BlogPost> = {
           </ul>
           <div class="stk-meta-row">
             <span>Status: Gratis untuk mencari referensi</span>
-            <a href="https://dribbble.com/" target="_blank" rel="noopener noreferrer" class="stk-meta-link">Kunjungi dribbble.com <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+            <a href="https://dribbble.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="stk-meta-link">Kunjungi dribbble.com <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
           </div>
         </div>
 
@@ -448,7 +448,7 @@ const blogs: Record<string, BlogPost> = {
           </ul>
           <div class="stk-meta-row">
             <span>Status: Gratis dicoba di ekosistem Google Labs</span>
-            <a href="https://stitch.withgoogle.com/" target="_blank" rel="noopener noreferrer" class="stk-meta-link">Kunjungi stitch.withgoogle.com <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+            <a href="https://stitch.withgoogle.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="stk-meta-link">Kunjungi stitch.withgoogle.com <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
           </div>
         </div>
       </div>
@@ -472,7 +472,7 @@ const blogs: Record<string, BlogPost> = {
           </ul>
           <div class="stk-meta-row">
             <span>Status: Gratis untuk eksplorasi &amp; API free tier</span>
-            <a href="https://aistudio.google.com/" target="_blank" rel="noopener noreferrer" class="stk-meta-link">Kunjungi aistudio.google.com <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+            <a href="https://aistudio.google.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="stk-meta-link">Kunjungi aistudio.google.com <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
           </div>
         </div>
 
@@ -491,7 +491,7 @@ const blogs: Record<string, BlogPost> = {
           </ul>
           <div class="stk-meta-row">
             <span>Status: Tersedia akses gratis untuk mulai eksplorasi</span>
-            <a href="https://antigravity.google/" target="_blank" rel="noopener noreferrer" class="stk-meta-link">Kunjungi antigravity.google <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+            <a href="https://antigravity.google/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="stk-meta-link">Kunjungi antigravity.google <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
           </div>
         </div>
       </div>
@@ -535,7 +535,7 @@ const blogs: Record<string, BlogPost> = {
           </ul>
           <div class="stk-meta-row">
             <span>Status: Gratis termasuk private repository tanpa batas</span>
-            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="stk-meta-link">Kunjungi github.com <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+            <a href="https://github.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="stk-meta-link">Kunjungi github.com <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
           </div>
         </div>
 
@@ -553,7 +553,7 @@ const blogs: Record<string, BlogPost> = {
           </ul>
           <div class="stk-meta-row">
             <span>Status: Free plan tersedia untuk developer individu</span>
-            <a href="https://www.gitguardian.com/" target="_blank" rel="noopener noreferrer" class="stk-meta-link">Kunjungi gitguardian.com <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+            <a href="https://www.gitguardian.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="stk-meta-link">Kunjungi gitguardian.com <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
           </div>
         </div>
       </div>
@@ -576,7 +576,7 @@ const blogs: Record<string, BlogPost> = {
           </ul>
           <div class="stk-meta-row">
             <span>Status: Free tier cukup untuk 2 project aktif</span>
-            <a href="https://supabase.com/" target="_blank" rel="noopener noreferrer" class="stk-meta-link">Kunjungi supabase.com <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+            <a href="https://supabase.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="stk-meta-link">Kunjungi supabase.com <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
           </div>
         </div>
 
@@ -594,7 +594,7 @@ const blogs: Record<string, BlogPost> = {
           </ul>
           <div class="stk-meta-row">
             <span>Status: Hobby plan gratis untuk portfolio &amp; personal</span>
-            <a href="https://vercel.com/" target="_blank" rel="noopener noreferrer" class="stk-meta-link">Kunjungi vercel.com <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+            <a href="https://vercel.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="stk-meta-link">Kunjungi vercel.com <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
           </div>
         </div>
 
@@ -1379,7 +1379,7 @@ Ajarkan saya konsep [topik, misal: Laravel Queue &amp; Worker / React Server Com
             <span class="rdm-res-hint">Gratis • Klik untuk Akses</span>
           </div>
           <div class="rdm-res-grid">
-            <a href="https://cs50.harvard.edu/x/" target="_blank" rel="noopener noreferrer" class="rdm-res-card">
+            <a href="https://cs50.harvard.edu/x/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="rdm-res-card">
               <span class="rdm-res-info">
                 <span class="rdm-res-name">CS50x Harvard (Week 0–1)</span>
                 <span class="rdm-res-desc">Penjelasan logika komputer paling jernih untuk pemula.</span>
@@ -1387,7 +1387,7 @@ Ajarkan saya konsep [topik, misal: Laravel Queue &amp; Worker / React Server Com
               </span>
               <span class="rdm-res-arrow" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
             </a>
-            <a href="https://exercism.org/" target="_blank" rel="noopener noreferrer" class="rdm-res-card">
+            <a href="https://exercism.org/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="rdm-res-card">
               <span class="rdm-res-info">
                 <span class="rdm-res-name">Exercism (JS / Python)</span>
                 <span class="rdm-res-desc">Latihan soal logika terstruktur dari nol.</span>
@@ -1395,7 +1395,7 @@ Ajarkan saya konsep [topik, misal: Laravel Queue &amp; Worker / React Server Com
               </span>
               <span class="rdm-res-arrow" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
             </a>
-            <a href="https://www.youtube.com/@sandhikagalihWPU" target="_blank" rel="noopener noreferrer" class="rdm-res-card">
+            <a href="https://www.youtube.com/@sandhikagalihWPU?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="rdm-res-card">
               <span class="rdm-res-info">
                 <span class="rdm-res-name">Web Programming UNPAS</span>
                 <span class="rdm-res-desc">Penjelasan dasar pemrograman berbahasa Indonesia.</span>
@@ -1440,7 +1440,7 @@ Ajarkan saya konsep [topik, misal: Laravel Queue &amp; Worker / React Server Com
             <span class="rdm-res-hint">Gratis • Klik untuk Akses</span>
           </div>
           <div class="rdm-res-grid">
-            <a href="https://developer.mozilla.org/en-US/docs/Learn" target="_blank" rel="noopener noreferrer" class="rdm-res-card">
+            <a href="https://developer.mozilla.org/en-US/docs/Learn?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="rdm-res-card">
               <span class="rdm-res-info">
                 <span class="rdm-res-name">MDN Learn HTML &amp; CSS</span>
                 <span class="rdm-res-desc">Dokumentasi standar web paling lengkap &amp; terstruktur.</span>
@@ -1448,7 +1448,7 @@ Ajarkan saya konsep [topik, misal: Laravel Queue &amp; Worker / React Server Com
               </span>
               <span class="rdm-res-arrow" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
             </a>
-            <a href="https://flexboxfroggy.com/" target="_blank" rel="noopener noreferrer" class="rdm-res-card">
+            <a href="https://flexboxfroggy.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="rdm-res-card">
               <span class="rdm-res-info">
                 <span class="rdm-res-name">Flexbox Froggy</span>
                 <span class="rdm-res-desc">Latihan layout CSS Flexbox sambil bermain game interaktif.</span>
@@ -1456,7 +1456,7 @@ Ajarkan saya konsep [topik, misal: Laravel Queue &amp; Worker / React Server Com
               </span>
               <span class="rdm-res-arrow" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
             </a>
-            <a href="https://cssgridgarden.com/" target="_blank" rel="noopener noreferrer" class="rdm-res-card">
+            <a href="https://cssgridgarden.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="rdm-res-card">
               <span class="rdm-res-info">
                 <span class="rdm-res-name">Grid Garden</span>
                 <span class="rdm-res-desc">Latihan CSS Grid 2 dimensi secara visual.</span>
@@ -1464,7 +1464,7 @@ Ajarkan saya konsep [topik, misal: Laravel Queue &amp; Worker / React Server Com
               </span>
               <span class="rdm-res-arrow" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
             </a>
-            <a href="https://www.frontendmentor.io/" target="_blank" rel="noopener noreferrer" class="rdm-res-card">
+            <a href="https://www.frontendmentor.io/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="rdm-res-card">
               <span class="rdm-res-info">
                 <span class="rdm-res-name">Frontend Mentor</span>
                 <span class="rdm-res-desc">Ambil desain nyata gratis untuk latihan slicing UI.</span>
@@ -1505,7 +1505,7 @@ Ajarkan saya konsep [topik, misal: Laravel Queue &amp; Worker / React Server Com
             <span class="rdm-res-hint">Gratis • Klik untuk Akses</span>
           </div>
           <div class="rdm-res-grid">
-            <a href="https://javascript.info/" target="_blank" rel="noopener noreferrer" class="rdm-res-card">
+            <a href="https://javascript.info/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="rdm-res-card">
               <span class="rdm-res-info">
                 <span class="rdm-res-name">JavaScript.info</span>
                 <span class="rdm-res-desc">Referensi modern JavaScript paling rapi dan mendalam.</span>
@@ -1513,7 +1513,7 @@ Ajarkan saya konsep [topik, misal: Laravel Queue &amp; Worker / React Server Com
               </span>
               <span class="rdm-res-arrow" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
             </a>
-            <a href="https://www.freecodecamp.org/" target="_blank" rel="noopener noreferrer" class="rdm-res-card">
+            <a href="https://www.freecodecamp.org/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="rdm-res-card">
               <span class="rdm-res-info">
                 <span class="rdm-res-name">freeCodeCamp</span>
                 <span class="rdm-res-desc">Kurikulum algoritma &amp; struktur data JS interaktif.</span>
@@ -1521,7 +1521,7 @@ Ajarkan saya konsep [topik, misal: Laravel Queue &amp; Worker / React Server Com
               </span>
               <span class="rdm-res-arrow" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
             </a>
-            <a href="https://www.theodinproject.com/" target="_blank" rel="noopener noreferrer" class="rdm-res-card">
+            <a href="https://www.theodinproject.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="rdm-res-card">
               <span class="rdm-res-info">
                 <span class="rdm-res-name">The Odin Project</span>
                 <span class="rdm-res-desc">Track belajar berbasis project nyata yang solid.</span>
@@ -1583,7 +1583,7 @@ git push -u origin feat/nama-fitur</pre>
             <span class="rdm-res-hint">Gratis • Klik untuk Akses</span>
           </div>
           <div class="rdm-res-grid">
-            <a href="https://learngitbranching.js.org/" target="_blank" rel="noopener noreferrer" class="rdm-res-card">
+            <a href="https://learngitbranching.js.org/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="rdm-res-card">
               <span class="rdm-res-info">
                 <span class="rdm-res-name">Learn Git Branching</span>
                 <span class="rdm-res-desc">Simulator visual interaktif untuk branch &amp; merge.</span>
@@ -1591,7 +1591,7 @@ git push -u origin feat/nama-fitur</pre>
               </span>
               <span class="rdm-res-arrow" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
             </a>
-            <a href="https://skills.github.com/" target="_blank" rel="noopener noreferrer" class="rdm-res-card">
+            <a href="https://skills.github.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="rdm-res-card">
               <span class="rdm-res-info">
                 <span class="rdm-res-name">GitHub Skills</span>
                 <span class="rdm-res-desc">Kursus praktis langsung di dalam repository GitHub.</span>
@@ -1636,7 +1636,7 @@ git push -u origin feat/nama-fitur</pre>
             <span class="rdm-res-hint">Gratis • Klik untuk Akses</span>
           </div>
           <div class="rdm-res-grid">
-            <a href="https://nextjs.org/learn" target="_blank" rel="noopener noreferrer" class="rdm-res-card">
+            <a href="https://nextjs.org/learn?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="rdm-res-card">
               <span class="rdm-res-info">
                 <span class="rdm-res-name">Next.js Learn</span>
                 <span class="rdm-res-desc">Panduan interaktif resmi membangun app Next.js dari nol.</span>
@@ -1644,7 +1644,7 @@ git push -u origin feat/nama-fitur</pre>
               </span>
               <span class="rdm-res-arrow" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
             </a>
-            <a href="https://laravel.com/docs" target="_blank" rel="noopener noreferrer" class="rdm-res-card">
+            <a href="https://laravel.com/docs?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="rdm-res-card">
               <span class="rdm-res-info">
                 <span class="rdm-res-name">Laravel Bootcamp &amp; Docs</span>
                 <span class="rdm-res-desc">Dokumentasi dan tutorial resmi PHP Fullstack Laravel.</span>
@@ -1652,7 +1652,7 @@ git push -u origin feat/nama-fitur</pre>
               </span>
               <span class="rdm-res-arrow" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
             </a>
-            <a href="https://www.postgresqltutorial.com/" target="_blank" rel="noopener noreferrer" class="rdm-res-card">
+            <a href="https://www.postgresqltutorial.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="rdm-res-card">
               <span class="rdm-res-info">
                 <span class="rdm-res-name">PostgreSQL Tutorial</span>
                 <span class="rdm-res-desc">Panduan praktis SQL, query relasional, dan indexing.</span>
@@ -1660,7 +1660,7 @@ git push -u origin feat/nama-fitur</pre>
               </span>
               <span class="rdm-res-arrow" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
             </a>
-            <a href="https://roadmap.sh/" target="_blank" rel="noopener noreferrer" class="rdm-res-card">
+            <a href="https://roadmap.sh/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="rdm-res-card">
               <span class="rdm-res-info">
                 <span class="rdm-res-name">Roadmap.sh</span>
                 <span class="rdm-res-desc">Peta visual referensi lengkap tiap role developer.</span>
@@ -3270,7 +3270,7 @@ You are an expert full-stack engineer specializing in TypeScript, Next.js (App R
                 <span class="vc-tool-num">#1</span>
                 <h3 class="vc-tool-title">Jiro Build</h3>
               </div>
-              <a href="https://jiro.build/" target="_blank" rel="noopener noreferrer" class="vc-tool-url">
+              <a href="https://jiro.build/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="vc-tool-url">
                 jiro.build
                 <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
               </a>
@@ -3301,7 +3301,7 @@ You are an expert full-stack engineer specializing in TypeScript, Next.js (App R
         </div>
 
         <div class="vc-btn-row">
-          <a href="https://jiro.build/" target="_blank" rel="noopener noreferrer" class="vc-link-btn">
+          <a href="https://jiro.build/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="vc-link-btn">
             Kunjungi Jiro Build
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
           </a>
@@ -3318,7 +3318,7 @@ You are an expert full-stack engineer specializing in TypeScript, Next.js (App R
                 <span class="vc-tool-num">#2</span>
                 <h3 class="vc-tool-title">Kage Design</h3>
               </div>
-              <a href="https://kage.design/" target="_blank" rel="noopener noreferrer" class="vc-tool-url">
+              <a href="https://kage.design/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="vc-tool-url">
                 kage.design
                 <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
               </a>
@@ -3353,7 +3353,7 @@ You are an expert full-stack engineer specializing in TypeScript, Next.js (App R
         </div>
 
         <div class="vc-btn-row">
-          <a href="https://kage.design/" target="_blank" rel="noopener noreferrer" class="vc-link-btn">
+          <a href="https://kage.design/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="vc-link-btn">
             Kunjungi Kage Design
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
           </a>
@@ -3370,7 +3370,7 @@ You are an expert full-stack engineer specializing in TypeScript, Next.js (App R
                 <span class="vc-tool-num">#3</span>
                 <h3 class="vc-tool-title">The Component Gallery</h3>
               </div>
-              <a href="https://component.gallery/" target="_blank" rel="noopener noreferrer" class="vc-tool-url">
+              <a href="https://component.gallery/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="vc-tool-url">
                 component.gallery
                 <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
               </a>
@@ -3401,7 +3401,7 @@ You are an expert full-stack engineer specializing in TypeScript, Next.js (App R
         </div>
 
         <div class="vc-btn-row">
-          <a href="https://component.gallery/" target="_blank" rel="noopener noreferrer" class="vc-link-btn">
+          <a href="https://component.gallery/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="vc-link-btn">
             Kunjungi The Component Gallery
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
           </a>
@@ -3418,7 +3418,7 @@ You are an expert full-stack engineer specializing in TypeScript, Next.js (App R
                 <span class="vc-tool-num">#4</span>
                 <h3 class="vc-tool-title">21st.dev</h3>
               </div>
-              <a href="https://21st.dev/" target="_blank" rel="noopener noreferrer" class="vc-tool-url">
+              <a href="https://21st.dev/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="vc-tool-url">
                 21st.dev
                 <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
               </a>
@@ -3449,7 +3449,7 @@ You are an expert full-stack engineer specializing in TypeScript, Next.js (App R
         </div>
 
         <div class="vc-btn-row">
-          <a href="https://21st.dev/" target="_blank" rel="noopener noreferrer" class="vc-link-btn">
+          <a href="https://21st.dev/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="vc-link-btn">
             Kunjungi 21st.dev
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
           </a>
@@ -3466,7 +3466,7 @@ You are an expert full-stack engineer specializing in TypeScript, Next.js (App R
                 <span class="vc-tool-num">#5</span>
                 <h3 class="vc-tool-title">VibePrompts</h3>
               </div>
-              <a href="https://vibeprompts.dev/" target="_blank" rel="noopener noreferrer" class="vc-tool-url">
+              <a href="https://vibeprompts.dev/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="vc-tool-url">
                 vibeprompts.dev
                 <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
               </a>
@@ -3497,7 +3497,7 @@ You are an expert full-stack engineer specializing in TypeScript, Next.js (App R
         </div>
 
         <div class="vc-btn-row">
-          <a href="https://vibeprompts.dev/" target="_blank" rel="noopener noreferrer" class="vc-link-btn">
+          <a href="https://vibeprompts.dev/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="vc-link-btn">
             Kunjungi VibePrompts
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
           </a>
@@ -5900,21 +5900,21 @@ The first screen should focus on the hero section with a strong headline, short 
             <div class="ai-top3-badge">#1 Pick</div>
             <h3>Lovable</h3>
             <p class="ai-builder-desc">Tulis ide → langsung jadi web app. Cocok buat MVP & startup yang butuh cepet launch.</p>
-            <a class="ai-builder-btn" href="https://lovable.dev" target="_blank" rel="noopener noreferrer">lovable.dev <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
+            <a class="ai-builder-btn" href="https://lovable.dev/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer">lovable.dev <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
           </div>
 
           <div class="ai-top3-card">
             <div class="ai-top3-badge">#2 Pick</div>
             <h3>V0.dev</h3>
             <p class="ai-builder-desc">Bikin landing page dalam hitungan menit. Fokus ke design clean + conversion tinggi.</p>
-            <a class="ai-builder-btn" href="https://v0.dev" target="_blank" rel="noopener noreferrer">v0.dev <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
+            <a class="ai-builder-btn" href="https://v0.dev/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer">v0.dev <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
           </div>
 
           <div class="ai-top3-card">
             <div class="ai-top3-badge">#3 Pick</div>
             <h3>Bolt.new</h3>
             <p class="ai-builder-desc">Dari frontend sampai backend, semua bisa. Cocok buat lo yang mau build app tanpa ribet setup.</p>
-            <a class="ai-builder-btn" href="https://bolt.new" target="_blank" rel="noopener noreferrer">bolt.new <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
+            <a class="ai-builder-btn" href="https://bolt.new/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer">bolt.new <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
           </div>
 
         </div>
@@ -5927,7 +5927,7 @@ The first screen should focus on the hero section with a strong headline, short 
           <div class="ai-builder-body">
             <h3>Forgelo – Conversational AI Website Builder</h3>
             <p class="ai-builder-desc">Bikin website lengkap cukup dengan ngobrol/prompting. Deskripsiin bisnis lo, websitenya langsung jadi dan bisa terus direvisi lewat chat.</p>
-            <a class="ai-builder-btn" href="https://forgelo.com" target="_blank" rel="noopener noreferrer">forgelo.com <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
+            <a class="ai-builder-btn" href="https://forgelo.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer">forgelo.com <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
           </div>
         </div>
 
@@ -5936,7 +5936,7 @@ The first screen should focus on the hero section with a strong headline, short 
           <div class="ai-builder-body">
             <h3>Readdy – AI Website Builder Instan</h3>
             <p class="ai-builder-desc">Tinggal tulis mau bikin apa, websitenya langsung jadi. Cocok buat lo yang mau launch cepet tanpa ribet ngoding.</p>
-            <a class="ai-builder-btn" href="https://readdy.ai" target="_blank" rel="noopener noreferrer">readdy.ai <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
+            <a class="ai-builder-btn" href="https://readdy.ai/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer">readdy.ai <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
           </div>
         </div>
 
@@ -5945,7 +5945,7 @@ The first screen should focus on the hero section with a strong headline, short 
           <div class="ai-builder-body">
             <h3>HeroUI Chat – Prompt ke React App</h3>
             <p class="ai-builder-desc">Screenshot + prompt → langsung jadi React app. Buat lo yang capek slicing manual dari Figma.</p>
-            <a class="ai-builder-btn" href="https://heroui.chat" target="_blank" rel="noopener noreferrer">heroui.chat <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
+            <a class="ai-builder-btn" href="https://heroui.chat/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer">heroui.chat <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
           </div>
         </div>
 
@@ -5954,7 +5954,7 @@ The first screen should focus on the hero section with a strong headline, short 
           <div class="ai-builder-body">
             <h3>Co.dev – Text to App Builder</h3>
             <p class="ai-builder-desc">Cuma jelasin ide lo, aplikasinya langsung ke-generate. Startup mode ON tanpa tim dev gede.</p>
-            <a class="ai-builder-btn" href="https://co.dev" target="_blank" rel="noopener noreferrer">co.dev <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
+            <a class="ai-builder-btn" href="https://co.dev/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer">co.dev <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
           </div>
         </div>
 
@@ -5963,7 +5963,7 @@ The first screen should focus on the hero section with a strong headline, short 
           <div class="ai-builder-body">
             <h3>Chariot AI – Website Tanpa Coding</h3>
             <p class="ai-builder-desc">Deskripsiin visi lo, AI-nya bangunin websitenya. Cepet, responsif, tinggal publish.</p>
-            <a class="ai-builder-btn" href="https://chariotai.com" target="_blank" rel="noopener noreferrer">chariotai.com <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
+            <a class="ai-builder-btn" href="https://chariotai.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer">chariotai.com <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
           </div>
         </div>
 
@@ -5972,7 +5972,7 @@ The first screen should focus on the hero section with a strong headline, short 
           <div class="ai-builder-body">
             <h3>Frontly – No Code Business App</h3>
             <p class="ai-builder-desc">Bikin internal tools & app bisnis dalam menit. Tanpa 1 baris code pun.</p>
-            <a class="ai-builder-btn" href="https://frontly.ai" target="_blank" rel="noopener noreferrer">frontly.ai <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
+            <a class="ai-builder-btn" href="https://frontly.ai/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer">frontly.ai <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
           </div>
         </div>
 
@@ -5981,7 +5981,7 @@ The first screen should focus on the hero section with a strong headline, short 
           <div class="ai-builder-body">
             <h3>Greta – App + Growth Stack Builder</h3>
             <p class="ai-builder-desc">Nggak cuma bikin app, tapi sekalian growth tools-nya. Analytics, email, automation — satu paket.</p>
-            <a class="ai-builder-btn" href="https://greta.questera.ai" target="_blank" rel="noopener noreferrer">greta.questera.ai <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
+            <a class="ai-builder-btn" href="https://greta.questera.ai/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer">greta.questera.ai <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
           </div>
         </div>
 
@@ -5990,7 +5990,7 @@ The first screen should focus on the hero section with a strong headline, short 
           <div class="ai-builder-body">
             <h3>Rork – AI Mobile App Builder</h3>
             <p class="ai-builder-desc">React Native app langsung jadi. iOS & Android sekali jalan.</p>
-            <a class="ai-builder-btn" href="https://rork.com" target="_blank" rel="noopener noreferrer">rork.com <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
+            <a class="ai-builder-btn" href="https://rork.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer">rork.com <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
           </div>
         </div>
 
@@ -5999,7 +5999,7 @@ The first screen should focus on the hero section with a strong headline, short 
           <div class="ai-builder-body">
             <h3>Create.xyz – Words to Website</h3>
             <p class="ai-builder-desc">Ngetik ide → langsung jadi website atau tools. Cepet banget buat prototyping.</p>
-            <a class="ai-builder-btn" href="https://create.xyz" target="_blank" rel="noopener noreferrer">create.xyz <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
+            <a class="ai-builder-btn" href="https://create.xyz/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer">create.xyz <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
           </div>
         </div>
 
@@ -6008,7 +6008,7 @@ The first screen should focus on the hero section with a strong headline, short 
           <div class="ai-builder-body">
             <h3>A0.dev – React Native Builder</h3>
             <p class="ai-builder-desc">Masukin ide, dapet full React Native app. Development time dipangkas brutal.</p>
-            <a class="ai-builder-btn" href="https://a0.dev" target="_blank" rel="noopener noreferrer">a0.dev <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
+            <a class="ai-builder-btn" href="https://a0.dev/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer">a0.dev <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
           </div>
         </div>
 
@@ -6017,7 +6017,7 @@ The first screen should focus on the hero section with a strong headline, short 
           <div class="ai-builder-body">
             <h3>Contra Portfolio – AI Portfolio Builder</h3>
             <p class="ai-builder-desc">Freelancer wajib tahu ini. Portfolio jadi dalam menit, bisa langsung dapet klien.</p>
-            <a class="ai-builder-btn" href="https://contra.com/portfolios" target="_blank" rel="noopener noreferrer">contra.com/portfolios <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
+            <a class="ai-builder-btn" href="https://contra.com/portfolios?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer">contra.com/portfolios <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
           </div>
         </div>
 
@@ -6026,7 +6026,7 @@ The first screen should focus on the hero section with a strong headline, short 
           <div class="ai-builder-body">
             <h3>Tempo Labs – AI React Builder</h3>
             <p class="ai-builder-desc">Buat lo yang main React dan mau lebih sat-set. Frontend presisi + AI assist dalam satu tempat.</p>
-            <a class="ai-builder-btn" href="https://tempo.new" target="_blank" rel="noopener noreferrer">tempo.new <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
+            <a class="ai-builder-btn" href="https://tempo.new/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer">tempo.new <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
           </div>
         </div>
 
@@ -6035,7 +6035,7 @@ The first screen should focus on the hero section with a strong headline, short 
           <div class="ai-builder-body">
             <h3>Stunning – AI Landing Page</h3>
             <p class="ai-builder-desc">Landing page jadi dalam hitungan menit. Cocok buat validate ide atau jualan cepet.</p>
-            <a class="ai-builder-btn" href="https://stunning.so" target="_blank" rel="noopener noreferrer">stunning.so <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
+            <a class="ai-builder-btn" href="https://stunning.so/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer">stunning.so <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
           </div>
         </div>
 
@@ -6044,7 +6044,7 @@ The first screen should focus on the hero section with a strong headline, short 
           <div class="ai-builder-body">
             <h3>Base44 – Full-Stack Web App Builder</h3>
             <p class="ai-builder-desc">Bikin web app lengkap sama database bawaan. Tanpa setup backend ribet.</p>
-            <a class="ai-builder-btn" href="https://base44.com" target="_blank" rel="noopener noreferrer">base44.com <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
+            <a class="ai-builder-btn" href="https://base44.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer">base44.com <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
           </div>
         </div>
 
@@ -6053,7 +6053,7 @@ The first screen should focus on the hero section with a strong headline, short 
           <div class="ai-builder-body">
             <h3>Trickle – AI All-in-One Builder</h3>
             <p class="ai-builder-desc">Website, AI app, sampai form builder. Drag-drop tapi tetap powerful.</p>
-            <a class="ai-builder-btn" href="https://trickle.so" target="_blank" rel="noopener noreferrer">trickle.so <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
+            <a class="ai-builder-btn" href="https://trickle.so/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer">trickle.so <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
           </div>
         </div>
 
@@ -6062,7 +6062,7 @@ The first screen should focus on the hero section with a strong headline, short 
           <div class="ai-builder-body">
             <h3>Lindo AI – Instan Website Builder</h3>
             <p class="ai-builder-desc">Small business mau go online cepat? Ini bisa jadi solusi instan tanpa dev team.</p>
-            <a class="ai-builder-btn" href="https://lindo.ai" target="_blank" rel="noopener noreferrer">lindo.ai <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
+            <a class="ai-builder-btn" href="https://lindo.ai/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer">lindo.ai <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
           </div>
         </div>
 
@@ -6071,7 +6071,7 @@ The first screen should focus on the hero section with a strong headline, short 
           <div class="ai-builder-body">
             <h3>CodeDesign – AI Website Generator</h3>
             <p class="ai-builder-desc">Generate website profesional dalam menit. Simple tapi tetap clean & scalable.</p>
-            <a class="ai-builder-btn" href="https://codedesign.ai" target="_blank" rel="noopener noreferrer">codedesign.ai <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
+            <a class="ai-builder-btn" href="https://codedesign.ai/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer">codedesign.ai <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
           </div>
         </div>
 
@@ -6080,7 +6080,7 @@ The first screen should focus on the hero section with a strong headline, short 
           <div class="ai-builder-body">
             <h3>Wegic AI – Template + AI Automation</h3>
             <p class="ai-builder-desc">Template + AI automation bikin semuanya lebih cepat. Cocok buat yang nggak mau ribet.</p>
-            <a class="ai-builder-btn" href="https://wegic.ai" target="_blank" rel="noopener noreferrer">wegic.ai <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
+            <a class="ai-builder-btn" href="https://wegic.ai/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer">wegic.ai <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
           </div>
         </div>
 
@@ -6089,7 +6089,7 @@ The first screen should focus on the hero section with a strong headline, short 
           <div class="ai-builder-body">
             <h3>TheSys – AI-Driven Interface Builder</h3>
             <p class="ai-builder-desc">Kayak Figma + AI dalam satu tool. Buat lo yang bikin AI-driven interface.</p>
-            <a class="ai-builder-btn" href="https://thesys.dev" target="_blank" rel="noopener noreferrer">thesys.dev <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
+            <a class="ai-builder-btn" href="https://thesys.dev/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer">thesys.dev <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
           </div>
         </div>
 
@@ -6098,7 +6098,7 @@ The first screen should focus on the hero section with a strong headline, short 
           <div class="ai-builder-body">
             <h3>Brizy – Drag & Drop + AI Builder</h3>
             <p class="ai-builder-desc">Drag-drop klasik tapi udah dibantu AI. Beginner friendly, hasil tetap profesional.</p>
-            <a class="ai-builder-btn" href="https://brizy.io" target="_blank" rel="noopener noreferrer">brizy.io <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
+            <a class="ai-builder-btn" href="https://brizy.io/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer">brizy.io <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
           </div>
         </div>
 
@@ -6107,7 +6107,7 @@ The first screen should focus on the hero section with a strong headline, short 
           <div class="ai-builder-body">
             <h3>Lovable – AI Web App Builder</h3>
             <p class="ai-builder-desc">Tulis ide → langsung jadi web app. Cocok buat MVP & startup yang butuh cepet launch.</p>
-            <a class="ai-builder-btn" href="https://lovable.dev" target="_blank" rel="noopener noreferrer">lovable.dev <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
+            <a class="ai-builder-btn" href="https://lovable.dev/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer">lovable.dev <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
           </div>
         </div>
 
@@ -6116,7 +6116,7 @@ The first screen should focus on the hero section with a strong headline, short 
           <div class="ai-builder-body">
             <h3>V0.dev – AI Landing Page Builder</h3>
             <p class="ai-builder-desc">Bikin landing page dalam hitungan menit. Fokus ke design clean + conversion tinggi.</p>
-            <a class="ai-builder-btn" href="https://v0.dev" target="_blank" rel="noopener noreferrer">v0.dev <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
+            <a class="ai-builder-btn" href="https://v0.dev/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer">v0.dev <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
           </div>
         </div>
 
@@ -6125,7 +6125,7 @@ The first screen should focus on the hero section with a strong headline, short 
           <div class="ai-builder-body">
             <h3>Bolt.new – Fullstack AI Builder</h3>
             <p class="ai-builder-desc">Dari frontend sampai backend, semua bisa. Cocok buat lo yang mau build app tanpa ribet setup.</p>
-            <a class="ai-builder-btn" href="https://bolt.new" target="_blank" rel="noopener noreferrer">bolt.new <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
+            <a class="ai-builder-btn" href="https://bolt.new/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer">bolt.new <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
           </div>
         </div>
 
@@ -6134,7 +6134,7 @@ The first screen should focus on the hero section with a strong headline, short 
           <div class="ai-builder-body">
             <h3>Framer AI – Website Builder Modern</h3>
             <p class="ai-builder-desc">Design aesthetic + AI assist. Perfect buat portfolio & website profesional.</p>
-            <a class="ai-builder-btn" href="https://framer.com" target="_blank" rel="noopener noreferrer">framer.com <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
+            <a class="ai-builder-btn" href="https://framer.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer">framer.com <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
           </div>
         </div>
 
@@ -6143,7 +6143,7 @@ The first screen should focus on the hero section with a strong headline, short 
           <div class="ai-builder-body">
             <h3>Loopple – AI Website Builder</h3>
             <p class="ai-builder-desc">Generate website cepat dengan template modern. Simple, clean, dan gak bikin pusing.</p>
-            <a class="ai-builder-btn" href="https://loopple.com" target="_blank" rel="noopener noreferrer">loopple.com <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
+            <a class="ai-builder-btn" href="https://loopple.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer">loopple.com <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
           </div>
         </div>
 
@@ -6152,7 +6152,7 @@ The first screen should focus on the hero section with a strong headline, short 
           <div class="ai-builder-body">
             <h3>Uizard – AI Website Designer</h3>
             <p class="ai-builder-desc">Dari wireframe langsung jadi website. Cocok buat lo yang mulai dari ide kasar.</p>
-            <a class="ai-builder-btn" href="https://uizard.io" target="_blank" rel="noopener noreferrer">uizard.io <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
+            <a class="ai-builder-btn" href="https://uizard.io/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer">uizard.io <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
           </div>
         </div>
 
@@ -6161,7 +6161,7 @@ The first screen should focus on the hero section with a strong headline, short 
           <div class="ai-builder-body">
             <h3>Durable – Website Instan dengan AI</h3>
             <p class="ai-builder-desc">1 klik langsung jadi website bisnis. Cepet banget buat landing sederhana.</p>
-            <a class="ai-builder-btn" href="https://durable.co" target="_blank" rel="noopener noreferrer">durable.co <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
+            <a class="ai-builder-btn" href="https://durable.co/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer">durable.co <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
           </div>
         </div>
 
@@ -6170,7 +6170,7 @@ The first screen should focus on the hero section with a strong headline, short 
           <div class="ai-builder-body">
             <h3>Renderforest – AI Website + Media</h3>
             <p class="ai-builder-desc">Website + media asset dalam satu platform. Cocok buat branding & bisnis kecil.</p>
-            <a class="ai-builder-btn" href="https://renderforest.com" target="_blank" rel="noopener noreferrer">renderforest.com <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
+            <a class="ai-builder-btn" href="https://renderforest.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer">renderforest.com <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
           </div>
         </div>
 
@@ -6179,7 +6179,7 @@ The first screen should focus on the hero section with a strong headline, short 
           <div class="ai-builder-body">
             <h3>10Web – AI WordPress Builder</h3>
             <p class="ai-builder-desc">WordPress + AI automation. Build, optimize, dan manage website sekaligus.</p>
-            <a class="ai-builder-btn" href="https://10web.io" target="_blank" rel="noopener noreferrer">10web.io <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
+            <a class="ai-builder-btn" href="https://10web.io/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer">10web.io <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
           </div>
         </div>
 
@@ -6188,7 +6188,7 @@ The first screen should focus on the hero section with a strong headline, short 
           <div class="ai-builder-body">
             <h3>Dorik – AI Website Builder Simpel</h3>
             <p class="ai-builder-desc">No-code + UI clean. Enak buat bikin website cepat tanpa ribet.</p>
-            <a class="ai-builder-btn" href="https://dorik.com" target="_blank" rel="noopener noreferrer">dorik.com <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
+            <a class="ai-builder-btn" href="https://dorik.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer">dorik.com <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a>
           </div>
         </div>
 
@@ -7037,15 +7037,15 @@ export default async function ProductsPage() {
       <div class="vs-campus-grid">
         <div class="vs-campus-card">
           <h4>Institut Teknologi Bandung (ITB)</h4>
-          <p>Kuat di AI, software engineering, riset teknologi tingkat tinggi, serta punya reputasi riset internasional yang kokoh. (<a href="https://itbox.id/blog/teknik-informatika-terbaik-di-indonesia" target="_blank" rel="noopener noreferrer">ITBOX</a>)</p>
+          <p>Kuat di AI, software engineering, riset teknologi tingkat tinggi, serta punya reputasi riset internasional yang kokoh. (<a href="https://itbox.id/blog/teknik-informatika-terbaik-di-indonesia?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer">ITBOX</a>)</p>
         </div>
         <div class="vs-campus-card">
           <h4>Universitas Indonesia (UI)</h4>
-          <p>Fasilkom UI unggul dalam jaringan kerja industri besar, riset data science, serta melahirkan banyak software engineer top. (<a href="https://www.uag.ac.id/populer/universitas-dengan-jurusan-ilmu-komputer-terbaik-di-indonesia" target="_blank" rel="noopener noreferrer">UAG</a>)</p>
+          <p>Fasilkom UI unggul dalam jaringan kerja industri besar, riset data science, serta melahirkan banyak software engineer top. (<a href="https://www.uag.ac.id/populer/universitas-dengan-jurusan-ilmu-komputer-terbaik-di-indonesia?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer">UAG</a>)</p>
         </div>
         <div class="vs-campus-card">
           <h4>BINUS University</h4>
-          <p>Unggul dengan kurikulum pemrograman modern yang dekat dengan industri digital, sangat update, dan siap kerja korporasi tech. (<a href="https://binus.ac.id/malang/2024/02/10-universitas-jurusan-informatika-terbaik-di-indonesia-menurut-edurank/" target="_blank" rel="noopener noreferrer">BINUS</a>)</p>
+          <p>Unggul dengan kurikulum pemrograman modern yang dekat dengan industri digital, sangat update, dan siap kerja korporasi tech. (<a href="https://binus.ac.id/malang/2024/02/10-universitas-jurusan-informatika-terbaik-di-indonesia-menurut-edurank/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer">BINUS</a>)</p>
         </div>
       </div>
 
@@ -7053,15 +7053,15 @@ export default async function ProductsPage() {
       <div class="vs-campus-grid">
         <div class="vs-campus-card">
           <h4>Universitas Indonesia (UI)</h4>
-          <p>Menawarkan kurikulum balance antara bisnis korporat dengan analisis IT modern berstandar akreditasi internasional. (<a href="https://masuk-ptn.com/artikel/detail/kampus-di-indonesia-dengan-jurusan-sistem-informasi-terbaik-versi-qs-wur-2025" target="_blank" rel="noopener noreferrer">Masuk PTN</a>)</p>
+          <p>Menawarkan kurikulum balance antara bisnis korporat dengan analisis IT modern berstandar akreditasi internasional. (<a href="https://masuk-ptn.com/artikel/detail/kampus-di-indonesia-dengan-jurusan-sistem-informasi-terbaik-versi-qs-wur-2025?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer">Masuk PTN</a>)</p>
         </div>
         <div class="vs-campus-card">
           <h4>Institut Teknologi Sepuluh Nopember (ITS)</h4>
-          <p>Fokus kuat di arsitektur enterprise, optimalisasi proses bisnis, tata kelola data, dan pembentukan kepemimpinan digital IT. (<a href="https://www.bintangpelajar.com/ptn-sistem-informasi-terbaik-di-indonesia/" target="_blank" rel="noopener noreferrer">Bintang Pelajar</a>)</p>
+          <p>Fokus kuat di arsitektur enterprise, optimalisasi proses bisnis, tata kelola data, dan pembentukan kepemimpinan digital IT. (<a href="https://www.bintangpelajar.com/ptn-sistem-informasi-terbaik-di-indonesia/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer">Bintang Pelajar</a>)</p>
         </div>
         <div class="vs-campus-card">
           <h4>Telkom University</h4>
-          <p>Sangat kuat di bidang bisnis digital, enterprise system, transformasi digital, serta integrasi teknologi jaringan modern. (<a href="https://masuk-ptn.com/artikel/detail/kampus-di-indonesia-dengan-jurusan-sistem-informasi-terbaik-versi-qs-wur-2025" target="_blank" rel="noopener noreferrer">Masuk PTN</a>)</p>
+          <p>Sangat kuat di bidang bisnis digital, enterprise system, transformasi digital, serta integrasi teknologi jaringan modern. (<a href="https://masuk-ptn.com/artikel/detail/kampus-di-indonesia-dengan-jurusan-sistem-informasi-terbaik-versi-qs-wur-2025?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer">Masuk PTN</a>)</p>
         </div>
       </div>
 
@@ -7188,7 +7188,7 @@ export default async function ProductsPage() {
               <div class="wl-card-icon">⚔️</div>
               <h3>1. Codewars</h3>
             </div>
-            <a href="https://www.codewars.com" target="_blank" rel="noopener noreferrer" class="wl-card-link-badge">
+            <a href="https://www.codewars.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="wl-card-link-badge">
               <span>codewars.com</span> ↗
             </a>
           </div>
@@ -7212,7 +7212,7 @@ export default async function ProductsPage() {
               <div class="wl-card-icon">💚</div>
               <h3>2. HackerRank</h3>
             </div>
-            <a href="https://www.hackerrank.com" target="_blank" rel="noopener noreferrer" class="wl-card-link-badge">
+            <a href="https://www.hackerrank.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="wl-card-link-badge">
               <span>hackerrank.com</span> ↗
             </a>
           </div>
@@ -7236,7 +7236,7 @@ export default async function ProductsPage() {
               <div class="wl-card-icon">👑</div>
               <h3>3. LeetCode</h3>
             </div>
-            <a href="https://leetcode.com" target="_blank" rel="noopener noreferrer" class="wl-card-link-badge">
+            <a href="https://leetcode.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="wl-card-link-badge">
               <span>leetcode.com</span> ↗
             </a>
           </div>
@@ -7260,7 +7260,7 @@ export default async function ProductsPage() {
               <div class="wl-card-icon">🎮</div>
               <h3>4. CodinGame</h3>
             </div>
-            <a href="https://www.codingame.com" target="_blank" rel="noopener noreferrer" class="wl-card-link-badge">
+            <a href="https://www.codingame.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="wl-card-link-badge">
               <span>codingame.com</span> ↗
             </a>
           </div>
@@ -7284,7 +7284,7 @@ export default async function ProductsPage() {
               <div class="wl-card-icon">🚀</div>
               <h3>5. Exercism</h3>
             </div>
-            <a href="https://exercism.org" target="_blank" rel="noopener noreferrer" class="wl-card-link-badge">
+            <a href="https://exercism.org/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="wl-card-link-badge">
               <span>exercism.org</span> ↗
             </a>
           </div>
@@ -7716,8 +7716,8 @@ export default async function ProductsPage() {
                 <li>Pelajari semantik tag, form input, SEO dasar.</li>
               </ul>
               <div class="rm-resource-badges">
-                <a href="https://www.freecodecamp.org" target="_blank" rel="noopener noreferrer" class="rm-resource-badge">FreeCodeCamp</a>
-                <a href="https://developer.mozilla.org" target="_blank" rel="noopener noreferrer" class="rm-resource-badge">MDN Docs</a>
+                <a href="https://www.freecodecamp.org/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="rm-resource-badge">FreeCodeCamp</a>
+                <a href="https://developer.mozilla.org/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="rm-resource-badge">MDN Docs</a>
               </div>
             </div>
             
@@ -7727,8 +7727,8 @@ export default async function ProductsPage() {
                 <li>Fokus pada Flexbox, Grid Layout, dan Responsive Design.</li>
               </ul>
               <div class="rm-resource-badges">
-                <a href="https://css-tricks.com" target="_blank" rel="noopener noreferrer" class="rm-resource-badge">CSS Tricks</a>
-                <a href="https://flexboxfroggy.com" target="_blank" rel="noopener noreferrer" class="rm-resource-badge">Flexbox Froggy</a>
+                <a href="https://css-tricks.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="rm-resource-badge">CSS Tricks</a>
+                <a href="https://flexboxfroggy.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="rm-resource-badge">Flexbox Froggy</a>
               </div>
             </div>
 
@@ -7738,9 +7738,9 @@ export default async function ProductsPage() {
                 <li>Pelajari Variable, Function, Looping, Array, Object, dan DOM Manipulation.</li>
               </ul>
               <div class="rm-resource-badges">
-                <a href="https://javascript.info" target="_blank" rel="noopener noreferrer" class="rm-resource-badge">JavaScript.info</a>
-                <a href="https://eloquentjavascript.net" target="_blank" rel="noopener noreferrer" class="rm-resource-badge">Eloquent JS</a>
-                <a href="https://www.codepolitan.com" target="_blank" rel="noopener noreferrer" class="rm-resource-badge">CODEPOLITAN</a>
+                <a href="https://javascript.info/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="rm-resource-badge">JavaScript.info</a>
+                <a href="https://eloquentjavascript.net/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="rm-resource-badge">Eloquent JS</a>
+                <a href="https://www.codepolitan.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="rm-resource-badge">CODEPOLITAN</a>
               </div>
             </div>
           </div>
@@ -7774,8 +7774,8 @@ export default async function ProductsPage() {
             <div class="rm-sub-section">
               <span class="rm-sub-title">Resource Rekomendasi:</span>
               <div class="rm-resource-badges">
-                <a href="https://guides.github.com/introduction/git-handbook/" target="_blank" rel="noopener noreferrer" class="rm-resource-badge">Git Handbook</a>
-                <a href="https://learngitbranching.js.org" target="_blank" rel="noopener noreferrer" class="rm-resource-badge">Learn Git Branching</a>
+                <a href="https://guides.github.com/introduction/git-handbook/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="rm-resource-badge">Git Handbook</a>
+                <a href="https://learngitbranching.js.org/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="rm-resource-badge">Learn Git Branching</a>
               </div>
             </div>
           </div>
@@ -7803,8 +7803,8 @@ export default async function ProductsPage() {
                 <li>Pelajari Component, State, Props, Hooks (useState, useEffect).</li>
               </ul>
               <div class="rm-resource-badges">
-                <a href="https://react.dev" target="_blank" rel="noopener noreferrer" class="rm-resource-badge">React Docs</a>
-                <a href="https://scrimba.com/learn/learnreact" target="_blank" rel="noopener noreferrer" class="rm-resource-badge">Scrimba React</a>
+                <a href="https://react.dev/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="rm-resource-badge">React Docs</a>
+                <a href="https://scrimba.com/learn/learnreact?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="rm-resource-badge">Scrimba React</a>
               </div>
             </div>
             <div class="rm-sub-section">
@@ -7813,7 +7813,7 @@ export default async function ProductsPage() {
                 <li>Pelajari File-system Routing, Server Components, API Routes.</li>
               </ul>
               <div class="rm-resource-badges">
-                <a href="https://nextjs.org/docs" target="_blank" rel="noopener noreferrer" class="rm-resource-badge">Next.js Docs</a>
+                <a href="https://nextjs.org/docs?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="rm-resource-badge">Next.js Docs</a>
               </div>
             </div>
           </div>
@@ -7846,8 +7846,8 @@ export default async function ProductsPage() {
                 <li>Authentication & JWT/Sanctum REST API.</li>
               </ul>
               <div class="rm-resource-badges" style="margin-top: 0.5rem;">
-                <a href="https://laravel.com/docs" target="_blank" rel="noopener noreferrer" class="rm-resource-badge">Laravel Docs</a>
-                <a href="https://laracasts.com" target="_blank" rel="noopener noreferrer" class="rm-resource-badge">Laracasts</a>
+                <a href="https://laravel.com/docs?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="rm-resource-badge">Laravel Docs</a>
+                <a href="https://laracasts.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="rm-resource-badge">Laracasts</a>
               </div>
             </div>
             
@@ -7860,8 +7860,8 @@ export default async function ProductsPage() {
                 <li>Otentikasi dengan JWT & RESTful API.</li>
               </ul>
               <div class="rm-resource-badges" style="margin-top: 0.5rem;">
-                <a href="https://nodejs.org" target="_blank" rel="noopener noreferrer" class="rm-resource-badge">NodeJS Docs</a>
-                <a href="https://www.youtube.com/@TraversyMedia" target="_blank" rel="noopener noreferrer" class="rm-resource-badge">Traversy Media</a>
+                <a href="https://nodejs.org/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="rm-resource-badge">NodeJS Docs</a>
+                <a href="https://www.youtube.com/@TraversyMedia?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="rm-resource-badge">Traversy Media</a>
               </div>
             </div>
           </div>
@@ -7887,8 +7887,8 @@ export default async function ProductsPage() {
             <div class="rm-sub-section">
               <span class="rm-sub-title">Resource Rekomendasi:</span>
               <div class="rm-resource-badges">
-                <a href="https://sqlbolt.com" target="_blank" rel="noopener noreferrer" class="rm-resource-badge">SQLBolt (Interactive)</a>
-                <a href="https://www.postgresqltutorial.com" target="_blank" rel="noopener noreferrer" class="rm-resource-badge">PostgreSQL Tutorial</a>
+                <a href="https://sqlbolt.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="rm-resource-badge">SQLBolt (Interactive)</a>
+                <a href="https://www.postgresqltutorial.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="rm-resource-badge">PostgreSQL Tutorial</a>
               </div>
             </div>
           </div>
@@ -7914,9 +7914,9 @@ export default async function ProductsPage() {
             <div class="rm-sub-section">
               <span class="rm-sub-title">Resource Rekomendasi:</span>
               <div class="rm-resource-badges">
-                <a href="https://vercel.com" target="_blank" rel="noopener noreferrer" class="rm-resource-badge">Vercel</a>
-                <a href="https://railway.app" target="_blank" rel="noopener noreferrer" class="rm-resource-badge">Railway</a>
-                <a href="https://docs.docker.com" target="_blank" rel="noopener noreferrer" class="rm-resource-badge">Docker Docs</a>
+                <a href="https://vercel.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="rm-resource-badge">Vercel</a>
+                <a href="https://railway.app/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="rm-resource-badge">Railway</a>
+                <a href="https://docs.docker.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="rm-resource-badge">Docker Docs</a>
               </div>
             </div>
           </div>
@@ -7945,8 +7945,8 @@ export default async function ProductsPage() {
                 <li>Mengakses OpenAI API & Google Gemini API SDK.</li>
               </ul>
               <div class="rm-resource-badges">
-                <a href="https://ai.google.dev" target="_blank" rel="noopener noreferrer" class="rm-resource-badge">Gemini Developer Docs</a>
-                <a href="https://platform.openai.com" target="_blank" rel="noopener noreferrer" class="rm-resource-badge">OpenAI API Docs</a>
+                <a href="https://ai.google.dev/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="rm-resource-badge">Gemini Developer Docs</a>
+                <a href="https://platform.openai.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="rm-resource-badge">OpenAI API Docs</a>
               </div>
             </div>
             
@@ -7957,8 +7957,8 @@ export default async function ProductsPage() {
                 <li>Menyimpan embedding ke Vector Database (Supabase Vector).</li>
               </ul>
               <div class="rm-resource-badges">
-                <a href="https://supabase.com/docs/guides/ai" target="_blank" rel="noopener noreferrer" class="rm-resource-badge">Supabase Vector Docs</a>
-                <a href="https://docs.pinecone.io/home" target="_blank" rel="noopener noreferrer" class="rm-resource-badge">Pinecone Tutorials</a>
+                <a href="https://supabase.com/docs/guides/ai?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="rm-resource-badge">Supabase Vector Docs</a>
+                <a href="https://docs.pinecone.io/home?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="rm-resource-badge">Pinecone Tutorials</a>
               </div>
             </div>
           </div>
@@ -8142,7 +8142,7 @@ export default async function ProductsPage() {
         <div class="wb-site-num">01</div>
         <div class="wb-site-header">
           <h3 class="wb-site-title">FreeCodeCamp</h3>
-          <a href="https://www.freecodecamp.org" target="_blank" rel="noopener noreferrer" class="wb-resource-btn">Kunjungi FreeCodeCamp</a>
+          <a href="https://www.freecodecamp.org/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="wb-resource-btn">Kunjungi FreeCodeCamp</a>
         </div>
         <p>FreeCodeCamp adalah salah satu platform belajar programming gratis paling populer di dunia. Platform ini menyediakan kurikulum yang terstruktur mulai dari HTML, CSS, JavaScript, Frontend Development, Backend Development, hingga Data Analysis dan Machine Learning. Yang menarik, kamu tidak hanya belajar teori tetapi juga langsung mengerjakan project sebagai syarat kelulusan.</p>
         
@@ -8172,7 +8172,7 @@ export default async function ProductsPage() {
         <div class="wb-site-num">02</div>
         <div class="wb-site-header">
           <h3 class="wb-site-title">W3Schools</h3>
-          <a href="https://www.w3schools.com" target="_blank" rel="noopener noreferrer" class="wb-resource-btn">Kunjungi W3Schools</a>
+          <a href="https://www.w3schools.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="wb-resource-btn">Kunjungi W3Schools</a>
         </div>
         <p>Kalau kamu baru pertama kali belajar coding, W3Schools adalah tempat yang sangat nyaman untuk memulai. Materinya disajikan secara singkat, mudah dipahami, dan langsung bisa dicoba melalui editor online yang tersedia. Banyak developer yang sampai hari ini masih menggunakan W3Schools sebagai referensi cepat.</p>
         
@@ -8201,7 +8201,7 @@ export default async function ProductsPage() {
         <div class="wb-site-num">03</div>
         <div class="wb-site-header">
           <h3 class="wb-site-title">The Odin Project</h3>
-          <a href="https://www.theodinproject.com" target="_blank" rel="noopener noreferrer" class="wb-resource-btn">Kunjungi The Odin Project</a>
+          <a href="https://www.theodinproject.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="wb-resource-btn">Kunjungi The Odin Project</a>
         </div>
         <p>Jika tujuanmu adalah menjadi Fullstack Developer, maka The Odin Project wajib masuk daftar belajar. Platform ini memiliki roadmap yang sangat jelas dan fokus pada pembelajaran berbasis project. Kamu akan diajak membangun aplikasi nyata, menggunakan GitHub, dan memahami workflow yang digunakan developer profesional.</p>
         
@@ -8230,7 +8230,7 @@ export default async function ProductsPage() {
         <div class="wb-site-num">04</div>
         <div class="wb-site-header">
           <h3 class="wb-site-title">Roadmap.sh</h3>
-          <a href="https://roadmap.sh" target="_blank" rel="noopener noreferrer" class="wb-resource-btn">Kunjungi Roadmap.sh</a>
+          <a href="https://roadmap.sh/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="wb-resource-btn">Kunjungi Roadmap.sh</a>
         </div>
         <p>Roadmap.sh adalah platform panduan karir IT paling populer di dunia. Di sini kamu bisa melihat peta jalan (roadmap) belajar berbagai profesi teknologi mulai dari Frontend, Backend, Fullstack, DevOps, hingga AI Engineer. Sangat membantu agar belajarmu terarah dan tidak tersesat di tengah jalan.</p>
         
@@ -8259,7 +8259,7 @@ export default async function ProductsPage() {
         <div class="wb-site-num">05</div>
         <div class="wb-site-header">
           <h3 class="wb-site-title">Frontend Mentor</h3>
-          <a href="https://www.frontendmentor.io" target="_blank" rel="noopener noreferrer" class="wb-resource-btn">Kunjungi Frontend Mentor</a>
+          <a href="https://www.frontendmentor.io/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="wb-resource-btn">Kunjungi Frontend Mentor</a>
         </div>
         <p>Latihan bikin website dari desain nyata untuk membangun portfolio dan skill frontend. Frontend Mentor menyediakan aset desain profesional (Figma/PNG) yang harus kamu terjemahkan ke dalam kode HTML, CSS, dan JavaScript nyata. Sangat efektif untuk melatih ketajaman slicing desain ke kode.</p>
         
@@ -9174,11 +9174,11 @@ export default async function ProductsPage() {
       <p>Gunakan platform tepercaya di bawah ini untuk mulai menawarkan jasa coding Anda ke kancah internasional:</p>
 
       <div class="rj-badge-container">
-        <a href="https://upwork.com" target="_blank" rel="noopener noreferrer" class="rj-badge">Upwork<svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;margin-left:0.15rem;"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
-        <a href="https://freelancer.com" target="_blank" rel="noopener noreferrer" class="rj-badge">Freelancer<svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;margin-left:0.15rem;"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
-        <a href="https://fiverr.com" target="_blank" rel="noopener noreferrer" class="rj-badge">Fiverr<svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;margin-left:0.15rem;"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
-        <a href="https://contra.com" target="_blank" rel="noopener noreferrer" class="rj-badge">Contra<svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;margin-left:0.15rem;"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
-        <a href="https://toptal.com" target="_blank" rel="noopener noreferrer" class="rj-badge">Toptal<svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;margin-left:0.15rem;"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+        <a href="https://upwork.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="rj-badge">Upwork<svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;margin-left:0.15rem;"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+        <a href="https://freelancer.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="rj-badge">Freelancer<svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;margin-left:0.15rem;"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+        <a href="https://fiverr.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="rj-badge">Fiverr<svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;margin-left:0.15rem;"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+        <a href="https://contra.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="rj-badge">Contra<svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;margin-left:0.15rem;"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+        <a href="https://toptal.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="rj-badge">Toptal<svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;margin-left:0.15rem;"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
       </div>
 
       <p>Jangan langsung menargetkan proyek bernilai ribuan dollar di awal. Fokuslah pada penyelesaian pekerjaan kecil terlebih dahulu untuk mendapatkan <strong>bintang 5 dan testimonial pertama Anda</strong>. Rating awal ini akan menjadi batu loncatan terbesar Anda.</p>
