@@ -16,6 +16,514 @@ export type BlogPost = {
 
 const blogs: Record<string, BlogPost> = {
 
+  "template-workflow-ide-ai-coding-deploy": {
+    title: "Template Workflow End-to-End: Ide → AI → Coding → Deploy",
+    excerpt: "Panduan & template siap copy-paste buat ngebangun project nyata pakai AI dari validasi ide, PRD.md, coding per slice, sampai checklist deploy tanpa muter-muter di prompt ke-20.",
+    content: `
+      <style>
+        .wf-hero { padding: 2rem 1.85rem; border-radius: 1.15rem; background: linear-gradient(135deg, hsl(var(--muted)) 0%, hsl(var(--card)) 100%); border: 1px solid hsl(var(--border)); margin-bottom: 2.25rem; box-sizing: border-box; max-width: 100%; }
+        .wf-badge { display: inline-flex; align-items: center; gap: 0.45rem; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; padding: 0.28rem 0.75rem; border-radius: 9999px; background: hsl(var(--primary)/0.1); color: hsl(var(--primary)); margin-bottom: 0.9rem; }
+        .wf-lead { font-size: 1.08rem; line-height: 1.7; color: hsl(var(--foreground)); margin: 0; }
+        .wf-section-title { font-size: 1.38rem; font-weight: 800; color: hsl(var(--foreground)); margin: 2.5rem 0 1rem; padding-left: 0.85rem; border-left: 3.5px solid hsl(var(--foreground)); letter-spacing: -0.015em; display: flex; align-items: center; gap: 0.55rem; flex-wrap: wrap; }
+        .wf-phase-pill { display: inline-flex; align-items: center; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; padding: 0.2rem 0.6rem; border-radius: 0.4rem; background: hsl(var(--foreground)); color: hsl(var(--background)); }
+        .wf-table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid hsl(var(--border)); border-radius: 0.85rem; margin: 1.25rem 0 2rem; background: hsl(var(--card)); max-width: 100%; }
+        .wf-table { width: 100%; border-collapse: collapse; font-size: 0.92rem; text-align: left; }
+        .wf-table th { background: hsl(var(--muted)/0.75); padding: 0.85rem 1rem; font-weight: 700; color: hsl(var(--foreground)); border-bottom: 1px solid hsl(var(--border)); white-space: nowrap; }
+        .wf-table td { padding: 0.85rem 1rem; border-bottom: 1px solid hsl(var(--border)/0.6); color: hsl(var(--muted-foreground)); vertical-align: top; line-height: 1.55; }
+        .wf-table tr:last-child td { border-bottom: none; }
+        .wf-table td strong { color: hsl(var(--foreground)); }
+        .wf-table code { font-size: 0.82rem; padding: 0.14rem 0.38rem; border-radius: 0.32rem; background: hsl(var(--muted)); color: hsl(var(--foreground)); border: 1px solid hsl(var(--border)/0.7); }
+        .wf-rules { display: flex; flex-direction: column; gap: 0.8rem; margin: 1.25rem 0 2rem; }
+        .wf-rule-item { display: flex; gap: 0.95rem; align-items: flex-start; padding: 1.05rem 1.2rem; border-radius: 0.85rem; border: 1px solid hsl(var(--border)); background: hsl(var(--card)); box-sizing: border-box; }
+        .wf-rule-num { flex-shrink: 0; width: 1.85rem; height: 1.85rem; border-radius: 0.5rem; background: hsl(var(--foreground)); color: hsl(var(--background)); font-weight: 800; font-size: 0.8rem; display: flex; align-items: center; justify-content: center; margin-top: 0.1rem; }
+        .wf-rule-body { font-size: 0.96rem; line-height: 1.65; color: hsl(var(--muted-foreground)); }
+        .wf-rule-body strong { color: hsl(var(--foreground)); }
+        .wf-rule-body code { font-size: 0.84rem; padding: 0.12rem 0.38rem; border-radius: 0.32rem; background: hsl(var(--muted)); color: hsl(var(--foreground)); border: 1px solid hsl(var(--border)/0.7); }
+        .wf-checklist { display: flex; flex-direction: column; gap: 0.6rem; margin: 1.25rem 0 2rem; }
+        .wf-check-item { display: flex; align-items: flex-start; gap: 0.75rem; padding: 0.85rem 1.05rem; border-radius: 0.75rem; border: 1px solid hsl(var(--border)); background: hsl(var(--card)); cursor: pointer; transition: border-color 0.15s ease, background 0.15s ease; font-size: 0.95rem; line-height: 1.55; color: hsl(var(--foreground)); }
+        .wf-check-item:hover { border-color: hsl(var(--foreground)/0.45); background: hsl(var(--muted)/0.35); }
+        .wf-check-item input[type="checkbox"] { width: 1.05rem; height: 1.05rem; margin-top: 0.2rem; flex-shrink: 0; accent-color: hsl(var(--foreground)); cursor: pointer; }
+        .wf-check-item:has(input:checked) { opacity: 0.72; text-decoration: line-through; background: hsl(var(--muted)/0.45); }
+        .wf-check-item code { font-size: 0.82rem; padding: 0.1rem 0.35rem; border-radius: 0.3rem; background: hsl(var(--muted)); color: hsl(var(--foreground)); border: 1px solid hsl(var(--border)/0.7); }
+        .wf-tip { padding: 1.3rem 1.45rem; border-radius: 0.95rem; border: 1px solid hsl(var(--border)); background: hsl(var(--muted)/0.45); margin: 2rem 0; font-size: 0.98rem; line-height: 1.7; color: hsl(var(--foreground)); }
+        .wf-cta { padding: 1.65rem 1.75rem; border-radius: 1rem; border: 1px solid hsl(var(--border)); background: hsl(var(--card)); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; margin-top: 2rem; }
+        .wf-cta-title { font-size: 1.05rem; font-weight: 700; color: hsl(var(--foreground)); margin: 0 0 0.25rem; }
+        .wf-cta-desc { font-size: 0.92rem; color: hsl(var(--muted-foreground)); margin: 0; }
+        .wf-cta-btn { display: inline-flex; align-items: center; gap: 0.45rem; font-size: 0.88rem; font-weight: 700; padding: 0.6rem 1.05rem; border-radius: 0.65rem; border: 1.5px solid hsl(var(--foreground)); background: transparent; color: hsl(var(--foreground)); text-decoration: none; transition: background 0.15s ease, color 0.15s ease; white-space: nowrap; }
+        .wf-cta-btn:hover { background: hsl(var(--foreground)); color: hsl(var(--background)); }
+        @media (max-width: 640px) {
+          .wf-hero { padding: 1.4rem 1.15rem; }
+          .wf-table th, .wf-table td { padding: 0.72rem 0.8rem; font-size: 0.86rem; }
+          .wf-rule-item { padding: 0.95rem; gap: 0.75rem; }
+          .wf-cta { padding: 1.35rem 1.15rem; }
+        }
+      </style>
+
+      <div class="wf-hero">
+        <div class="wf-badge">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          AI Engineering Workflow Blueprint
+        </div>
+        <p class="wf-lead">Panduan dan template siap copy-paste dari <strong>@adityafakhrii</strong> buat ngebangun project nyata pakai AI tanpa muter-muter di prompt ke-20.</p>
+      </div>
+
+      <h2 class="wf-section-title">Ringkasan 4 Fase</h2>
+      <div class="wf-table-wrap">
+        <table class="wf-table">
+          <thead>
+            <tr>
+              <th>Fase</th>
+              <th>Fokus Utama</th>
+              <th>Output Wajib</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>01. Validasi &amp; Masalah</strong></td>
+              <td>Kunci masalah nyata &amp; batasi scope</td>
+              <td>1 kalimat masalah + maks 3 fitur inti</td>
+            </tr>
+            <tr>
+              <td><strong>02. Spec &amp; Arsitektur</strong></td>
+              <td>Tulis <code>PRD.md</code> &amp; skema data sebelum ngoding</td>
+              <td><code>PRD.md</code> + struktur folder + skema DB</td>
+            </tr>
+            <tr>
+              <td><strong>03. Coding &amp; Verifikasi</strong></td>
+              <td>Eksekusi per slice kecil + commit rapi</td>
+              <td>Fitur jalan &amp; dicek langsung di browser</td>
+            </tr>
+            <tr>
+              <td><strong>04. Deploy &amp; Iterasi</strong></td>
+              <td>Rilis awal ke URL live, perbaiki dari pemakaian</td>
+              <td>Production URL live + backlog iterasi</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 class="wf-section-title"><span class="wf-phase-pill">Fase 01</span> Template Validasi Ide (5–10 Menit)</h2>
+      <p>Isi 4 baris ini dulu sebelum buka editor atau AI supaya project punya arah yang jelas dan nggak melebar ke mana-mana:</p>
+
+      <div class="prompt-portfolio-prompt-wrapper">
+        <div class="prompt-portfolio-prompt-header">
+          <div style="display: flex; align-items: center; gap: 0.65rem;">
+            <div style="display: flex; align-items: center; gap: 0.35rem;">
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #EF4444; display: inline-block;"></span>
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #F59E0B; display: inline-block;"></span>
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #10B981; display: inline-block;"></span>
+            </div>
+            <span class="prompt-portfolio-prompt-tag">Template 01 / Validasi Ide MVP</span>
+          </div>
+          <button type="button" class="prompt-portfolio-copy-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:-2px;margin-right:4px;"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>Copy Template
+          </button>
+        </div>
+        <pre class="prompt-portfolio-prompt">- Masalah nyata: [Siapa mengalami masalah apa?]
+- Target user: [1 segmen spesifik, jangan "semua orang"]
+- 3 Fitur Inti (MVP):
+  1. [Fitur inti #1]
+  2. [Fitur inti #2]
+  3. [Fitur inti #3]
+- Yang TIDAK dibangun di versi 1: [Tulis tegas biar scope nggak melebar]</pre>
+      </div>
+
+      <h2 class="wf-section-title"><span class="wf-phase-pill">Fase 02</span> Prompt Kunci Spec (<code>PRD.md</code>)</h2>
+      <p>Pakai prompt ini di Gemini atau AI pilihan lo buat nyusun blueprint sebelum generate kode aplikasi:</p>
+
+      <div class="prompt-portfolio-prompt-wrapper">
+        <div class="prompt-portfolio-prompt-header">
+          <div style="display: flex; align-items: center; gap: 0.65rem;">
+            <div style="display: flex; align-items: center; gap: 0.35rem;">
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #EF4444; display: inline-block;"></span>
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #F59E0B; display: inline-block;"></span>
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #10B981; display: inline-block;"></span>
+            </div>
+            <span class="prompt-portfolio-prompt-tag">Prompt 02 / Architect PRD.md</span>
+          </div>
+          <button type="button" class="prompt-portfolio-copy-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:-2px;margin-right:4px;"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>Copy Prompt
+          </button>
+        </div>
+        <pre class="prompt-portfolio-prompt">Bertindak sebagai Senior Fullstack Architect.
+Saya mau membangun MVP aplikasi berikut:
+- Masalah: [isi]
+- Target user: [isi]
+- 3 fitur inti: [isi]
+- Tech stack: [misal Next.js + Supabase + Vercel, atau Laravel 12 + MySQL]
+
+Tolong buatkan dokumen PRD.md ringkas berisi:
+1. User flow utama (maks 5 langkah)
+2. Skema database &amp; relasi tabel
+3. Struktur folder project
+4. Daftar slice pengerjaan (pecah jadi 5–6 tahap kecil yang bisa ditest satu per satu)
+
+JANGAN tulis kode aplikasi dulu sebelum saya setujui PRD ini.</pre>
+      </div>
+
+      <h2 class="wf-section-title"><span class="wf-phase-pill">Fase 03</span> Aturan Coding Bareng AI (Anti-Loop Error)</h2>
+      <div class="wf-rules">
+        <div class="wf-rule-item">
+          <div class="wf-rule-num">01</div>
+          <div class="wf-rule-body"><strong>Plan First:</strong> Selalu minta AI sebutkan file apa saja yang akan dibuat atau diubah sebelum mengedit.</div>
+        </div>
+        <div class="wf-rule-item">
+          <div class="wf-rule-num">02</div>
+          <div class="wf-rule-body"><strong>1 Slice = 1 Sesi:</strong> Selesaikan Auth dulu sampai jalan → baru lanjut CRUD → baru lanjut Dashboard.</div>
+        </div>
+        <div class="wf-rule-item">
+          <div class="wf-rule-num">03</div>
+          <div class="wf-rule-body"><strong>Verifikasi Visual:</strong> Cek langsung di browser + Console/Network tab tiap selesai 1 fitur.</div>
+        </div>
+        <div class="wf-rule-item">
+          <div class="wf-rule-num">04</div>
+          <div class="wf-rule-body"><strong>Commit Kecil:</strong> Begitu 1 fitur jalan mulus, langsung <code>git commit</code> supaya gampang rollback kalau edit berikutnya bikin rusak.</div>
+        </div>
+        <div class="wf-rule-item">
+          <div class="wf-rule-num">05</div>
+          <div class="wf-rule-body"><strong>Proteksi Secret:</strong> Pastikan <code>.env</code> masuk <code>.gitignore</code> dan aktifkan secret scanner (misal GitGuardian) di repo.</div>
+        </div>
+      </div>
+
+      <h2 class="wf-section-title"><span class="wf-phase-pill">Fase 04</span> Checklist Pre-Deploy (5 Menit)</h2>
+      <p>Centang seluruh poin di bawah ini langsung sebelum rilis ke production:</p>
+      <div class="wf-checklist">
+        <label class="wf-check-item"><input type="checkbox" /><span>Semua fitur inti jalan mulus di desktop &amp; mobile viewport</span></label>
+        <label class="wf-check-item"><input type="checkbox" /><span>Tidak ada error merah di browser Console / terminal build</span></label>
+        <label class="wf-check-item"><input type="checkbox" /><span>Environment variable (<code>.env</code>) sudah diset di platform deploy (Vercel / VPS)</span></label>
+        <label class="wf-check-item"><input type="checkbox" /><span>Tidak ada API key atau kredensial hardcode di source code</span></label>
+        <label class="wf-check-item"><input type="checkbox" /><span>URL live sudah dicoba langsung dari HP &amp; jaringan berbeda</span></label>
+        <label class="wf-check-item"><input type="checkbox" /><span>Catat 3 feedback pertama dari pengguna nyata buat iterasi versi 1.1</span></label>
+      </div>
+
+      <div class="wf-tip">
+        <strong>Tips terakhir:</strong> Jangan nunggu project sempurna 100% baru di-deploy. Versi 1 yang beneran live jauh lebih berharga daripada versi "sempurna" yang cuma nongkrong di <code>localhost</code>.
+      </div>
+
+      <div class="wf-cta">
+        <div>
+          <p class="wf-cta-title">Follow @adityafakhrii</p>
+          <p class="wf-cta-desc">Untuk konten AI, workflow developer, dan software engineering lainnya.</p>
+        </div>
+        <a href="https://instagram.com/adityafakhrii" target="_blank" rel="noopener noreferrer" class="wf-cta-btn">
+          Kunjungi @adityafakhrii
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        </a>
+      </div>
+    `,
+    date: "29 Nov 2026",
+    readTime: "6 min read",
+    category: "AI & Technology",
+    author: "Aditya Fakhri Riansyah",
+    tags: ["AI Workflow", "Software Engineering", "PRD", "Vibe Coding", "Template"],
+    imageSrc: "/images/blog/template-workflow-ide-ai-coding-deploy.webp",
+    relatedPosts: ["cheat-sheet-10-workflow-developer", "10-template-prompt-ai-coding-debugging", "my-ai-developer-stack-2026"],
+    isoDate: "2026-11-29T08:00:00.000Z",
+  },
+
+  "cheat-sheet-10-workflow-developer": {
+    title: "Cheat Sheet: 10 Workflow Developer yang Bikin Kerja Lebih Cepat (Tanpa Ribet)",
+    excerpt: "Kumpulan 10 kebiasaan workflow nyata untuk browser, editor, Git, terminal, AI, dan debugging lengkap dengan shortcut Windows & Mac yang langsung bisa dipraktikkan hari ini.",
+    content: `
+      <style>
+        .cs-hero { padding: 2rem 1.85rem; border-radius: 1.15rem; background: linear-gradient(135deg, hsl(var(--muted)) 0%, hsl(var(--card)) 100%); border: 1px solid hsl(var(--border)); margin-bottom: 2.25rem; box-sizing: border-box; max-width: 100%; }
+        .cs-badge { display: inline-flex; align-items: center; gap: 0.45rem; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; padding: 0.28rem 0.75rem; border-radius: 9999px; background: hsl(var(--primary)/0.1); color: hsl(var(--primary)); margin-bottom: 0.9rem; }
+        .cs-hero p { font-size: 1.03rem; line-height: 1.72; color: hsl(var(--foreground)); margin: 0 0 0.85rem; }
+        .cs-hero p:last-child { margin-bottom: 0; }
+        .cs-hero a { color: hsl(var(--foreground)); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+        .cs-section-title { font-size: 1.38rem; font-weight: 800; color: hsl(var(--foreground)); margin: 2.5rem 0 1rem; padding-left: 0.85rem; border-left: 3.5px solid hsl(var(--foreground)); letter-spacing: -0.015em; display: flex; align-items: center; gap: 0.55rem; }
+        .cs-sub-title { font-size: 1.08rem; font-weight: 700; color: hsl(var(--foreground)); margin: 1.65rem 0 0.65rem; display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; }
+        .cs-num-badge { display: inline-flex; align-items: center; justify-content: center; font-size: 0.74rem; font-weight: 800; padding: 0.18rem 0.52rem; border-radius: 0.4rem; background: hsl(var(--foreground)); color: hsl(var(--background)); letter-spacing: 0.03em; }
+        .cs-checklist-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.65rem; margin: 1.15rem 0 2rem; }
+        .cs-check-item { display: flex; align-items: flex-start; gap: 0.7rem; padding: 0.85rem 1rem; border-radius: 0.75rem; border: 1px solid hsl(var(--border)); background: hsl(var(--card)); cursor: pointer; transition: border-color 0.15s ease, background 0.15s ease; font-size: 0.91rem; line-height: 1.5; color: hsl(var(--foreground)); }
+        .cs-check-item:hover { border-color: hsl(var(--foreground)/0.45); background: hsl(var(--muted)/0.35); }
+        .cs-check-item input[type="checkbox"] { width: 1rem; height: 1rem; margin-top: 0.2rem; flex-shrink: 0; accent-color: hsl(var(--foreground)); cursor: pointer; }
+        .cs-check-item:has(input:checked) { opacity: 0.7; text-decoration: line-through; background: hsl(var(--muted)/0.45); }
+        .cs-check-item code, .cs-card code { font-size: 0.82rem; padding: 0.1rem 0.36rem; border-radius: 0.3rem; background: hsl(var(--muted)); color: hsl(var(--foreground)); border: 1px solid hsl(var(--border)/0.75); }
+        .cs-card { padding: 1.25rem 1.35rem; border-radius: 0.95rem; border: 1px solid hsl(var(--border)); background: hsl(var(--card)); margin: 0.85rem 0 1.4rem; box-sizing: border-box; }
+        .cs-card ul, .cs-card ol { margin: 0.55rem 0 0; padding-left: 1.25rem; }
+        .cs-card li { margin-bottom: 0.45rem; color: hsl(var(--muted-foreground)); line-height: 1.65; }
+        .cs-card li:last-child { margin-bottom: 0; }
+        .cs-card li strong { color: hsl(var(--foreground)); }
+        .cs-table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid hsl(var(--border)); border-radius: 0.85rem; margin: 0.9rem 0 1.65rem; background: hsl(var(--card)); max-width: 100%; }
+        .cs-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; text-align: left; }
+        .cs-table th { background: hsl(var(--muted)/0.75); padding: 0.82rem 0.95rem; font-weight: 700; color: hsl(var(--foreground)); border-bottom: 1px solid hsl(var(--border)); white-space: nowrap; }
+        .cs-table td { padding: 0.8rem 0.95rem; border-bottom: 1px solid hsl(var(--border)/0.6); color: hsl(var(--muted-foreground)); vertical-align: middle; line-height: 1.5; }
+        .cs-table tr:last-child td { border-bottom: none; }
+        .cs-table td:first-child { color: hsl(var(--foreground)); font-weight: 600; }
+        .cs-kbd { display: inline-block; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 0.8rem; font-weight: 600; padding: 0.16rem 0.46rem; border-radius: 0.35rem; background: hsl(var(--muted)); color: hsl(var(--foreground)); border: 1px solid hsl(var(--border)); box-shadow: 0 1px 0 hsl(var(--border)); white-space: nowrap; }
+        .cs-note { padding: 1.3rem 1.45rem; border-radius: 0.95rem; border: 1px solid hsl(var(--border)); background: hsl(var(--muted)/0.45); margin: 2rem 0; font-size: 0.97rem; line-height: 1.7; color: hsl(var(--foreground)); }
+        .cs-cta { padding: 1.6rem 1.7rem; border-radius: 1rem; border: 1px solid hsl(var(--border)); background: hsl(var(--card)); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; margin-top: 1.5rem; }
+        .cs-cta-title { font-size: 1.05rem; font-weight: 700; color: hsl(var(--foreground)); margin: 0 0 0.25rem; }
+        .cs-cta-desc { font-size: 0.92rem; color: hsl(var(--muted-foreground)); margin: 0; }
+        .cs-cta-btn { display: inline-flex; align-items: center; gap: 0.45rem; font-size: 0.88rem; font-weight: 700; padding: 0.6rem 1.05rem; border-radius: 0.65rem; border: 1.5px solid hsl(var(--foreground)); background: transparent; color: hsl(var(--foreground)); text-decoration: none; transition: background 0.15s ease, color 0.15s ease; white-space: nowrap; }
+        .cs-cta-btn:hover { background: hsl(var(--foreground)); color: hsl(var(--background)); }
+        @media (max-width: 640px) {
+          .cs-hero { padding: 1.4rem 1.15rem; }
+          .cs-checklist-grid { grid-template-columns: 1fr; }
+          .cs-card { padding: 1.05rem 1rem; }
+          .cs-table th, .cs-table td { padding: 0.7rem 0.75rem; font-size: 0.84rem; }
+          .cs-cta { padding: 1.35rem 1.15rem; }
+        }
+      </style>
+
+      <div class="cs-hero">
+        <div class="cs-badge">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          Developer Productivity Cheat Sheet
+        </div>
+        <p>Kalau lo mampir ke halaman ini gara-gara komen <strong>WORKFLOW</strong> di Instagram <a href="https://instagram.com/adityafakhrii" target="_blank" rel="noopener noreferrer">@adityafakhrii</a>, selamat datang!</p>
+        <p>Banyak orang ngira developer yang kerjanya cepat itu karena ngetiknya ngebut kayak di film hacker. Padahal di kerjaan nyata, waktu kita paling banyak habis di hal-hal kecil yang berulang: nyari file lewat folder satu-satu, tab browser campur aduk, lupa command terminal, atau panik pas error karena belum commit.</p>
+        <p>Di cheat sheet ini gue rangkum <strong>10 workflow paling kepake</strong> lengkap dengan shortcut Windows/Mac dan contoh langsung biar bisa lo simpan dan praktikkan bertahap.</p>
+      </div>
+
+      <h2 class="cs-section-title">Ringkasan Cepat (Checklist 10 Workflow)</h2>
+      <div class="cs-checklist-grid">
+        <label class="cs-check-item"><input type="checkbox" /><span><strong>01.</strong> Pisah profile browser kerja vs pribadi</span></label>
+        <label class="cs-check-item"><input type="checkbox" /><span><strong>02.</strong> Pakai DevTools Network tab (<code>Fetch/XHR</code> + <code>Preserve Log</code>)</span></label>
+        <label class="cs-check-item"><input type="checkbox" /><span><strong>03.</strong> Hafalin 4 shortcut wajib editor (<code>Ctrl+P</code>, <code>Ctrl+Shift+F</code>, <code>Ctrl+D</code>, <code>Alt+↑/↓</code>)</span></label>
+        <label class="cs-check-item"><input type="checkbox" /><span><strong>04.</strong> Nyalain Auto-Format on Save (Prettier / ESLint / Pint)</span></label>
+        <label class="cs-check-item"><input type="checkbox" /><span><strong>05.</strong> Commit kecil &amp; jelas per fitur (<code>feat:</code>, <code>fix:</code>)</span></label>
+        <label class="cs-check-item"><input type="checkbox" /><span><strong>06.</strong> Siapin <code>.gitignore</code> &amp; <code>.env.example</code> dari menit pertama</span></label>
+        <label class="cs-check-item"><input type="checkbox" /><span><strong>07.</strong> Pakai <code>Ctrl+R</code> buat cari history command di terminal</span></label>
+        <label class="cs-check-item"><input type="checkbox" /><span><strong>08.</strong> Simpan command panjang berulang jadi script / alias</span></label>
+        <label class="cs-check-item"><input type="checkbox" /><span><strong>09.</strong> AI Workflow: minta rencana perubahan dulu sebelum edit kode</span></label>
+        <label class="cs-check-item"><input type="checkbox" /><span><strong>10.</strong> Debug 3 langkah: Reproduce → Baca Stack Trace → Isolasi</span></label>
+      </div>
+
+      <h2 class="cs-section-title">1. Browser &amp; DevTools</h2>
+
+      <h3 class="cs-sub-title"><span class="cs-num-badge">01</span> Pisah Chrome/Edge Profile Kerja vs Pribadi</h3>
+      <div class="cs-card">
+        <p style="margin:0;color:hsl(var(--foreground));font-weight:600;">Bikin 1 profile khusus ngoding:</p>
+        <ul>
+          <li>Bookmark bar cuma isi dokumentasi stack lo, repo GitHub, Vercel/Supabase dashboard, dan localhost.</li>
+          <li>Nggak ada login sosmed atau rekomendasi YouTube yang bikin lo keburu terdistraksi begitu buka browser.</li>
+          <li>Enak banget juga pas lagi <em>screenshare</em> di meeting atau workshop — nggak takut tab pribadi kelihatan.</li>
+        </ul>
+      </div>
+
+      <h3 class="cs-sub-title"><span class="cs-num-badge">02</span> Network Tab (<code>Fetch/XHR</code>) + <code>Preserve Log</code></h3>
+      <div class="cs-card">
+        <p style="margin:0;color:hsl(var(--foreground));font-weight:600;">Saat form gagal kirim atau data dari API nggak tampil:</p>
+        <ol>
+          <li>Buka DevTools (<code>F12</code> atau <code>Ctrl+Shift+I</code> / <code>Cmd+Option+I</code>).</li>
+          <li>Masuk tab <strong>Network</strong> → klik filter <code>Fetch/XHR</code>.</li>
+          <li>Centang <code>Preserve log</code> kalau halamannya suka auto-reload saat error.</li>
+          <li>Klik request yang merah → cek tab <strong>Payload</strong> (apa yang lo kirim) dan <strong>Response</strong> (apa balasan server).</li>
+        </ol>
+      </div>
+
+      <h2 class="cs-section-title">2. Editor / IDE (VS Code, Antigravity, dll.)</h2>
+
+      <h3 class="cs-sub-title"><span class="cs-num-badge">03</span> 4 Shortcut yang Paling Menghemat Waktu</h3>
+      <div class="cs-table-wrap">
+        <table class="cs-table">
+          <thead>
+            <tr>
+              <th>Aksi</th>
+              <th>Windows / Linux</th>
+              <th>macOS</th>
+              <th>Kapan Dipakai</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Loncat cepat ke file</td>
+              <td><span class="cs-kbd">Ctrl + P</span></td>
+              <td><span class="cs-kbd">Cmd + P</span></td>
+              <td>Buka file apa pun tanpa klik folder sidebar</td>
+            </tr>
+            <tr>
+              <td>Cari teks di seluruh repo</td>
+              <td><span class="cs-kbd">Ctrl + Shift + F</span></td>
+              <td><span class="cs-kbd">Cmd + Shift + F</span></td>
+              <td>Cari nama fungsi, route, atau teks error</td>
+            </tr>
+            <tr>
+              <td>Pilih kata sama berikutnya</td>
+              <td><span class="cs-kbd">Ctrl + D</span></td>
+              <td><span class="cs-kbd">Cmd + D</span></td>
+              <td>Ganti nama variabel/class di beberapa baris sekaligus</td>
+            </tr>
+            <tr>
+              <td>Geser baris naik / turun</td>
+              <td><span class="cs-kbd">Alt + ↑ / ↓</span></td>
+              <td><span class="cs-kbd">Option + ↑ / ↓</span></td>
+              <td>Pindah posisi baris tanpa Cut &amp; Paste</td>
+            </tr>
+            <tr>
+              <td>Buka/tutup terminal</td>
+              <td><span class="cs-kbd">Ctrl + &#96;</span></td>
+              <td><span class="cs-kbd">Cmd + &#96;</span></td>
+              <td>Cek server/Git cepat tanpa pindah jendela</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="cs-sub-title"><span class="cs-num-badge">04</span> Auto-Format on Save</h3>
+      <div class="cs-card">
+        <p style="margin:0;color:hsl(var(--foreground));">Buka Settings editor → cari <code>Format On Save</code> → centang.</p>
+        <ul>
+          <li>Untuk JS/TS/React/Next.js: pakai <strong>Prettier</strong> + <strong>ESLint</strong>.</li>
+          <li>Untuk Laravel/PHP: pakai <strong>Laravel Pint</strong> (<code>./vendor/bin/pint</code>).</li>
+        </ul>
+        <p style="margin:0.75rem 0 0;color:hsl(var(--muted-foreground));font-size:0.93rem;">Hasilnya tiap lo tekan <code>Ctrl+S</code>, spasi &amp; struktur kode langsung rapi otomatis.</p>
+      </div>
+
+      <h2 class="cs-section-title">3. Git &amp; Version Control</h2>
+
+      <h3 class="cs-sub-title"><span class="cs-num-badge">05</span> Commit Kecil &amp; Jelas per Fitur</h3>
+      <p>Jangan nunggu kerjaan kelar seharian baru bikin 1 commit raksasa <code>"update semua"</code>. Biasakan commit kecil tiap 1 sub-fitur jalan:</p>
+
+      <div class="prompt-portfolio-prompt-wrapper">
+        <div class="prompt-portfolio-prompt-header">
+          <div style="display: flex; align-items: center; gap: 0.65rem;">
+            <div style="display: flex; align-items: center; gap: 0.35rem;">
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #EF4444; display: inline-block;"></span>
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #F59E0B; display: inline-block;"></span>
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #10B981; display: inline-block;"></span>
+            </div>
+            <span class="prompt-portfolio-prompt-tag">Git / Conventional Commits</span>
+          </div>
+          <button type="button" class="prompt-portfolio-copy-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:-2px;margin-right:4px;"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>Copy Command
+          </button>
+        </div>
+        <pre class="prompt-portfolio-prompt">git commit -m "feat: tambah halaman profil user"
+git commit -m "fix: validasi email kosong saat login"
+git commit -m "refactor: rapihin query dashboard transaksi"</pre>
+      </div>
+      <p>Kalau langkah berikutnya bikin error parah, lo bisa balik ke kondisi aman dalam 3 detik.</p>
+
+      <h3 class="cs-sub-title"><span class="cs-num-badge">06</span> <code>.gitignore</code> &amp; <code>.env.example</code> dari Menit Pertama</h3>
+      <div class="cs-card">
+        <p style="margin:0;color:hsl(var(--foreground));font-weight:600;">Sebelum <code>git push</code> pertama:</p>
+        <ol>
+          <li>Pastikan <code>.env</code>, <code>node_modules/</code>, <code>vendor/</code>, dan folder build ada di <code>.gitignore</code>.</li>
+          <li>Duplikat <code>.env</code> jadi <code>.env.example</code>, lalu hapus semua nilai rahasianya:</li>
+        </ol>
+      </div>
+
+      <div class="prompt-portfolio-prompt-wrapper">
+        <div class="prompt-portfolio-prompt-header">
+          <div style="display: flex; align-items: center; gap: 0.65rem;">
+            <div style="display: flex; align-items: center; gap: 0.35rem;">
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #EF4444; display: inline-block;"></span>
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #F59E0B; display: inline-block;"></span>
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #10B981; display: inline-block;"></span>
+            </div>
+            <span class="prompt-portfolio-prompt-tag">Config / .env.example</span>
+          </div>
+          <button type="button" class="prompt-portfolio-copy-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:-2px;margin-right:4px;"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>Copy Template
+          </button>
+        </div>
+        <pre class="prompt-portfolio-prompt">APP_URL=http://localhost:3000
+DATABASE_URL=
+GEMINI_API_KEY=</pre>
+      </div>
+      <p>Pas pindah laptop atau kerja bareng tim, setup ulang tinggal copy <code>.env.example</code> jadi <code>.env</code>.</p>
+
+      <h2 class="cs-section-title">4. Terminal &amp; Otomasi</h2>
+
+      <h3 class="cs-sub-title"><span class="cs-num-badge">07</span> <code>Ctrl + R</code> (Reverse Search History)</h3>
+      <div class="cs-card">
+        <p style="margin:0;color:hsl(var(--foreground));font-weight:600;">Di terminal (Bash, Zsh, Git Bash, PowerShell PSReadLine):</p>
+        <ul>
+          <li>Tekan <strong>Ctrl + R</strong>, ketik potongan kata (misal <code>migrate</code> atau <code>vercel</code>).</li>
+          <li>Tekan <code>Ctrl + R</code> lagi kalau mau lompat ke hasil sebelumnya, lalu tekan <strong>Enter</strong> buat langsung jalanin.</li>
+        </ul>
+      </div>
+
+      <h3 class="cs-sub-title"><span class="cs-num-badge">08</span> Bungkus Command Berulang Jadi Script / Alias</h3>
+      <p>Di <code>package.json</code>:</p>
+
+      <div class="prompt-portfolio-prompt-wrapper">
+        <div class="prompt-portfolio-prompt-header">
+          <div style="display: flex; align-items: center; gap: 0.65rem;">
+            <div style="display: flex; align-items: center; gap: 0.35rem;">
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #EF4444; display: inline-block;"></span>
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #F59E0B; display: inline-block;"></span>
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #10B981; display: inline-block;"></span>
+            </div>
+            <span class="prompt-portfolio-prompt-tag">Config / package.json</span>
+          </div>
+          <button type="button" class="prompt-portfolio-copy-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:-2px;margin-right:4px;"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>Copy JSON
+          </button>
+        </div>
+        <pre class="prompt-portfolio-prompt">{
+  "scripts": {
+    "dev": "next dev",
+    "check": "npm run lint &amp;&amp; npm run typecheck &amp;&amp; npm run build",
+    "db:reset": "npx prisma migrate reset --force"
+  }
+}</pre>
+      </div>
+      <p>Daripada ngetik 3 perintah panjang tiap mau deploy, cukup jalanin <code>npm run check</code>.</p>
+
+      <h2 class="cs-section-title">5. AI &amp; Debugging</h2>
+
+      <h3 class="cs-sub-title"><span class="cs-num-badge">09</span> Minta AI Bikin Rencana Dulu Sebelum Edit Kode</h3>
+      <p>Tambahkan 2 baris ini di awal prompt pas minta AI ubah fitur di repo nyata:</p>
+
+      <div class="prompt-portfolio-prompt-wrapper">
+        <div class="prompt-portfolio-prompt-header">
+          <div style="display: flex; align-items: center; gap: 0.65rem;">
+            <div style="display: flex; align-items: center; gap: 0.35rem;">
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #EF4444; display: inline-block;"></span>
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #F59E0B; display: inline-block;"></span>
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #10B981; display: inline-block;"></span>
+            </div>
+            <span class="prompt-portfolio-prompt-tag">Prompt AI / Plan Before Edit</span>
+          </div>
+          <button type="button" class="prompt-portfolio-copy-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:-2px;margin-right:4px;"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>Copy Prompt
+          </button>
+        </div>
+        <pre class="prompt-portfolio-prompt">Sebelum nulis atau mengubah kode apa pun:
+1. Sebutkan file mana saja yang perlu diubah dan alasannya.
+2. Tunggu konfirmasi gue baru eksekusi.</pre>
+      </div>
+      <p>Ini nahan AI biar nggak kebablasan ngerombak file lain yang udah aman.</p>
+
+      <h3 class="cs-sub-title"><span class="cs-num-badge">10</span> Debugging 3 Langkah (Bukan Asal Tebak)</h3>
+      <div class="cs-card">
+        <ol style="margin-top:0;">
+          <li><strong>Reproduce:</strong> Pastikan lo tahu persis klik atau input mana yang memicu error.</li>
+          <li><strong>Baca Error Baris Pertama:</strong> Jangan langsung panik lihat 40 baris stack trace — baca nama error + nama file + nomor baris paling atas dulu.</li>
+          <li><strong>Isolasi 1 Variabel:</strong> Ubah <strong>satu hal saja</strong> tiap kali tes. Kalau lo ubah 5 file sekaligus, lo nggak bakal tahu mana yang beneran bikin sembuh.</li>
+        </ol>
+      </div>
+
+      <h2 class="cs-section-title">Cara Mulai Biar Nggak Cuma Jadi Bookmark</h2>
+      <div class="cs-note">
+        Jangan paksa terapin semua 10 poin hari ini juga. <strong>Pilih 2 workflow yang paling sering bikin lo kesel minggu ini</strong>, paksa pakai selama 7 hari sampai tangan lo otomatis gerak, baru tambah 2 lagi minggu depan.
+      </div>
+
+      <div class="cs-cta">
+        <div>
+          <p class="cs-cta-title">Simpan &amp; Follow @adityafakhrii</p>
+          <p class="cs-cta-desc">Kalau cheat sheet ini kepake, follow Instagram @adityafakhrii buat konten coding, workflow, dan AI lainnya.</p>
+        </div>
+        <a href="https://instagram.com/adityafakhrii" target="_blank" rel="noopener noreferrer" class="cs-cta-btn">
+          Follow @adityafakhrii
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        </a>
+      </div>
+    `,
+    date: "29 Nov 2026",
+    readTime: "7 min read",
+    category: "Productivity",
+    author: "Aditya Fakhri Riansyah",
+    tags: ["Developer Workflow", "Productivity", "VS Code", "Git", "Debugging", "Cheat Sheet"],
+    imageSrc: "/images/blog/cheat-sheet-10-workflow-developer.webp",
+    relatedPosts: ["template-workflow-ide-ai-coding-deploy", "10-template-prompt-ai-coding-debugging", "7-ai-tools-developer-2026"],
+    isoDate: "2026-11-29T07:00:00.000Z",
+  },
+
   "7-ai-tools-developer-2026": {
     title: "7 AI Tools yang Wajib Dicoba Developer di 2026 (Lengkap dengan Link Resmi)",
     excerpt: "Rekomendasi 7 AI tools paling kepake buat developer di 2026, mulai dari AI IDE, coding agent di terminal, technical research, debugging, code review PR, sampai deployment.",
