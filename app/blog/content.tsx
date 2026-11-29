@@ -99,8 +99,8 @@ export function BlogContent() {
 
           <Tabs defaultValue="all" className="w-full max-w-full">
             <div className="relative w-full max-w-full mb-6">
-              <div className="overflow-x-auto no-scrollbar w-full max-w-full pb-1">
-                <TabsList className="inline-flex h-auto w-auto items-center justify-start rounded-full bg-muted/80 p-1 text-muted-foreground gap-1 border border-border/60">
+              <div className="w-full max-w-full">
+                <TabsList className="inline-flex flex-wrap h-auto w-auto max-w-full items-center justify-start rounded-2xl sm:rounded-full bg-muted/80 p-1 text-muted-foreground gap-1 border border-border/60">
                   <TabsTrigger
                     value="all"
                     className="whitespace-nowrap px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-all data-[state=active]:bg-background data-[state=active]:text-foreground data-[state=active]:shadow-xs"
