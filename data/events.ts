@@ -22,6 +22,44 @@ export const upcomingEvents: EventItem[] = [
 
 export const pastEvents: EventItem[] = [
   {
+    id: "it-fest-x-cts-unpak-web-dev-2026",
+    category: "Seminar & Workshop",
+    tags: ["Web Development", "Modern Web", "Design to Code", "Universitas Pakuan"],
+    imageSrc: "https://www.gambaryuk.com/1796286364668-2aqlgb.webp",
+    priority: true,
+    title: {
+      id: "IT FEST X CTS: Code Your Way — From Ideas to Interactive Websites",
+      en: "IT FEST X CTS: Code Your Way — From Ideas to Interactive Websites"
+    },
+    subtitle: {
+      id: "IT FEST 2026 x Corner Talkshow",
+      en: "IT FEST 2026 x Corner Talkshow"
+    },
+    date: "21 November 2026",
+    time: "08.00 - 15.00 WIB",
+    location: "Lt. 10 Gedung GPS, Universitas Pakuan",
+    description: {
+      id: "Sesi seminar Web Development di IT FEST X CTS, Universitas Pakuan, membahas alur mengubah ide menjadi website interaktif.",
+      en: "Web Development seminar session at IT FEST X CTS, Pakuan University, covering the workflow of turning ideas into interactive websites."
+    },
+    bullets: {
+      id: [
+        "Web Development Overview: Mengenal ekosistem web modern dan peran penting developer.",
+        "Modern Web Technologies: Pemanfaatan framework dan tools pengembangan web terkini.",
+        "Design to Development: Strategi menerjemahkan rancangan visual menjadi kode web interaktif."
+      ],
+      en: [
+        "Web Development Overview: Understanding the web development ecosystem and the role of a developer.",
+        "Modern Web Technologies: Leveraging current web frameworks and modern development tools.",
+        "Design to Development: Translating visual designs into interactive web code structures."
+      ]
+    },
+    organizer: {
+      id: "Diselenggarakan oleh: @ITFEST2026 x @CORNERTALKSHOW (Universitas Pakuan)",
+      en: "Organized by: @ITFEST2026 x @CORNERTALKSHOW (Pakuan University)"
+    }
+  },
+  {
     id: "mx-fest-2026-ctrl-shift-ai-beyond-mastery-bandung",
     category: "Seminar & Workshop",
     tags: ["AI", "Logitech", "MX Fest 2026", "UI/UX", "Product Design"],
