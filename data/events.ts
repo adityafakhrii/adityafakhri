@@ -35,9 +35,9 @@ export const pastEvents: EventItem[] = [
       id: "IT FEST 2026 x Corner Talkshow",
       en: "IT FEST 2026 x Corner Talkshow"
     },
-    date: "21 November 2026",
-    time: "08.00 - 15.00 WIB",
-    location: "Lt. 10 Gedung GPS, Universitas Pakuan",
+    date: "21 Nov 2026",
+    time: "08.00 WIB",
+    location: "Univ. Pakuan, Bogor",
     description: {
       id: "Sesi seminar Web Development di IT FEST X CTS, Universitas Pakuan, membahas alur mengubah ide menjadi website interaktif.",
       en: "Web Development seminar session at IT FEST X CTS, Pakuan University, covering the workflow of turning ideas into interactive websites."
