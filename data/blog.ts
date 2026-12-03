@@ -16,6 +16,833 @@ export type BlogPost = {
 
 const blogs: Record<string, BlogPost> = {
 
+  "ai-agent-vs-ai-chatbot-2026": {
+    title: "AI Agent vs AI Chatbot: Bedanya Apa, Kapan Dipakai, dan Daftar Tools Developer 2026",
+    excerpt: "Panduan praktis memahami perbedaan AI Chatbot dan AI Agent, 4 komponen inti cara kerja Agent, kapan memilih masing-masing, plus daftar tools dan framework AI Agent lengkap dengan link resminya.",
+    content: `
+      <style>
+        .ag-hero { padding: 2rem 1.85rem; border-radius: 1.15rem; background: linear-gradient(135deg, hsl(var(--muted)) 0%, hsl(var(--card)) 100%); border: 1px solid hsl(var(--border)); margin-bottom: 2.25rem; box-sizing: border-box; max-width: 100%; }
+        .ag-badge { display: inline-flex; align-items: center; gap: 0.45rem; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; padding: 0.28rem 0.75rem; border-radius: 9999px; background: hsl(var(--primary)/0.1); color: hsl(var(--primary)); margin-bottom: 0.9rem; }
+        .ag-hero p { font-size: 1.03rem; line-height: 1.72; color: hsl(var(--foreground)); margin: 0 0 0.85rem; }
+        .ag-hero p:last-child { margin-bottom: 0; }
+        .ag-hero a { color: hsl(var(--foreground)); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+        .ag-section-title { font-size: 1.38rem; font-weight: 800; color: hsl(var(--foreground)); margin: 2.5rem 0 1rem; padding-left: 0.85rem; border-left: 3.5px solid hsl(var(--foreground)); letter-spacing: -0.015em; }
+        .ag-sub-title { font-size: 1.08rem; font-weight: 700; color: hsl(var(--foreground)); margin: 1.6rem 0 0.7rem; }
+        .ag-table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid hsl(var(--border)); border-radius: 0.85rem; margin: 1rem 0 1.75rem; background: hsl(var(--card)); max-width: 100%; }
+        .ag-table { width: 100%; border-collapse: collapse; font-size: 0.91rem; text-align: left; }
+        .ag-table th { background: hsl(var(--muted)/0.75); padding: 0.85rem 1rem; font-weight: 700; color: hsl(var(--foreground)); border-bottom: 1px solid hsl(var(--border)); white-space: nowrap; }
+        .ag-table td { padding: 0.85rem 1rem; border-bottom: 1px solid hsl(var(--border)/0.6); color: hsl(var(--muted-foreground)); vertical-align: middle; line-height: 1.55; }
+        .ag-table tr:last-child td { border-bottom: none; }
+        .ag-table td strong { color: hsl(var(--foreground)); }
+        .ag-link-btn { display: inline-flex; align-items: center; gap: 0.35rem; font-size: 0.82rem; font-weight: 700; padding: 0.34rem 0.72rem; border-radius: 0.5rem; border: 1.5px solid hsl(var(--foreground)); background: transparent; color: hsl(var(--foreground)); text-decoration: none; white-space: nowrap; transition: background 0.15s ease, color 0.15s ease; }
+        .ag-link-btn:hover { background: hsl(var(--foreground)); color: hsl(var(--background)); }
+        .ag-grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin: 1.15rem 0 2rem; }
+        .ag-card { padding: 1.25rem 1.35rem; border-radius: 0.95rem; border: 1px solid hsl(var(--border)); background: hsl(var(--card)); box-sizing: border-box; }
+        .ag-card h3 { font-size: 1.02rem; font-weight: 800; color: hsl(var(--foreground)); margin: 0 0 0.65rem; }
+        .ag-card ul { margin: 0; padding-left: 1.15rem; }
+        .ag-card li { color: hsl(var(--muted-foreground)); font-size: 0.93rem; line-height: 1.65; margin-bottom: 0.45rem; }
+        .ag-card li:last-child { margin-bottom: 0; }
+        .ag-list { display: flex; flex-direction: column; gap: 0.8rem; margin: 1.15rem 0 2rem; }
+        .ag-list-item { display: flex; gap: 0.95rem; align-items: flex-start; padding: 1.05rem 1.2rem; border-radius: 0.85rem; border: 1px solid hsl(var(--border)); background: hsl(var(--card)); }
+        .ag-num { flex-shrink: 0; width: 1.85rem; height: 1.85rem; border-radius: 0.5rem; background: hsl(var(--foreground)); color: hsl(var(--background)); font-weight: 800; font-size: 0.8rem; display: flex; align-items: center; justify-content: center; margin-top: 0.1rem; }
+        .ag-list-body { font-size: 0.95rem; line-height: 1.65; color: hsl(var(--muted-foreground)); }
+        .ag-list-body strong { color: hsl(var(--foreground)); }
+        .ag-cta { padding: 1.6rem 1.7rem; border-radius: 1rem; border: 1px solid hsl(var(--border)); background: hsl(var(--card)); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; margin-top: 2rem; }
+        .ag-cta-title { font-size: 1.05rem; font-weight: 700; color: hsl(var(--foreground)); margin: 0 0 0.25rem; }
+        .ag-cta-desc { font-size: 0.92rem; color: hsl(var(--muted-foreground)); margin: 0; }
+        .ag-cta-btn { display: inline-flex; align-items: center; gap: 0.45rem; font-size: 0.88rem; font-weight: 700; padding: 0.6rem 1.05rem; border-radius: 0.65rem; border: 1.5px solid hsl(var(--foreground)); background: transparent; color: hsl(var(--foreground)); text-decoration: none; white-space: nowrap; transition: background 0.15s ease, color 0.15s ease; }
+        .ag-cta-btn:hover { background: hsl(var(--foreground)); color: hsl(var(--background)); }
+        @media (max-width: 640px) {
+          .ag-hero { padding: 1.4rem 1.15rem; }
+          .ag-grid-2 { grid-template-columns: 1fr; }
+          .ag-table th, .ag-table td { padding: 0.72rem 0.78rem; font-size: 0.85rem; }
+          .ag-list-item { padding: 0.95rem; gap: 0.75rem; }
+          .ag-cta { padding: 1.35rem 1.15rem; }
+        }
+      </style>
+
+      <div class="ag-hero">
+        <div class="ag-badge">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v4"/><path d="M12 18v4"/><path d="m4.93 4.93 2.83 2.83"/><path d="m16.24 16.24 2.83 2.83"/><path d="M2 12h4"/><path d="M18 12h4"/></svg>
+          Agentic AI Guide 2026
+        </div>
+        <p>Kalau lo mampir ke halaman ini gara-gara komen <strong>AGENT</strong> di Instagram <a href="https://instagram.com/adityafakhrii" target="_blank" rel="noopener noreferrer">@adityafakhrii</a>, selamat datang!</p>
+        <p>Banyak developer maupun pemula yang masih ketuker antara <strong>AI Chatbot</strong> dan <strong>AI Agent</strong>. Ada yang mengira bikin AI Agent itu cukup ngasih <em>system prompt</em> panjang ke chatbot. Padahal, beda utamanya bukan di panjang prompt, melainkan di <strong>kemampuan mengakses tools dan menjalankan loop eksekusi sendiri sampai target tercapai</strong>.</p>
+        <p>Di halaman ini gue rangkum perbedaan praktisnya, kapan lo cukup pakai chatbot vs butuh agent, aturan aman biar agent nggak bikin kekacauan di repo, plus daftar tools dan framework AI Agent siap pakai di 2026.</p>
+      </div>
+
+      <h2 class="ag-section-title">Ringkasan Cepat: AI Chatbot vs AI Agent</h2>
+      <div class="ag-table-wrap">
+        <table class="ag-table">
+          <thead>
+            <tr>
+              <th>Aspek</th>
+              <th>AI Chatbot</th>
+              <th>AI Agent</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Alur Kerja</strong></td>
+              <td>1 putaran (Prompt → Jawaban Teks)</td>
+              <td>Loop berulang (Plan → Pakai Tools → Cek Hasil → Perbaiki)</td>
+            </tr>
+            <tr>
+              <td><strong>Akses Eksternal</strong></td>
+              <td>Terbatas di teks / chat</td>
+              <td>Bisa baca file repo, jalankan terminal, panggil API, dan cek browser</td>
+            </tr>
+            <tr>
+              <td><strong>Keterlibatan User</strong></td>
+              <td>User copy-paste dan eksekusi manual</td>
+              <td>User kasih tujuan (<em>goal</em>) lalu review hasil/diff-nya</td>
+            </tr>
+            <tr>
+              <td><strong>Cocok Untuk</strong></td>
+              <td>Brainstorm, rangkum dokumen, tanya konsep cepat</td>
+              <td>Refactor multi-file, automasi workflow, testing UI, riset mendalam</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 class="ag-section-title">4 Komponen Inti di Balik AI Agent</h2>
+      <p>Kenapa AI Agent bisa menyelesaikan tugas bertahap tanpa kita copy-paste satu per satu? Karena ada empat bagian yang bekerja bareng:</p>
+      <div class="ag-list">
+        <div class="ag-list-item">
+          <div class="ag-num">01</div>
+          <div class="ag-list-body"><strong>Model (Otak):</strong> LLM yang menganalisis tujuan, memecah langkah, dan memutuskan tool mana yang perlu dipanggil.</div>
+        </div>
+        <div class="ag-list-item">
+          <div class="ag-num">02</div>
+          <div class="ag-list-body"><strong>Memory (Konteks):</strong> Menyimpan histori langkah sebelumnya, isi file yang sudah dibaca, dan hasil eksekusi terakhir.</div>
+        </div>
+        <div class="ag-list-item">
+          <div class="ag-num">03</div>
+          <div class="ag-list-body"><strong>Tools (Tangan):</strong> Kumpulan aksi nyata seperti membaca/mengedit file, menjalankan command terminal, query API, atau mengoperasikan browser.</div>
+        </div>
+        <div class="ag-list-item">
+          <div class="ag-num">04</div>
+          <div class="ag-list-body"><strong>Loop (Eksekusi &amp; Verifikasi):</strong> Setelah tool dijalankan, agent membaca output atau error-nya. Kalau masih gagal, ia memperbaiki sendiri sampai tes lulus.</div>
+        </div>
+      </div>
+
+      <h2 class="ag-section-title">Daftar Tools &amp; Framework AI Agent untuk Developer (Plus Link Resmi)</h2>
+
+      <h3 class="ag-sub-title">1. Kategori Coding Agent (Langsung Dipakai Harian)</h3>
+      <div class="ag-table-wrap">
+        <table class="ag-table">
+          <thead>
+            <tr>
+              <th>Tool</th>
+              <th>Fokus Utama</th>
+              <th>Link Resmi</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Google Antigravity</strong></td>
+              <td>Agentic IDE untuk bangun, refactor, dan verifikasi aplikasi fullstack lintas file</td>
+              <td><a href="https://antigravity.google/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="ag-link-btn">antigravity.google <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></td>
+            </tr>
+            <tr>
+              <td><strong>Claude Code</strong></td>
+              <td>Agent coding berbasis terminal untuk analisis repo, edit kode, dan menjalankan tes</td>
+              <td><a href="https://code.claude.ai/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="ag-link-btn">code.claude.ai <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="ag-sub-title">2. Kategori Visual Workflow &amp; Automation Agent (Low-Code)</h3>
+      <div class="ag-table-wrap">
+        <table class="ag-table">
+          <thead>
+            <tr>
+              <th>Tool</th>
+              <th>Fokus Utama</th>
+              <th>Link Resmi</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>n8n</strong></td>
+              <td>Bangun AI Agent visual yang tersambung ke WhatsApp, webhook, database, dan Google Sheets</td>
+              <td><a href="https://n8n.io/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="ag-link-btn">n8n.io <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="ag-sub-title">3. Kategori Framework Coding (Buat Bikin Aplikasi AI Agent Sendiri)</h3>
+      <div class="ag-table-wrap">
+        <table class="ag-table">
+          <thead>
+            <tr>
+              <th>Framework</th>
+              <th>Bahasa</th>
+              <th>Fokus Utama</th>
+              <th>Link Resmi</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Vercel AI SDK</strong></td>
+              <td>TypeScript / JS</td>
+              <td>Tool calling, agent loop, streaming UI untuk aplikasi Next.js dan web modern</td>
+              <td><a href="https://ai-sdk.dev/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="ag-link-btn">ai-sdk.dev <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></td>
+            </tr>
+            <tr>
+              <td><strong>Google ADK (Agent Development Kit)</strong></td>
+              <td>Python / TS / Go</td>
+              <td>Framework resmi Google untuk merancang single maupun multi-agent terstruktur</td>
+              <td><a href="https://adk.dev/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="ag-link-btn">adk.dev <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></td>
+            </tr>
+            <tr>
+              <td><strong>LangGraph</strong></td>
+              <td>Python / JS</td>
+              <td>Orkestrasi alur agent berbasis <em>state graph</em> dengan kontrol siklus dan checkpoint</td>
+              <td><a href="https://www.langchain.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="ag-link-btn">langchain.com <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></td>
+            </tr>
+            <tr>
+              <td><strong>CrewAI</strong></td>
+              <td>Python</td>
+              <td>Orkestrasi beberapa agent dengan peran berbeda yang bekerja sama dalam satu pipeline</td>
+              <td><a href="https://www.crewai.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="ag-link-btn">crewai.com <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 class="ag-section-title">Kapan Cukup Pakai Chatbot vs Harus Pakai Agent?</h2>
+      <div class="ag-grid-2">
+        <div class="ag-card">
+          <h3>Cukup Pakai AI Chatbot Saat:</h3>
+          <ul>
+            <li>Lagi brainstorming ide produk atau struktur artikel.</li>
+            <li>Minta penjelasan konsep error atau merangkum PDF panjang.</li>
+            <li>Butuh draf kode potongan kecil yang mau lo tulis dan pahami sendiri.</li>
+          </ul>
+        </div>
+        <div class="ag-card">
+          <h3>Pakai AI Agent Saat:</h3>
+          <ul>
+            <li>Butuh refactor atau tambah fitur yang menyentuh banyak file sekaligus di repository.</li>
+            <li>Mau bikin automasi bisnis end-to-end (misalnya pesan masuk di WhatsApp → ekstrak data → simpan ke Sheet → balas otomatis).</li>
+            <li>Mau menjalankan build check, unit test, dan verifikasi UI berulang sampai hijau.</li>
+          </ul>
+        </div>
+      </div>
+
+      <h2 class="ag-section-title">3 Aturan Aman Biar AI Agent Gak Bikin Kekacauan</h2>
+      <div class="ag-list">
+        <div class="ag-list-item">
+          <div class="ag-num">01</div>
+          <div class="ag-list-body"><strong>Jangan kasih akses destruktif ke produksi:</strong> Pisahkan environment lokal/staging dengan database produksi, terutama saat agent punya akses terminal atau SQL.</div>
+        </div>
+        <div class="ag-list-item">
+          <div class="ag-num">02</div>
+          <div class="ag-list-body"><strong>Wajib review diff sebelum commit:</strong> Agent tetap bisa mengambil jalan pintas atau mengubah file yang tidak diminta. Selalu baca perubahan kode sebelum merge.</div>
+        </div>
+        <div class="ag-list-item">
+          <div class="ag-num">03</div>
+          <div class="ag-list-body"><strong>Batasi jumlah langkah loop dan budget token:</strong> Saat membangun agent sendiri lewat kode, selalu pasang batas <em>max steps</em> supaya agent tidak terjebak retry tanpa henti saat API error.</div>
+        </div>
+      </div>
+
+      <div class="ag-cta">
+        <div>
+          <p class="ag-cta-title">Follow @adityafakhrii</p>
+          <p class="ag-cta-desc">Untuk konten AI engineering, coding workflow, dan software development lainnya.</p>
+        </div>
+        <a href="https://instagram.com/adityafakhrii" target="_blank" rel="noopener noreferrer" class="ag-cta-btn">
+          Kunjungi @adityafakhrii
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        </a>
+      </div>
+    `,
+    date: "3 Des 2026",
+    readTime: "6 min read",
+    category: "AI & Tools",
+    author: "Aditya Fakhri Riansyah",
+    tags: ["AI Agent", "AI Chatbot", "Antigravity", "Claude Code", "n8n", "Vercel AI SDK", "Google ADK"],
+    imageSrc: "/images/blog/ai-agent-vs-ai-chatbot-2026.webp",
+    relatedPosts: ["7-ai-tools-developer-2026", "ai-tools-andalan-saat-ngajar", "template-workflow-ide-ai-coding-deploy"],
+    isoDate: "2026-12-03T09:00:00.000Z",
+  },
+
+  "ai-tools-andalan-saat-ngajar": {
+    title: "AI Tools Andalan yang Sering Gue Pakai Saat Ngajar (Plus Link Resmi)",
+    excerpt: "Daftar lengkap AI tools yang gue pakai saat menyiapkan dan membawakan kelas coding maupun AI — mulai dari Gemini, NotebookLM, open-slide x Antigravity, Lovable, Google AI Studio, n8n, Google Stitch, Excalidraw, sampai Google Flow.",
+    content: `
+      <style>
+        .ts-hero { padding: 2rem 1.85rem; border-radius: 1.15rem; background: linear-gradient(135deg, hsl(var(--muted)) 0%, hsl(var(--card)) 100%); border: 1px solid hsl(var(--border)); margin-bottom: 2.25rem; box-sizing: border-box; max-width: 100%; }
+        .ts-badge { display: inline-flex; align-items: center; gap: 0.45rem; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; padding: 0.28rem 0.75rem; border-radius: 9999px; background: hsl(var(--primary)/0.1); color: hsl(var(--primary)); margin-bottom: 0.9rem; }
+        .ts-hero p { font-size: 1.03rem; line-height: 1.72; color: hsl(var(--foreground)); margin: 0 0 0.85rem; }
+        .ts-hero p:last-child { margin-bottom: 0; }
+        .ts-hero a { color: hsl(var(--foreground)); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+        .ts-section-title { font-size: 1.38rem; font-weight: 800; color: hsl(var(--foreground)); margin: 2.5rem 0 1rem; padding-left: 0.85rem; border-left: 3.5px solid hsl(var(--foreground)); letter-spacing: -0.015em; display: flex; align-items: center; gap: 0.55rem; flex-wrap: wrap; }
+        .ts-phase-pill { display: inline-flex; align-items: center; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; padding: 0.2rem 0.6rem; border-radius: 0.4rem; background: hsl(var(--foreground)); color: hsl(var(--background)); }
+        .ts-table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid hsl(var(--border)); border-radius: 0.85rem; margin: 1.1rem 0 2rem; background: hsl(var(--card)); max-width: 100%; }
+        .ts-table { width: 100%; border-collapse: collapse; font-size: 0.89rem; text-align: left; }
+        .ts-table th { background: hsl(var(--muted)/0.75); padding: 0.82rem 0.95rem; font-weight: 700; color: hsl(var(--foreground)); border-bottom: 1px solid hsl(var(--border)); white-space: nowrap; }
+        .ts-table td { padding: 0.82rem 0.95rem; border-bottom: 1px solid hsl(var(--border)/0.6); color: hsl(var(--muted-foreground)); vertical-align: middle; line-height: 1.5; }
+        .ts-table tr:last-child td { border-bottom: none; }
+        .ts-table td strong { color: hsl(var(--foreground)); }
+        .ts-link-btn { display: inline-flex; align-items: center; gap: 0.35rem; font-size: 0.8rem; font-weight: 700; padding: 0.34rem 0.7rem; border-radius: 0.5rem; border: 1.5px solid hsl(var(--foreground)); background: transparent; color: hsl(var(--foreground)); text-decoration: none; white-space: nowrap; transition: background 0.15s ease, color 0.15s ease; }
+        .ts-link-btn:hover { background: hsl(var(--foreground)); color: hsl(var(--background)); }
+        .ts-tool-card { padding: 1.3rem 1.4rem; border-radius: 0.95rem; border: 1px solid hsl(var(--border)); background: hsl(var(--card)); margin: 0.95rem 0; box-sizing: border-box; }
+        .ts-tool-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem; margin-bottom: 0.75rem; }
+        .ts-tool-title { font-size: 1.06rem; font-weight: 800; color: hsl(var(--foreground)); margin: 0; display: flex; align-items: center; gap: 0.55rem; }
+        .ts-tool-num { display: inline-flex; align-items: center; justify-content: center; width: 1.65rem; height: 1.65rem; border-radius: 0.45rem; background: hsl(var(--foreground)); color: hsl(var(--background)); font-size: 0.76rem; font-weight: 800; }
+        .ts-tool-links { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+        .ts-tool-card p { margin: 0 0 0.65rem; color: hsl(var(--muted-foreground)); line-height: 1.65; font-size: 0.94rem; }
+        .ts-tool-card p:last-child { margin-bottom: 0; }
+        .ts-tool-card strong { color: hsl(var(--foreground)); }
+        .ts-tool-card ul { margin: 0.4rem 0 0; padding-left: 1.2rem; }
+        .ts-tool-card li { color: hsl(var(--muted-foreground)); font-size: 0.93rem; line-height: 1.65; margin-bottom: 0.38rem; }
+        .ts-tool-card li:last-child { margin-bottom: 0; }
+        .ts-tool-card a.ts-inline-link { color: hsl(var(--foreground)); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+        .ts-rules { display: flex; flex-direction: column; gap: 0.8rem; margin: 1.15rem 0 2rem; }
+        .ts-rule-item { display: flex; gap: 0.95rem; align-items: flex-start; padding: 1.05rem 1.2rem; border-radius: 0.85rem; border: 1px solid hsl(var(--border)); background: hsl(var(--card)); }
+        .ts-rule-num { flex-shrink: 0; width: 1.85rem; height: 1.85rem; border-radius: 0.5rem; background: hsl(var(--foreground)); color: hsl(var(--background)); font-weight: 800; font-size: 0.8rem; display: flex; align-items: center; justify-content: center; margin-top: 0.1rem; }
+        .ts-rule-body { font-size: 0.95rem; line-height: 1.65; color: hsl(var(--muted-foreground)); }
+        .ts-rule-body strong { color: hsl(var(--foreground)); }
+        .ts-cta { padding: 1.6rem 1.7rem; border-radius: 1rem; border: 1px solid hsl(var(--border)); background: hsl(var(--card)); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; margin-top: 2rem; }
+        .ts-cta-title { font-size: 1.05rem; font-weight: 700; color: hsl(var(--foreground)); margin: 0 0 0.25rem; }
+        .ts-cta-desc { font-size: 0.92rem; color: hsl(var(--muted-foreground)); margin: 0; }
+        .ts-cta-btn { display: inline-flex; align-items: center; gap: 0.45rem; font-size: 0.88rem; font-weight: 700; padding: 0.6rem 1.05rem; border-radius: 0.65rem; border: 1.5px solid hsl(var(--foreground)); background: transparent; color: hsl(var(--foreground)); text-decoration: none; white-space: nowrap; transition: background 0.15s ease, color 0.15s ease; }
+        .ts-cta-btn:hover { background: hsl(var(--foreground)); color: hsl(var(--background)); }
+        @media (max-width: 640px) {
+          .ts-hero { padding: 1.4rem 1.15rem; }
+          .ts-table th, .ts-table td { padding: 0.7rem 0.75rem; font-size: 0.83rem; }
+          .ts-tool-card { padding: 1.05rem 1rem; }
+          .ts-cta { padding: 1.35rem 1.15rem; }
+        }
+      </style>
+
+      <div class="ts-hero">
+        <div class="ts-badge">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          AI Teaching &amp; Workshop Stack
+        </div>
+        <p>Kalau lo mampir ke halaman ini gara-gara komen <strong>TOOLS</strong> di Instagram <a href="https://instagram.com/adityafakhrii" target="_blank" rel="noopener noreferrer">@adityafakhrii</a>, selamat datang!</p>
+        <p>Banyak yang mikir kerjaan mentor atau pembicara workshop cuma ngomong 1–2 jam di depan kelas atau Zoom. Padahal sebagian besar waktunya justru habis di tahap persiapan: riset dokumentasi terbaru, merapikan alur silabus, bikin slide presentasi, menyiapkan aplikasi demo yang benar-benar jalan saat live, sampai bikin diagram visual.</p>
+        <p>Di halaman ini gue rangkum <strong>stack AI tools lengkap yang paling sering gue pakai saat ngajar</strong>, lengkap dengan link resmi dan peran spesifiknya di tiap tahap.</p>
+      </div>
+
+      <h2 class="ts-section-title">Ringkasan AI Teaching Stack</h2>
+      <div class="ts-table-wrap">
+        <table class="ts-table">
+          <thead>
+            <tr>
+              <th>Fase</th>
+              <th>Tool</th>
+              <th>Peran Saat Ngajar</th>
+              <th>Link Resmi</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>01. Riset &amp; Silabus</strong></td>
+              <td><strong>Gemini</strong></td>
+              <td>Susun struktur kurikulum, analogi, &amp; skenario Q&amp;A</td>
+              <td><a href="https://gemini.google.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="ts-link-btn">gemini.google.com <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></td>
+            </tr>
+            <tr>
+              <td><strong>01. Riset &amp; Silabus</strong></td>
+              <td><strong>NotebookLM</strong></td>
+              <td>Bedah PDF, paper, &amp; dokumentasi resmi anti-halusinasi</td>
+              <td><a href="https://notebooklm.google.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="ts-link-btn">notebooklm.google.com <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></td>
+            </tr>
+            <tr>
+              <td><strong>02. Presentasi</strong></td>
+              <td><strong>open-slide × Antigravity</strong></td>
+              <td>Bikin deck slide React 1920×1080 bareng AI agent</td>
+              <td><a href="https://github.com/open-slide/open-slide?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="ts-link-btn">open-slide repo <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></td>
+            </tr>
+            <tr>
+              <td><strong>03. Live Demo Kelas</strong></td>
+              <td><strong>Lovable</strong></td>
+              <td>Bangun prototype aplikasi web cepat dari prompt di kelas</td>
+              <td><a href="https://lovable.dev/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="ts-link-btn">lovable.dev <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></td>
+            </tr>
+            <tr>
+              <td><strong>03. Live Demo Kelas</strong></td>
+              <td><strong>Google AI Studio</strong></td>
+              <td>Uji prompt Gemini, system instruction, &amp; API key live</td>
+              <td><a href="https://aistudio.google.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="ts-link-btn">aistudio.google.com <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></td>
+            </tr>
+            <tr>
+              <td><strong>03. Live Demo Kelas</strong></td>
+              <td><strong>n8n</strong></td>
+              <td>Demo visual workflow AI agent ke WhatsApp, webhook, &amp; sheet</td>
+              <td><a href="https://n8n.io/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="ts-link-btn">n8n.io <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></td>
+            </tr>
+            <tr>
+              <td><strong>04. Live Coding</strong></td>
+              <td><strong>Antigravity</strong></td>
+              <td>Agentic IDE untuk coding live, refactor, &amp; bedah diff</td>
+              <td><a href="https://antigravity.google/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="ts-link-btn">antigravity.google <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></td>
+            </tr>
+            <tr>
+              <td><strong>04. Live Coding</strong></td>
+              <td><strong>Google Stitch</strong></td>
+              <td>Terjemahkan desain UI menjadi implementasi kode rapi</td>
+              <td><a href="https://stitch.withgoogle.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="ts-link-btn">stitch.withgoogle.com <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></td>
+            </tr>
+            <tr>
+              <td><strong>05. Visual &amp; Media</strong></td>
+              <td><strong>Excalidraw</strong></td>
+              <td>Corat-coret diagram arsitektur &amp; alur sistem secara live</td>
+              <td><a href="https://excalidraw.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="ts-link-btn">excalidraw.com <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></td>
+            </tr>
+            <tr>
+              <td><strong>05. Visual &amp; Media</strong></td>
+              <td><strong>Google Flow</strong></td>
+              <td>Creative studio Google Labs untuk video sinematik &amp; storytelling</td>
+              <td><a href="https://flow.google/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="ts-link-btn">flow.google <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></td>
+            </tr>
+            <tr>
+              <td><strong>05. Visual &amp; Media</strong></td>
+              <td><strong>Gemini Image Gen</strong></td>
+              <td>Generate ilustrasi konsep &amp; aset visual materi presentasi</td>
+              <td><a href="https://gemini.google.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="ts-link-btn">gemini.google.com <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 class="ts-section-title"><span class="ts-phase-pill">Fase 01</span> Riset Cepat &amp; Rangkum Silabus</h2>
+      <p>Tujuan di fase ini: mengubah dokumentasi teknis yang panjang jadi alur materi yang runtut dan gampang dicerna peserta.</p>
+
+      <div class="ts-tool-card">
+        <div class="ts-tool-head">
+          <h3 class="ts-tool-title"><span class="ts-tool-num">01</span> Gemini</h3>
+          <a href="https://gemini.google.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="ts-link-btn">gemini.google.com <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+        </div>
+        <p><strong>Dipakai untuk:</strong></p>
+        <ul>
+          <li>Memecah topik teknis yang berat menjadi urutan belajar bertahap (dari konsep dasar sampai studi kasus).</li>
+          <li>Mencari analogi sederhana supaya peserta pemula atau non-IT cepat menangkap maksudnya.</li>
+          <li>Menyusun daftar pertanyaan pancingan dan antisipasi skenario Q&amp;A peserta.</li>
+        </ul>
+      </div>
+
+      <div class="ts-tool-card">
+        <div class="ts-tool-head">
+          <h3 class="ts-tool-title"><span class="ts-tool-num">02</span> NotebookLM</h3>
+          <a href="https://notebooklm.google.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="ts-link-btn">notebooklm.google.com <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+        </div>
+        <p><strong>Dipakai untuk:</strong></p>
+        <ul>
+          <li>Upload file PDF, paper, silabus, atau link dokumentasi resmi sebagai sumber utama jawaban (<em>source-grounded</em>).</li>
+          <li>Merangkum ratusan halaman referensi dengan sitasi jelas tanpa khawatir AI mengarang fakta di luar materi.</li>
+        </ul>
+      </div>
+
+      <h2 class="ts-section-title"><span class="ts-phase-pill">Fase 02</span> Bikin Slide Presentasi Bareng Agent (<code>open-slide × Antigravity</code>)</h2>
+      <p>Daripada menghabiskan berjam-jam menggeser kotak teks satu per satu di software slide konvensional, sekarang gue lebih sering pakai alur <strong>agent-native slides</strong>:</p>
+
+      <div class="ts-tool-card">
+        <div class="ts-tool-head">
+          <h3 class="ts-tool-title"><span class="ts-tool-num">03</span> open-slide × Antigravity</h3>
+          <div class="ts-tool-links">
+            <a href="https://github.com/open-slide/open-slide?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="ts-link-btn">GitHub Repo <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+            <a href="https://open-slide.dev/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="ts-link-btn">open-slide.dev <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+            <a href="https://antigravity.google/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="ts-link-btn">Antigravity <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+          </div>
+        </div>
+        <p><strong>Kenapa kepake banget saat nyiapin materi:</strong></p>
+        <ul>
+          <li><strong>Kanvas presisi 1920×1080:</strong> Setiap slide ditulis sebagai komponen React dengan skala tampilan konsisten di layar proyektor maupun share screen Zoom.</li>
+          <li><strong>Alur agent-native:</strong> Cukup arahkan struktur dan isi materi ke Antigravity, AI agent langsung menulis slide jadi komponen React lengkap dengan visualisasi kode atau diagram.</li>
+          <li><strong>Hot-reload + Comment Mode:</strong> Tinggal klik bagian slide yang perlu direvisi, kasih catatan langsung, dan agent membenarkannya dalam sekali jalan.</li>
+          <li><strong>Ekspor fleksibel:</strong> Bisa diekspor menjadi HTML interaktif, PDF siap presentasi, maupun PPTX.</li>
+        </ul>
+      </div>
+
+      <div class="prompt-portfolio-prompt-wrapper">
+        <div class="prompt-portfolio-prompt-header">
+          <div style="display: flex; align-items: center; gap: 0.65rem;">
+            <div style="display: flex; align-items: center; gap: 0.35rem;">
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #EF4444; display: inline-block;"></span>
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #F59E0B; display: inline-block;"></span>
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #10B981; display: inline-block;"></span>
+            </div>
+            <span class="prompt-portfolio-prompt-tag">Terminal / Quick Start open-slide</span>
+          </div>
+          <button type="button" class="prompt-portfolio-copy-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:-2px;margin-right:4px;"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>Copy Command
+          </button>
+        </div>
+        <pre class="prompt-portfolio-prompt">npx @open-slide/cli init my-workshop-deck
+cd my-workshop-deck
+npm run dev</pre>
+      </div>
+
+      <h2 class="ts-section-title"><span class="ts-phase-pill">Fase 03</span> Bangun Prototype Live di Depan Peserta</h2>
+      <p>Saat sesi webinar atau bootcamp berlangsung, peserta jauh lebih semangat kalau melihat aplikasi dan automasi benar-benar jalan secara langsung — bukan cuma lihat screenshot slide.</p>
+
+      <div class="ts-tool-card">
+        <div class="ts-tool-head">
+          <h3 class="ts-tool-title"><span class="ts-tool-num">04</span> Lovable</h3>
+          <a href="https://lovable.dev/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="ts-link-btn">lovable.dev <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+        </div>
+        <p><strong>Dipakai untuk:</strong> Demo cepat mengubah prompt terstruktur menjadi prototype web app utuh di depan peserta — cocok banget buat sesi <em>Vibe Coding</em> dan perancangan MVP.</p>
+      </div>
+
+      <div class="ts-tool-card">
+        <div class="ts-tool-head">
+          <h3 class="ts-tool-title"><span class="ts-tool-num">05</span> Google AI Studio</h3>
+          <a href="https://aistudio.google.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="ts-link-btn">aistudio.google.com <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+        </div>
+        <p><strong>Dipakai untuk:</strong> Menguji model Gemini, mengatur <em>system instruction</em>, mengetes <em>structured output</em>, dan menjelaskan cara membuat API key sebelum disambungkan ke kode aplikasi.</p>
+      </div>
+
+      <div class="ts-tool-card">
+        <div class="ts-tool-head">
+          <h3 class="ts-tool-title"><span class="ts-tool-num">06</span> n8n</h3>
+          <a href="https://n8n.io/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="ts-link-btn">n8n.io <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+        </div>
+        <p><strong>Dipakai untuk:</strong> Live demo alur automasi visual — misalnya menyambungkan AI agent ke WhatsApp, webhook, dan Google Sheets untuk studi kasus asisten UMKM.</p>
+      </div>
+
+      <h2 class="ts-section-title"><span class="ts-phase-pill">Fase 04</span> Eksekusi &amp; Bedah Kode Bareng AI</h2>
+      <p>Ketika workshop masuk ke sesi implementasi kode nyata di repository, dua tools ini yang jadi andalan utama:</p>
+
+      <div class="ts-tool-card">
+        <div class="ts-tool-head">
+          <h3 class="ts-tool-title"><span class="ts-tool-num">07</span> Antigravity</h3>
+          <a href="https://antigravity.google/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="ts-link-btn">antigravity.google <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+        </div>
+        <p><strong>Dipakai untuk:</strong></p>
+        <ul>
+          <li>Membuka repository project secara utuh dan mendemokan alur kerja <strong>Planning → Execution → Verification</strong>.</li>
+          <li>Menambah fitur, merapikan komponen, dan membereskan error secara live sambil menjelaskan logika diff-nya ke peserta.</li>
+        </ul>
+      </div>
+
+      <div class="ts-tool-card">
+        <div class="ts-tool-head">
+          <h3 class="ts-tool-title"><span class="ts-tool-num">08</span> Google Stitch</h3>
+          <a href="https://stitch.withgoogle.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="ts-link-btn">stitch.withgoogle.com <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+        </div>
+        <p><strong>Dipakai untuk:</strong> Menerjemahkan konsep atau desain UI antarmuka menjadi implementasi kode frontend yang rapi untuk dibedah bersama di kelas.</p>
+      </div>
+
+      <h2 class="ts-section-title"><span class="ts-phase-pill">Fase 05</span> Visual, Diagram &amp; Media Demo</h2>
+      <p>Materi teknis akan jauh lebih mudah diingat kalau tidak disajikan sebagai tembok teks semata:</p>
+
+      <div class="ts-tool-card">
+        <div class="ts-tool-head">
+          <h3 class="ts-tool-title"><span class="ts-tool-num">09</span> Excalidraw</h3>
+          <a href="https://excalidraw.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="ts-link-btn">excalidraw.com <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+        </div>
+        <p><strong>Dipakai untuk:</strong> Menggambar arsitektur sistem, relasi database, dan <em>request flow</em> secara live dengan gaya sketsa tangan yang ringan dan enak diikuti audiens.</p>
+      </div>
+
+      <div class="ts-tool-card">
+        <div class="ts-tool-head">
+          <h3 class="ts-tool-title"><span class="ts-tool-num">10</span> Google Flow</h3>
+          <div class="ts-tool-links">
+            <a href="https://flow.google/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="ts-link-btn">flow.google <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+            <a href="https://labs.google/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="ts-link-btn">labs.google <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+          </div>
+        </div>
+        <p><strong>Dipakai untuk:</strong> Creative studio AI dari Google Labs yang mengintegrasikan model <strong>Veo</strong>, <strong>Imagen</strong>, dan <strong>Gemini</strong> — gue pakai buat bikin klip video sinematik dan contoh <em>visual storytelling</em> saat membawakan sesi AI kreatif.</p>
+      </div>
+
+      <div class="ts-tool-card">
+        <div class="ts-tool-head">
+          <h3 class="ts-tool-title"><span class="ts-tool-num">11</span> Gemini Image Gen</h3>
+          <a href="https://gemini.google.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="ts-link-btn">gemini.google.com <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+        </div>
+        <p><strong>Dipakai untuk:</strong> Membuat ilustrasi konsep, thumbnail analogi, atau aset visual pendukung supaya presentasi teknis tetap segar dipandang.</p>
+      </div>
+
+      <h2 class="ts-section-title">3 Prinsip Penting: AI Ngebutin Persiapan, Bukan Gantiin Peran Mentor</h2>
+      <div class="ts-rules">
+        <div class="ts-rule-item">
+          <div class="ts-rule-num">01</div>
+          <div class="ts-rule-body"><strong>Sesuaikan contoh dengan kasus lokal:</strong> Ubah contoh generik bawaan AI menjadi studi kasus nyata yang dekat dengan peserta (warung, kampus, invoice freelancer, atau UMKM).</div>
+        </div>
+        <div class="ts-rule-item">
+          <div class="ts-rule-num">02</div>
+          <div class="ts-rule-body"><strong>Wajib uji demo sebelum kelas mulai:</strong> Jangan pernah membawa prompt atau workflow yang belum dites jalan lancar dari awal sampai akhir.</div>
+        </div>
+        <div class="ts-rule-item">
+          <div class="ts-rule-num">03</div>
+          <div class="ts-rule-body"><strong>Isi dengan cerita proyek nyata:</strong> Yang dicari audiens dari seorang mentor adalah pengalaman debugging, alasan arsitektur, dan konteks lapangan — bukan orang yang membacakan output AI kata per kata.</div>
+        </div>
+      </div>
+
+      <div class="ts-cta">
+        <div>
+          <p class="ts-cta-title">Follow @adityafakhrii</p>
+          <p class="ts-cta-desc">Untuk tips AI tools, live coding workflow, dan materi pengembangan software lainnya.</p>
+        </div>
+        <a href="https://instagram.com/adityafakhrii" target="_blank" rel="noopener noreferrer" class="ts-cta-btn">
+          Kunjungi @adityafakhrii
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        </a>
+      </div>
+    `,
+    date: "3 Des 2026",
+    readTime: "7 min read",
+    category: "AI & Tools",
+    author: "Aditya Fakhri Riansyah",
+    tags: ["AI Tools", "Gemini", "NotebookLM", "Antigravity", "open-slide", "Lovable", "n8n", "Google Stitch"],
+    imageSrc: "/images/blog/ai-tools-andalan-saat-ngajar.webp",
+    relatedPosts: ["ai-agent-vs-ai-chatbot-2026", "7-ai-tools-developer-2026", "my-ai-developer-stack-2026"],
+    isoDate: "2026-12-03T08:00:00.000Z",
+  },
+
+  "checklist-portfolio-developer-2026": {
+    title: "Checklist Portfolio Developer 2026 + Template Case Study (Bukan Sekadar CRUD)",
+    excerpt: "Panduan lengkap bikin portfolio developer di 2026 yang beneran dilirik recruiter dan client — lengkap dengan 5 contoh project live, checklist teknis, dan template README case study siap pakai.",
+    content: `
+      <style>
+        .pf-hero { padding: 2rem 1.85rem; border-radius: 1.15rem; background: linear-gradient(135deg, hsl(var(--muted)) 0%, hsl(var(--card)) 100%); border: 1px solid hsl(var(--border)); margin-bottom: 2.25rem; box-sizing: border-box; max-width: 100%; }
+        .pf-badge { display: inline-flex; align-items: center; gap: 0.45rem; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; padding: 0.28rem 0.75rem; border-radius: 9999px; background: hsl(var(--primary)/0.1); color: hsl(var(--primary)); margin-bottom: 0.9rem; }
+        .pf-hero p { font-size: 1.03rem; line-height: 1.72; color: hsl(var(--foreground)); margin: 0 0 0.85rem; }
+        .pf-hero p:last-child { margin-bottom: 0; }
+        .pf-hero a { color: hsl(var(--foreground)); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+        .pf-section-title { font-size: 1.38rem; font-weight: 800; color: hsl(var(--foreground)); margin: 2.5rem 0 1rem; padding-left: 0.85rem; border-left: 3.5px solid hsl(var(--foreground)); letter-spacing: -0.015em; }
+        .pf-sub-title { font-size: 1.06rem; font-weight: 700; color: hsl(var(--foreground)); margin: 1.65rem 0 0.7rem; display: flex; align-items: center; gap: 0.55rem; }
+        .pf-num-pill { display: inline-flex; align-items: center; justify-content: center; width: 1.65rem; height: 1.65rem; border-radius: 0.45rem; background: hsl(var(--foreground)); color: hsl(var(--background)); font-size: 0.76rem; font-weight: 800; }
+        .pf-list { display: flex; flex-direction: column; gap: 0.75rem; margin: 1rem 0 2rem; }
+        .pf-list-item { display: flex; gap: 0.9rem; align-items: flex-start; padding: 1.05rem 1.2rem; border-radius: 0.85rem; border: 1px solid hsl(var(--border)); background: hsl(var(--card)); }
+        .pf-list-body { font-size: 0.95rem; line-height: 1.65; color: hsl(var(--muted-foreground)); }
+        .pf-list-body strong { color: hsl(var(--foreground)); }
+        .pf-list-body code, .pf-check-item code, .pf-note code { font-size: 0.82rem; padding: 0.12rem 0.36rem; border-radius: 0.3rem; background: hsl(var(--muted)); color: hsl(var(--foreground)); border: 1px solid hsl(var(--border)/0.75); }
+        .pf-table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid hsl(var(--border)); border-radius: 0.85rem; margin: 1.1rem 0 2rem; background: hsl(var(--card)); max-width: 100%; }
+        .pf-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; text-align: left; }
+        .pf-table th { background: hsl(var(--muted)/0.75); padding: 0.82rem 0.95rem; font-weight: 700; color: hsl(var(--foreground)); border-bottom: 1px solid hsl(var(--border)); white-space: nowrap; }
+        .pf-table td { padding: 0.82rem 0.95rem; border-bottom: 1px solid hsl(var(--border)/0.6); color: hsl(var(--muted-foreground)); vertical-align: middle; line-height: 1.55; }
+        .pf-table tr:last-child td { border-bottom: none; }
+        .pf-table td strong { color: hsl(var(--foreground)); }
+        .pf-link-btn { display: inline-flex; align-items: center; gap: 0.35rem; font-size: 0.8rem; font-weight: 700; padding: 0.34rem 0.7rem; border-radius: 0.5rem; border: 1.5px solid hsl(var(--foreground)); background: transparent; color: hsl(var(--foreground)); text-decoration: none; white-space: nowrap; transition: background 0.15s ease, color 0.15s ease; }
+        .pf-link-btn:hover { background: hsl(var(--foreground)); color: hsl(var(--background)); }
+        .pf-checklist { display: flex; flex-direction: column; gap: 0.55rem; margin: 0.65rem 0 1.45rem; }
+        .pf-check-item { display: flex; align-items: flex-start; gap: 0.72rem; padding: 0.82rem 1rem; border-radius: 0.75rem; border: 1px solid hsl(var(--border)); background: hsl(var(--card)); cursor: pointer; transition: border-color 0.15s ease, background 0.15s ease; font-size: 0.93rem; line-height: 1.55; color: hsl(var(--foreground)); }
+        .pf-check-item:hover { border-color: hsl(var(--foreground)/0.45); background: hsl(var(--muted)/0.35); }
+        .pf-check-item input[type="checkbox"] { width: 1rem; height: 1rem; margin-top: 0.22rem; flex-shrink: 0; accent-color: hsl(var(--foreground)); cursor: pointer; }
+        .pf-check-item:has(input:checked) { opacity: 0.72; text-decoration: line-through; background: hsl(var(--muted)/0.45); }
+        .pf-note { padding: 1.3rem 1.45rem; border-radius: 0.95rem; border: 1px solid hsl(var(--border)); background: hsl(var(--muted)/0.45); margin: 1.5rem 0 2rem; font-size: 0.97rem; line-height: 1.7; color: hsl(var(--foreground)); }
+        .pf-cta { padding: 1.6rem 1.7rem; border-radius: 1rem; border: 1px solid hsl(var(--border)); background: hsl(var(--card)); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; margin-top: 1.75rem; }
+        .pf-cta-title { font-size: 1.05rem; font-weight: 700; color: hsl(var(--foreground)); margin: 0 0 0.25rem; }
+        .pf-cta-desc { font-size: 0.92rem; color: hsl(var(--muted-foreground)); margin: 0; }
+        .pf-cta-btn { display: inline-flex; align-items: center; gap: 0.45rem; font-size: 0.88rem; font-weight: 700; padding: 0.6rem 1.05rem; border-radius: 0.65rem; border: 1.5px solid hsl(var(--foreground)); background: transparent; color: hsl(var(--foreground)); text-decoration: none; white-space: nowrap; transition: background 0.15s ease, color 0.15s ease; }
+        .pf-cta-btn:hover { background: hsl(var(--foreground)); color: hsl(var(--background)); }
+        @media (max-width: 640px) {
+          .pf-hero { padding: 1.4rem 1.15rem; }
+          .pf-table th, .pf-table td { padding: 0.7rem 0.75rem; font-size: 0.83rem; }
+          .pf-list-item { padding: 0.95rem; gap: 0.75rem; }
+          .pf-cta { padding: 1.35rem 1.15rem; }
+        }
+      </style>
+
+      <div class="pf-hero">
+        <div class="pf-badge">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+          Developer Portfolio Checklist 2026
+        </div>
+        <p>Kalau lo mampir ke halaman ini gara-gara komen <strong>PORTO</strong> di Instagram <a href="https://instagram.com/adityafakhrii" target="_blank" rel="noopener noreferrer">@adityafakhrii</a>, selamat datang!</p>
+        <p>Di 2026, hampir semua AI coding tool bisa bikin aplikasi to-do list atau CRUD standar dalam hitungan menit. Akibatnya, kalau isi portfolio lo masih sebatas aplikasi latihan lokal tanpa konteks masalah nyata, recruiter dan client bakal susah membedakan mana developer yang beneran siap kerja dan mana yang cuma ikut tutorial.</p>
+        <p>Di halaman ini lo bisa langsung pakai <strong>checklist lengkap bangun portfolio developer 2026</strong> beserta <strong>template case study README</strong> yang bisa lo copy-paste ke repository GitHub lo.</p>
+      </div>
+
+      <h2 class="pf-section-title">Kenapa Portfolio Gak Harus Rumit, Tapi Harus Nyata</h2>
+      <p>Recruiter dan client nggak butuh 20 repository setengah jadi. Cukup <strong>3 project matang</strong> yang punya tiga syarat ini:</p>
+      <div class="pf-list">
+        <div class="pf-list-item">
+          <div class="pf-num-pill">01</div>
+          <div class="pf-list-body"><strong>Selesaikan Masalah Spesifik:</strong> Ada pain point nyata yang jelas siapa penggunanya.</div>
+        </div>
+        <div class="pf-list-item">
+          <div class="pf-num-pill">02</div>
+          <div class="pf-list-body"><strong>Wajib Live &amp; Bisa Dicoba Publik:</strong> Jangan cuma screenshot <code>localhost</code>. Deploy ke domain atau subdomain aktif supaya bisa diklik dalam 5 detik.</div>
+        </div>
+        <div class="pf-list-item">
+          <div class="pf-num-pill">03</div>
+          <div class="pf-list-body"><strong>Ada Case Study Jelas:</strong> Ceritakan masalah, arsitektur, keputusan teknis, dan dampak nyatanya — bukan cuma daftar library.</div>
+        </div>
+      </div>
+
+      <h2 class="pf-section-title">5 Contoh Project Nyata yang Bikin Portfolio Naik Kelas</h2>
+      <p>Berikut 5 contoh project live sebagai referensi arah pengembangan ide yang menyelesaikan masalah nyata:</p>
+      <div class="pf-table-wrap">
+        <table class="pf-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Nama Project</th>
+              <th>Link Live</th>
+              <th>Fokus Masalah &amp; Nilai Plus</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>01</strong></td>
+              <td><strong>InvoiceYuk</strong></td>
+              <td><a href="https://invoiceyuk.web.id/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="pf-link-btn">invoiceyuk.web.id <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></td>
+              <td>Generator invoice &amp; quotation PDF gratis dengan custom logo. Nilai plus: selesaikan pain point freelancer dengan UX simpel tanpa login ribet.</td>
+            </tr>
+            <tr>
+              <td><strong>02</strong></td>
+              <td><strong>GambarYuk</strong></td>
+              <td><a href="https://gambaryuk.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="pf-link-btn">gambaryuk.com <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></td>
+              <td>25+ tools olah gambar (resize, kompres, konversi, watermark, blur) tanpa login. Nilai plus: pemrosesan cepat di sisi client (<em>client-side processing</em>), nunjukin pemahaman performa web.</td>
+            </tr>
+            <tr>
+              <td><strong>03</strong></td>
+              <td><strong>ProQuoteAI</strong></td>
+              <td><a href="https://proquote.edgeone.cool/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="pf-link-btn">proquote.edgeone.cool <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></td>
+              <td>Upload brief PDF lalu AI bantu susun estimasi tim, RAB, Gantt chart, dan surat penawaran. Nilai plus: integrasi AI untuk workflow bisnis nyata, bukan sekadar wrapper chat.</td>
+            </tr>
+            <tr>
+              <td><strong>04</strong></td>
+              <td><strong>RuangAI Prompt Hub</strong></td>
+              <td><a href="https://prompt.ruangai.id/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="pf-link-btn">prompt.ruangai.id <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></td>
+              <td>Katalog ribuan prompt AI dengan pencarian cepat dan verifikasi otomatis Gemini. Nilai plus: ada moderasi AI, search cepat, dan dipakai komunitas nyata.</td>
+            </tr>
+            <tr>
+              <td><strong>05</strong></td>
+              <td><strong>AA Jersey</strong></td>
+              <td><a href="https://jerseyaa.com/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="pf-link-btn">jerseyaa.com <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></td>
+              <td>Toko online jersey sepak bola dengan hero kuat, katalog produk, dan alur belanja rapi. Nilai plus: buktiin kemampuan membangun web komersial yang layak pakai bisnis.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 class="pf-section-title">Checklist Lengkap Portfolio Developer 2026</h2>
+      <p>Gunakan checklist interaktif ini sebelum melamar kerja atau menawarkan jasa ke client:</p>
+
+      <h3 class="pf-sub-title"><span class="pf-num-pill">01</span> Seleksi &amp; Kualitas Project</h3>
+      <div class="pf-checklist">
+        <label class="pf-check-item"><input type="checkbox" /><span>Pilih maksimal <strong>3–4 project terbaik</strong> di bagian utama (sisanya arsipkan atau jadikan repo pendukung).</span></label>
+        <label class="pf-check-item"><input type="checkbox" /><span>Pastikan minimal ada <strong>1 project</strong> yang menyelesaikan masalah non-teknis/harian (UMKM, freelancer, komunitas, atau produktivitas).</span></label>
+        <label class="pf-check-item"><input type="checkbox" /><span>Pastikan tidak ada fitur "Coming Soon" yang rusak atau tombol mati saat diklik recruiter.</span></label>
+        <label class="pf-check-item"><input type="checkbox" /><span>Tambahkan akun demo / mode guest (atau <em>one-click demo</em>) kalau aplikasi butuh login, supaya penilai nggak malas nyoba.</span></label>
+      </div>
+
+      <h3 class="pf-sub-title"><span class="pf-num-pill">02</span> Live Deployment &amp; Performa</h3>
+      <div class="pf-checklist">
+        <label class="pf-check-item"><input type="checkbox" /><span>Deploy seluruh project unggulan ke URL publik aktif (Vercel, Cloudflare Pages, EdgeOne, atau VPS dengan domain rapi).</span></label>
+        <label class="pf-check-item"><input type="checkbox" /><span>Uji tampilan di viewport desktop dan mobile (pastikan tidak ada layout kepotong atau overflow horizontal).</span></label>
+        <label class="pf-check-item"><input type="checkbox" /><span>Periksa browser Console &amp; Network tab: pastikan tidak ada error 500 atau broken asset.</span></label>
+        <label class="pf-check-item"><input type="checkbox" /><span>Pastikan kecepatan loading awal ringan dan gambar sudah terkompresi.</span></label>
+      </div>
+
+      <h3 class="pf-sub-title"><span class="pf-num-pill">03</span> Keamanan &amp; Kebersihan Repo GitHub</h3>
+      <div class="pf-checklist">
+        <label class="pf-check-item"><input type="checkbox" /><span>Tidak ada file <code>.env</code>, API key, atau kredensial database yang pernah ter-commit ke GitHub.</span></label>
+        <label class="pf-check-item"><input type="checkbox" /><span>Struktur folder rapi, penamaan file konsisten, dan pesan commit jelas (hindari commit berulang seperti <code>"fix"</code>, <code>"update"</code>, <code>"asdf"</code>).</span></label>
+        <label class="pf-check-item"><input type="checkbox" /><span>Pin 3–6 repository terbaik di profil GitHub beserta deskripsi 1 kalimat dan link live demo di kolom <strong>About</strong> repo.</span></label>
+      </div>
+
+      <h3 class="pf-sub-title"><span class="pf-num-pill">04</span> Personal Website &amp; Profil</h3>
+      <div class="pf-checklist">
+        <label class="pf-check-item"><input type="checkbox" /><span>Cantumkan <strong>posisi/keahlian utama</strong> di baris paling atas (misal: Fullstack Web Developer · Next.js &amp; Laravel · AI Integration).</span></label>
+        <label class="pf-check-item"><input type="checkbox" /><span>Setiap kartu project wajib menampilkan: <strong>Masalah yang diselesaikan → Solusi → Tech Stack → Tombol Live Demo + Repo</strong>.</span></label>
+        <label class="pf-check-item"><input type="checkbox" /><span>Cantumkan kontak jelas yang gampang dihubungi (Email profesional, LinkedIn, GitHub).</span></label>
+      </div>
+
+      <h2 class="pf-section-title">Template Case Study README.md (Siap Copy-Paste)</h2>
+      <p>Pasang struktur ini di <code>README.md</code> tiap project unggulan lo supaya recruiter langsung paham cara berpikir teknis lo dalam 30 detik:</p>
+
+      <div class="prompt-portfolio-prompt-wrapper">
+        <div class="prompt-portfolio-prompt-header">
+          <div style="display: flex; align-items: center; gap: 0.65rem;">
+            <div style="display: flex; align-items: center; gap: 0.35rem;">
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #EF4444; display: inline-block;"></span>
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #F59E0B; display: inline-block;"></span>
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #10B981; display: inline-block;"></span>
+            </div>
+            <span class="prompt-portfolio-prompt-tag">Markdown / Case Study README.md</span>
+          </div>
+          <button type="button" class="prompt-portfolio-copy-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:-2px;margin-right:4px;"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>Copy Template
+          </button>
+        </div>
+        <pre class="prompt-portfolio-prompt"># Nama Project
+
+Ringkasan 1–2 kalimat tentang apa fungsi aplikasi ini dan siapa target penggunanya.
+
+- **Live Demo:** [https://domain-project-lo.com](https://domain-project-lo.com)
+- **Tech Stack:** Next.js / Laravel / Tailwind CSS / Supabase / Gemini API
+
+## 1. Masalah yang Diselesaikan
+Jelaskan pain point nyatanya sebelum aplikasi ini ada.
+Contoh: Freelancer sering buang waktu bikin format invoice manual di spreadsheet dan tampilannya berantakan saat di-export ke PDF.
+
+## 2. Solusi &amp; Fitur Utama
+- Fitur #1 dan dampaknya ke pengguna
+- Fitur #2 dan cara kerjanya secara ringkas
+- Fitur #3 (misal tanpa login / client-side processing / otomasi AI)
+
+## 3. Arsitektur &amp; Keputusan Teknis
+Jelaskan *kenapa* lo memilih stack atau pendekatan tertentu:
+- Kenapa memilih client-side processing vs backend queue?
+- Bagaimana struktur data atau alur integrasi API/AI-nya?
+- Trade-off apa yang lo ambil demi kecepatan rilis atau efisiensi biaya?
+
+## 4. Tantangan &amp; Pembelajaran
+Tulis 1–2 kendala nyata yang lo temui saat development (misalnya edge case PDF export, rate limit API, atau performa query) dan bagaimana cara lo menyelesaikannya.
+
+## 5. Cara Menjalankan di Lokal
+&#96;&#96;&#96;bash
+git clone https://github.com/username/nama-repo.git
+cd nama-repo
+npm install
+npm run dev
+&#96;&#96;&#96;</pre>
+      </div>
+
+      <h2 class="pf-section-title">Langkah Eksekusi Pekan Ini</h2>
+      <p>Kalau portfolio lo sekarang masih penuh latihan CRUD:</p>
+      <div class="pf-list">
+        <div class="pf-list-item">
+          <div class="pf-num-pill">01</div>
+          <div class="pf-list-body"><strong>Pilih 1 ide kecil</strong> yang benar-benar bisa dipakai orang lain minggu ini.</div>
+        </div>
+        <div class="pf-list-item">
+          <div class="pf-num-pill">02</div>
+          <div class="pf-list-body"><strong>Bangun versi MVP paling rapi</strong> tanpa fitur berlebihan.</div>
+        </div>
+        <div class="pf-list-item">
+          <div class="pf-num-pill">03</div>
+          <div class="pf-list-body"><strong>Deploy ke URL publik</strong>, lalu tulis <strong>README case study</strong> pakai template di atas.</div>
+        </div>
+      </div>
+
+      <div class="pf-note">
+        1 project hidup yang benar-benar bisa diklik dan dipakai orang jauh lebih bernilai di mata recruiter &amp; client dibanding 10 project CRUD yang cuma tersimpan di <code>localhost</code>.
+      </div>
+
+      <div class="pf-cta">
+        <div>
+          <p class="pf-cta-title">Follow @adityafakhrii</p>
+          <p class="pf-cta-desc">Untuk tips karier tech, AI workflow, dan software engineering lainnya.</p>
+        </div>
+        <a href="https://instagram.com/adityafakhrii" target="_blank" rel="noopener noreferrer" class="pf-cta-btn">
+          Kunjungi @adityafakhrii
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        </a>
+      </div>
+    `,
+    date: "3 Des 2026",
+    readTime: "7 min read",
+    category: "Career",
+    author: "Aditya Fakhri Riansyah",
+    tags: ["Portfolio", "Career", "GitHub", "Case Study", "Web Development", "Fullstack"],
+    imageSrc: "/images/blog/checklist-portfolio-developer-2026.webp",
+    relatedPosts: ["ide-proyek-portfolio-fullstack-ai", "personal-branding-developer-era-ai-2026", "template-workflow-ide-ai-coding-deploy"],
+    isoDate: "2026-12-03T07:00:00.000Z",
+  },
+
   "template-workflow-ide-ai-coding-deploy": {
     title: "Template Workflow End-to-End: Ide → AI → Coding → Deploy",
     excerpt: "Panduan & template siap copy-paste buat ngebangun project nyata pakai AI dari validasi ide, PRD.md, coding per slice, sampai checklist deploy tanpa muter-muter di prompt ke-20.",
