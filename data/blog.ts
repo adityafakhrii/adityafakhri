@@ -1992,7 +1992,7 @@ GEMINI_API_KEY=</pre>
     author: "Aditya Fakhri Riansyah",
     tags: ["AI Developer Stack", "Google Antigravity", "Google AI Studio", "Supabase", "Vercel", "GitGuardian", "2026"],
     imageSrc: "/images/blog/my-ai-developer-stack-2026.webp",
-    relatedPosts: ["7-ai-tools-developer-2026", "10-template-prompt-ai-coding-debugging", "roadmap-belajar-coding-2026"],
+    relatedPosts: ["7-ai-tools-developer-2026", "10-template-prompt-ai-coding-debugging", "roadmap-belajar-coding-2027"],
   },
 
   "10-template-prompt-ai-coding-debugging": {
@@ -2577,7 +2577,7 @@ Ajarkan saya konsep [topik, misal: Laravel Queue &amp; Worker / React Server Com
     relatedPosts: ["prompt-engineering-guide-2026", "my-ai-developer-stack-2026", "7-ai-tools-developer-2026"],
   },
 
-  "roadmap-belajar-coding-2026": {
+  "roadmap-belajar-coding-2027": {
     title: "Roadmap Belajar Coding dari Nol di 2027 (Realistis, Anti Tutorial Hell, & AI-Ready)",
     excerpt: "Panduan lengkap step-by-step belajar coding dari nol di era AI: mulai dari logika, HTML/CSS, JavaScript, Git, 1 framework, sampai cara sehat pakai AI sebagai co-pilot lengkap dengan resource gratis & ide mini-project.",
     content: `
@@ -3156,7 +3156,7 @@ Untuk tiap ide, jelaskan:
     category: "Web & Coding",
     author: "Aditya Fakhri Riansyah",
     tags: ["Roadmap Coding", "Belajar Coding", "Web Development", "Anti Tutorial Hell", "AI Co-Pilot", "2027"],
-    imageSrc: "/images/blog/roadmap-belajar-coding-2026.webp",
+    imageSrc: "/images/blog/roadmap-belajar-coding-2027.webp",
     relatedPosts: ["awal-perjalanan-webinar-coding-2024-2025", "website-belajar-programming-gratis", "roadmap-fullstack-developer-ai-2026"],
   },
 
@@ -3372,7 +3372,7 @@ Untuk tiap ide, jelaskan:
     author: "Aditya Fakhri Riansyah",
     tags: ["Tech Speaker", "Webinar Coding", "Career", "Soft Skill", "GDSC", "Roadmap", "2026"],
     imageSrc: "/images/blog/awal-perjalanan-webinar-coding-2024-2025.webp",
-    relatedPosts: ["roadmap-belajar-coding-2026", "bukan-cuma-jago-ngoding-4-soft-skills-mahal-developer-2026", "personal-branding-developer-era-ai-2026"],
+    relatedPosts: ["roadmap-belajar-coding-2027", "bukan-cuma-jago-ngoding-4-soft-skills-mahal-developer-2026", "personal-branding-developer-era-ai-2026"],
   },
 
   "ide-judul-skripsi-informatika-ai": {

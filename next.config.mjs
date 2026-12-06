@@ -40,6 +40,15 @@ const nextConfig = {
       "@radix-ui/react-toast",
     ],
   },
+  async redirects() {
+    return [
+      {
+        source: "/blog/roadmap-belajar-coding-2026",
+        destination: "/blog/roadmap-belajar-coding-2027",
+        permanent: true,
+      },
+    ]
+  },
   async headers() {
     return [
       // ── Security Headers (all routes) ──────────────────────
