@@ -2578,8 +2578,8 @@ Ajarkan saya konsep [topik, misal: Laravel Queue &amp; Worker / React Server Com
   },
 
   "roadmap-belajar-coding-2026": {
-    title: "Roadmap Belajar Coding dari Nol di 2026 (Realistis, Anti Tutorial Hell, & AI-Ready)",
-    excerpt: "Panduan lengkap step-by-step belajar coding dari nol di era AI: mulai dari logika, HTML/CSS, JavaScript, Git, 1 framework, hingga cara sehat pakai AI sebagai co-pilot lengkap dengan resource gratis dan prompt tutor.",
+    title: "Roadmap Belajar Coding dari Nol di 2027 (Realistis, Anti Tutorial Hell, & AI-Ready)",
+    excerpt: "Panduan lengkap step-by-step belajar coding dari nol di era AI: mulai dari logika, HTML/CSS, JavaScript, Git, 1 framework, sampai cara sehat pakai AI sebagai co-pilot lengkap dengan resource gratis & ide mini-project.",
     content: `
       <style>
         .rdm-hero { padding: 2rem 1.85rem; border-radius: 1.15rem; background: linear-gradient(135deg, hsl(var(--muted)) 0%, hsl(var(--card)) 100%); border: 1px solid hsl(var(--border)); margin-bottom: 2.25rem; box-sizing: border-box; max-width: 100%; }
@@ -2644,7 +2644,7 @@ Ajarkan saya konsep [topik, misal: Laravel Queue &amp; Worker / React Server Com
       </style>
 
       <div class="rdm-hero">
-        <div class="rdm-badge">Learning Roadmap 2026</div>
+        <div class="rdm-badge">Learning Roadmap 2027</div>
         <h2>Belajar Coding dari Nol Tanpa Terjebak Tutorial Hell</h2>
         <p>Kalau lo mampir ke halaman ini gara-gara komen <strong>ROADMAP</strong> di Instagram <a href="https://instagram.com/adityafakhrii" target="_blank" rel="noopener noreferrer">@adityafakhrii</a>, selamat datang!</p>
         <p>Banyak pemula hari ini bingung mulai dari mana. AI bisa menulis ratusan baris kode dalam hitungan detik, sementara tutorial YouTube jumlahnya ribuan. Akibatnya banyak yang terjebak di tiga pola ini:</p>
@@ -2653,7 +2653,7 @@ Ajarkan saya konsep [topik, misal: Laravel Queue &amp; Worker / React Server Com
           <li>Menonton 50 video tutorial, tetapi belum punya satu pun project yang selesai.</li>
           <li>Memakai AI untuk copy-paste kode tanpa mengerti cara kerjanya.</li>
         </ol>
-        <p style="margin-bottom:0;">Kalau hari ini gue harus mengulang belajar coding dari nol di 2026, ini peta jalan paling realistis yang bakal gue jalankan.</p>
+        <p style="margin-bottom:0;">Kalau hari ini gue harus mengulang belajar coding dari nol di 2027, ini peta jalan paling realistis yang bakal gue jalankan.</p>
       </div>
 
       <h2 class="rdm-section-title">Ringkasan Peta Jalan (6 Tahap • ~4 Bulan Fokus)</h2>
@@ -2946,7 +2946,7 @@ git push -u origin feat/nama-fitur</pre>
           </div>
           <span class="rdm-duration">Bulan 3–4</span>
         </div>
-        <p>Kesalahan paling umum pemula adalah mencoba belajar lima framework sekaligus. Cukup pilih SATU jalur dulu sampai berhasil meluncurkan satu aplikasi fullstack ke internet.</p>
+        <p>Kesalahan paling umum pemula adalah mencoba belajar 5 framework sekaligus. Di 2027, cukup pilih SATU jalur dulu sampai lo berhasil meluncurkan 1 aplikasi fullstack ke internet.</p>
         <p class="rdm-subhead">Pilih Salah Satu Jalur</p>
         <ul class="rdm-list">
           <li><strong>Jalur A (JavaScript Fullstack):</strong> Tailwind CSS + React / Next.js + TypeScript + PostgreSQL (Supabase / Neon) &rarr; deploy ke Vercel.</li>
@@ -3018,7 +3018,7 @@ git push -u origin feat/nama-fitur</pre>
         <p>Setelah mampu membaca kode, paham alur data, dan sanggup debug error dasar sendiri, barulah AI berfungsi sebagai pengganda kecepatan yang sangat efektif.</p>
         <ul class="rdm-list">
           <li><strong>Tools AI untuk dieksplor:</strong> Cursor, Claude Code, GitHub Copilot, Gemini CLI, Perplexity untuk riset, dan review diff otomatis sebelum commit.</li>
-          <li><strong>Aturan main #1:</strong> Jangan terima kode yang tidak bisa lo jelaskan ulang baris per baris.</li>
+          <li><strong>Aturan main #1 (2027):</strong> Jangan terima kode yang tidak bisa lo jelaskan ulang baris per baris.</li>
           <li><strong>Aturan main #2:</strong> Selalu mulai dari rancangan alur dan struktur data sebelum menyuruh AI menulis kode.</li>
           <li><strong>Aturan main #3:</strong> Pakai AI untuk boilerplate, unit test, refactor, dan dokumentasi; keputusan arsitektur tetap di tangan lo.</li>
         </ul>
@@ -3138,7 +3138,7 @@ Untuk tiap ide, jelaskan:
       </div>
 
       <div class="rdm-callout">
-        <p><strong>Penutup:</strong> Di 2026, peluang buat developer pemula yang mau serius belajar justru terbuka lebar, asal disiplin membangun pondasi dari awal. Mulai dari langkah kecil hari ini: buka editor lo, kerjakan satu latihan kecil, dan push ke GitHub.</p>
+        <p><strong>Penutup:</strong> Di 2027, peluang buat developer pemula yang mau serius belajar justru makin terbuka lebar, asal disiplin membangun pondasi dari awal. Mulai dari langkah kecil hari ini: buka editor lo, kerjakan satu latihan kecil, dan push ke GitHub.</p>
       </div>
 
       <div class="rdm-cta">
@@ -3150,12 +3150,12 @@ Untuk tiap ide, jelaskan:
         </a>
       </div>
     `,
-    date: "28 Nov 2026",
-    isoDate: "2026-11-28T05:00:00.000Z",
+    date: "6 Des 2026",
+    isoDate: "2026-12-06T05:00:00.000Z",
     readTime: "9 min",
     category: "Web & Coding",
     author: "Aditya Fakhri Riansyah",
-    tags: ["Roadmap Coding", "Belajar Coding", "Web Development", "Anti Tutorial Hell", "AI Co-Pilot", "2026"],
+    tags: ["Roadmap Coding", "Belajar Coding", "Web Development", "Anti Tutorial Hell", "AI Co-Pilot", "2027"],
     imageSrc: "/images/blog/roadmap-belajar-coding-2026.webp",
     relatedPosts: ["awal-perjalanan-webinar-coding-2024-2025", "website-belajar-programming-gratis", "roadmap-fullstack-developer-ai-2026"],
   },
