@@ -16,6 +16,308 @@ export type BlogPost = {
 
 const blogs: Record<string, BlogPost> = {
 
+  "tutorial-setting-router-ap-mixer-audio-digital": {
+    title: "Tutorial Setting Router Access Point Biar Jarak Jauh & Anti Putus-Putus untuk Mixer Audio Digital",
+    excerpt: "Panduan praktis setting router & Access Point (5 GHz vs 2.4 GHz, channel manual, channel width, posisi antena, hingga tips iPad/tablet) agar kontrol mixer audio digital tetap stabil dan jarak jauh saat live event.",
+    content: `
+      <style>
+        .ap-hero { padding: 2rem 1.85rem; border-radius: 1.15rem; background: linear-gradient(135deg, hsl(var(--muted)) 0%, hsl(var(--card)) 100%); border: 1px solid hsl(var(--border)); margin-bottom: 2.25rem; box-sizing: border-box; max-width: 100%; }
+        .ap-badge { display: inline-flex; align-items: center; gap: 0.45rem; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; padding: 0.28rem 0.75rem; border-radius: 9999px; background: hsl(var(--primary)/0.1); color: hsl(var(--primary)); margin-bottom: 0.9rem; }
+        .ap-hero p { font-size: 1.03rem; line-height: 1.72; color: hsl(var(--foreground)); margin: 0 0 0.85rem; }
+        .ap-hero p:last-child { margin-bottom: 0; }
+        .ap-section-title { font-size: 1.38rem; font-weight: 800; color: hsl(var(--foreground)); margin: 2.5rem 0 1rem; padding-left: 0.85rem; border-left: 3.5px solid hsl(var(--foreground)); letter-spacing: -0.015em; }
+        .ap-sub-title { font-size: 1.08rem; font-weight: 700; color: hsl(var(--foreground)); margin: 1.65rem 0 0.7rem; }
+        .ap-table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid hsl(var(--border)); border-radius: 0.85rem; margin: 1.1rem 0 1.75rem; background: hsl(var(--card)); max-width: 100%; }
+        .ap-table { width: 100%; border-collapse: collapse; font-size: 0.91rem; text-align: left; }
+        .ap-table th { background: hsl(var(--muted)/0.75); padding: 0.85rem 1rem; font-weight: 700; color: hsl(var(--foreground)); border-bottom: 1px solid hsl(var(--border)); white-space: nowrap; }
+        .ap-table td { padding: 0.85rem 1rem; border-bottom: 1px solid hsl(var(--border)/0.6); color: hsl(var(--muted-foreground)); vertical-align: top; line-height: 1.55; }
+        .ap-table tr:last-child td { border-bottom: none; }
+        .ap-table td strong { color: hsl(var(--foreground)); }
+        .ap-list { display: flex; flex-direction: column; gap: 0.8rem; margin: 1.1rem 0 1.85rem; }
+        .ap-list-item { display: flex; gap: 0.95rem; align-items: flex-start; padding: 1.05rem 1.2rem; border-radius: 0.85rem; border: 1px solid hsl(var(--border)); background: hsl(var(--card)); }
+        .ap-num { flex-shrink: 0; width: 1.85rem; height: 1.85rem; border-radius: 0.5rem; background: hsl(var(--foreground)); color: hsl(var(--background)); font-weight: 800; font-size: 0.8rem; display: flex; align-items: center; justify-content: center; margin-top: 0.1rem; }
+        .ap-list-body { font-size: 0.95rem; line-height: 1.65; color: hsl(var(--muted-foreground)); }
+        .ap-list-body strong { color: hsl(var(--foreground)); }
+        .ap-card { padding: 1.25rem 1.35rem; border-radius: 0.95rem; border: 1px solid hsl(var(--border)); background: hsl(var(--card)); margin: 0.9rem 0 1.45rem; box-sizing: border-box; }
+        .ap-card p { margin: 0 0 0.6rem; color: hsl(var(--muted-foreground)); line-height: 1.65; font-size: 0.95rem; }
+        .ap-card p:last-child { margin-bottom: 0; }
+        .ap-card ul, .ap-card ol { margin: 0.45rem 0 0; padding-left: 1.25rem; }
+        .ap-card li { color: hsl(var(--muted-foreground)); font-size: 0.94rem; line-height: 1.65; margin-bottom: 0.45rem; }
+        .ap-card li:last-child { margin-bottom: 0; }
+        .ap-card strong { color: hsl(var(--foreground)); }
+        .ap-card code, .ap-list-body code, .ap-check-item code, .ap-note code { font-size: 0.82rem; padding: 0.12rem 0.38rem; border-radius: 0.3rem; background: hsl(var(--muted)); color: hsl(var(--foreground)); border: 1px solid hsl(var(--border)/0.75); }
+        .ap-note { padding: 1.25rem 1.4rem; border-radius: 0.95rem; border: 1px solid hsl(var(--border)); background: hsl(var(--muted)/0.45); margin: 1.35rem 0 1.85rem; font-size: 0.95rem; line-height: 1.7; color: hsl(var(--foreground)); }
+        .ap-note ul { margin: 0.5rem 0 0; padding-left: 1.2rem; }
+        .ap-note li { margin-bottom: 0.35rem; color: hsl(var(--foreground)); }
+        .ap-note li:last-child { margin-bottom: 0; }
+        .ap-grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin: 1.1rem 0 1.85rem; }
+        .ap-tier { padding: 1.25rem 1.35rem; border-radius: 0.95rem; border: 1px solid hsl(var(--border)); background: hsl(var(--card)); box-sizing: border-box; }
+        .ap-tier-tag { display: inline-block; font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; padding: 0.2rem 0.55rem; border-radius: 0.4rem; background: hsl(var(--foreground)); color: hsl(var(--background)); margin-bottom: 0.65rem; }
+        .ap-tier h3 { font-size: 1.02rem; font-weight: 800; color: hsl(var(--foreground)); margin: 0 0 0.5rem; }
+        .ap-tier p { font-size: 0.93rem; line-height: 1.65; color: hsl(var(--muted-foreground)); margin: 0 0 0.6rem; }
+        .ap-tier ul { margin: 0; padding-left: 1.15rem; }
+        .ap-tier li { font-size: 0.91rem; line-height: 1.6; color: hsl(var(--muted-foreground)); margin-bottom: 0.3rem; }
+        .ap-tier li strong { color: hsl(var(--foreground)); }
+        .ap-checklist { display: flex; flex-direction: column; gap: 0.58rem; margin: 1.1rem 0 2rem; }
+        .ap-check-item { display: flex; align-items: flex-start; gap: 0.72rem; padding: 0.85rem 1rem; border-radius: 0.75rem; border: 1px solid hsl(var(--border)); background: hsl(var(--card)); cursor: pointer; transition: border-color 0.15s ease, background 0.15s ease; font-size: 0.93rem; line-height: 1.55; color: hsl(var(--foreground)); }
+        .ap-check-item:hover { border-color: hsl(var(--foreground)/0.45); background: hsl(var(--muted)/0.35); }
+        .ap-check-item input[type="checkbox"] { width: 1rem; height: 1rem; margin-top: 0.22rem; flex-shrink: 0; accent-color: hsl(var(--foreground)); cursor: pointer; }
+        .ap-check-item:has(input:checked) { opacity: 0.72; text-decoration: line-through; background: hsl(var(--muted)/0.45); }
+        .ap-cta { padding: 1.6rem 1.7rem; border-radius: 1rem; border: 1px solid hsl(var(--border)); background: hsl(var(--card)); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; margin-top: 2rem; }
+        .ap-cta-title { font-size: 1.05rem; font-weight: 700; color: hsl(var(--foreground)); margin: 0 0 0.25rem; }
+        .ap-cta-desc { font-size: 0.92rem; color: hsl(var(--muted-foreground)); margin: 0; }
+        .ap-cta-btn { display: inline-flex; align-items: center; gap: 0.45rem; font-size: 0.88rem; font-weight: 700; padding: 0.6rem 1.05rem; border-radius: 0.65rem; border: 1.5px solid hsl(var(--foreground)); background: transparent; color: hsl(var(--foreground)); text-decoration: none; white-space: nowrap; transition: background 0.15s ease, color 0.15s ease; }
+        .ap-cta-btn:hover { background: hsl(var(--foreground)); color: hsl(var(--background)); }
+        @media (max-width: 640px) {
+          .ap-hero { padding: 1.4rem 1.15rem; }
+          .ap-grid-2 { grid-template-columns: 1fr; }
+          .ap-table th, .ap-table td { padding: 0.72rem 0.78rem; font-size: 0.85rem; }
+          .ap-list-item, .ap-card, .ap-tier { padding: 1rem; }
+          .ap-cta { padding: 1.35rem 1.15rem; }
+        }
+      </style>
+
+      <div class="ap-hero">
+        <div class="ap-badge">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
+          Live Sound Networking Guide
+        </div>
+        <p>Kalau lo sering mengoperasikan mixer audio digital lewat iPad, tablet, atau laptop (seperti Behringer X32/XR18, Midas M32/MR18, Allen &amp; Heath, Soundcraft Ui24R, atau Yamaha), pasti pernah ngalamin momen paling bikin deg-degan: <strong>pas check sound aman lancar, eh begitu penonton datang penuh, koneksi Wi-Fi ke mixer malah putus-nyambung atau delay parah.</strong></p>
+        <p>Kabar baiknya, 80% kasus Wi-Fi mixer putus-putus itu <strong>bukan karena routernya rusak</strong>, melainkan karena masih pakai setting bawaan pabrik (<em>default</em>) dan posisi penempatan router yang kurang tepat.</p>
+        <p>Di artikel ini gue rangkum <strong>panduan lengkap dan praktis setting router/Access Point</strong> biar jangkauannya jauh, sinyalnya bersih, dan anti putus-putus saat acara berlangsung.</p>
+      </div>
+
+      <h2 class="ap-section-title">Kenapa Wi-Fi Mixer Digital Sering Putus Saat Acara Ramai?</h2>
+      <p>Sebelum masuk ke menu setting, pahami dulu 4 biang kerok utamanya di lapangan:</p>
+      <div class="ap-list">
+        <div class="ap-list-item">
+          <div class="ap-num">01</div>
+          <div class="ap-list-body"><strong>Interferensi 2.4 GHz dari ratusan HP penonton:</strong> Begitu venue penuh, ratusan smartphone, hotspot, Bluetooth, dan mic wireless 2.4 GHz langsung berebut frekuensi yang sama.</div>
+        </div>
+        <div class="ap-list-item">
+          <div class="ap-num">02</div>
+          <div class="ap-list-body"><strong>Sinyal diserap tubuh manusia:</strong> Tubuh manusia sebagian besar berisi air, yang sangat efektif menyerap gelombang Wi-Fi. Kalau router ditaruh rendah (di atas meja atau lantai), sinyal langsung habis terhalang penonton.</div>
+        </div>
+        <div class="ap-list-item">
+          <div class="ap-num">03</div>
+          <div class="ap-list-body"><strong>Setting bawaan <code>Auto</code>:</strong> Fitur <em>Auto Channel</em> dan <em>Smart Connect (Band Steering)</em> bisa memindahkan channel atau memaksa tablet pindah dari 5 GHz ke 2.4 GHz di tengah acara — efeknya aplikasi mixer langsung <em>disconnect</em>.</div>
+        </div>
+        <div class="ap-list-item">
+          <div class="ap-num">04</div>
+          <div class="ap-list-body"><strong>Mengandalkan Wi-Fi bawaan mixer:</strong> Beberapa mixer (misal XR18 atau Ui24R) punya Access Point internal, tapi daya pancar dan antenanya sangat terbatas. Untuk acara serius/jarak jauh, <strong>selalu gunakan router/AP eksternal</strong>.</div>
+        </div>
+      </div>
+
+      <h2 class="ap-section-title">1. Pilih Frekuensi yang Tepat: 5 GHz vs 2.4 GHz</h2>
+      <p>Banyak orang mengira 2.4 GHz selalu lebih baik karena jaraknya lebih jauh. Padahal di acara live:</p>
+      <div class="ap-table-wrap">
+        <table class="ap-table">
+          <thead>
+            <tr>
+              <th>Aspek</th>
+              <th>5 GHz (Rekomendasi Utama)</th>
+              <th>2.4 GHz (Cadangan / Banyak Tembok)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Interferensi saat ramai</strong></td>
+              <td>Sangat rendah (banyak channel bersih)</td>
+              <td>Sangat padat (cuma 3 channel bersih: 1, 6, 11)</td>
+            </tr>
+            <tr>
+              <td><strong>Stabilitas kontrol mixer</strong></td>
+              <td>Sangat stabil &amp; responsif</td>
+              <td>Rawan delay/putus saat penonton penuh</td>
+            </tr>
+            <tr>
+              <td><strong>Jarak &amp; tembus halangan</strong></td>
+              <td>Jauh asal <em>Line of Sight</em> (tanpa penghalang)</td>
+              <td>Lebih kuat menembus tembok/sekat</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="ap-note">
+        <strong>Aturan emasnya:</strong>
+        <ul>
+          <li><strong>Pisahkan nama Wi-Fi (SSID) antara 5 GHz dan 2.4 GHz</strong>, misalnya <code>FOH_MIXER_5G</code> dan <code>FOH_MIXER_2G</code>.</li>
+          <li><strong>Matikan fitur <code>Smart Connect</code> / <code>Band Steering</code></strong> supaya tablet tidak loncat-loncat band sendiri di tengah acara.</li>
+          <li>Gunakan <strong>5 GHz</strong> sebagai koneksi utama (dengan posisi router tinggi), dan simpan <strong>2.4 GHz</strong> hanya sebagai cadangan kalau terhalang tembok tebal.</li>
+        </ul>
+      </div>
+
+      <h2 class="ap-section-title">2. Setting Router / Access Point Step-by-Step</h2>
+      <p>Masuk ke halaman admin router lo lewat browser (biasanya <code>192.168.0.1</code> atau <code>192.168.1.1</code>), lalu atur bagian-bagian penting ini:</p>
+
+      <h3 class="ap-sub-title">A. Koneksi Kabel &amp; IP Address (Biar Nggak Ganti-Ganti)</h3>
+      <div class="ap-card">
+        <ol style="margin-top:0;">
+          <li>Hubungkan port <strong>Ethernet / Network</strong> dari mixer digital ke port <strong>LAN</strong> di router pakai kabel LAN Cat5e/Cat6 yang bagus.</li>
+          <li>Kalau router khusus buat mixer (tidak dicolok internet):
+            <ul>
+              <li>Gunakan <strong>Router Mode</strong> dengan <strong>DHCP Server ON</strong> agar iPad/tablet otomatis dapat IP.</li>
+              <li>Berikan <strong>Static IP / DHCP Address Reservation</strong> khusus untuk mixer (misal <code>192.168.1.10</code>) supaya alamat IP mixer selalu tetap setiap kali alat dinyalakan ulang.</li>
+              <li>Batasi DHCP Pool secukupnya saja (misal <code>192.168.1.100</code> sampai <code>192.168.1.120</code>).</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+
+      <h3 class="ap-sub-title">B. Setting Wireless (Bagian Paling Krusial)</h3>
+      <p>Ini setting yang paling berpengaruh ke jarak dan kestabilan sinyal:</p>
+      <div class="ap-list">
+        <div class="ap-list-item">
+          <div class="ap-num">01</div>
+          <div class="ap-list-body">
+            <strong>Channel: JANGAN PAKAI <code>Auto</code>!</strong><br/>
+            Scan kondisi sinyal di lokasi acara dulu pakai aplikasi <strong>WiFi Analyzer</strong> (Android) atau <strong>AirPort Utility</strong> (iOS), lalu pilih channel paling sepi secara <strong>manual</strong>:<br/>
+            • <strong>Di 2.4 GHz:</strong> Hanya pilih antara <code>1</code>, <code>6</code>, atau <code>11</code>. Jangan pilih channel di antaranya (seperti 3, 4, 8) karena justru memicu <em>adjacent-channel interference</em>.<br/>
+            • <strong>Di 5 GHz:</strong> Prioritaskan channel <strong>non-DFS</strong>, yaitu <code>36, 40, 44, 48</code> atau <code>149, 153, 157, 161</code>. Channel DFS (52–144) berisiko membuat router tiba-tiba memutus sinyal kalau mendeteksi sinyal radar di sekitar venue.
+          </div>
+        </div>
+        <div class="ap-list-item">
+          <div class="ap-num">02</div>
+          <div class="ap-list-body">
+            <strong>Channel Width (Lebar Kanal): Kunci di <code>20 MHz</code> atau <code>40 MHz</code></strong><br/>
+            Kontrol mixer digital itu <strong>tidak butuh kecepatan internet 500 Mbps</strong> — trafik datanya sangat kecil (hanya beberapa Mbps untuk fader, meter, dan parameter). Yang lo butuhkan adalah <strong>jangkauan jauh dan sinyal anti-noise</strong>.<br/>
+            • <strong>2.4 GHz:</strong> Wajib kunci di <code>20 MHz</code> (jangan Auto / 40 MHz).<br/>
+            • <strong>5 GHz:</strong> Kunci di <code>20 MHz</code> (paling jauh &amp; paling kebal noise) atau <code>40 MHz</code> (cukup lega). Hindari <code>80 MHz</code> atau <code>160 MHz</code> karena jangkauannya lebih pendek dan lebih mudah kena interferensi.
+          </div>
+        </div>
+        <div class="ap-list-item">
+          <div class="ap-num">03</div>
+          <div class="ap-list-body">
+            <strong>Transmit Power (Tx Power):</strong> Set ke <code>High</code> / <code>100%</code> supaya daya pancar maksimal untuk area luas atau outdoor.
+          </div>
+        </div>
+        <div class="ap-list-item">
+          <div class="ap-num">04</div>
+          <div class="ap-list-body">
+            <strong>Keamanan &amp; Privasi Jaringan:</strong> Gunakan <code>WPA2-PSK</code> dengan enkripsi <code>AES</code> (stabil dan kompatibel di semua iPad/Android). Hindari <em>Open Network</em> dan hindari <code>TKIP</code>. Opsional: aktifkan <strong>Hide SSID</strong> biar penonton nggak iseng mencoba konek (pastikan SSID dan password sudah tersimpan di tablet operator sebelum acara).
+          </div>
+        </div>
+        <div class="ap-list-item">
+          <div class="ap-num">05</div>
+          <div class="ap-list-body">
+            <strong>Matikan Fitur Tambahan yang Tidak Perlu:</strong> Matikan <strong>WPS</strong>, <strong>Guest Network</strong>, <strong>Smart Connect / Band Steering</strong>, dan <strong>Airtime Fairness</strong> (di beberapa router, fitur ini kadang bikin aplikasi kontrol audio terasa patah-patah di tablet lama).
+          </div>
+        </div>
+      </div>
+
+      <div class="prompt-portfolio-prompt-wrapper">
+        <div class="prompt-portfolio-prompt-header">
+          <div style="display: flex; align-items: center; gap: 0.65rem;">
+            <div style="display: flex; align-items: center; gap: 0.35rem;">
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #EF4444; display: inline-block;"></span>
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #F59E0B; display: inline-block;"></span>
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #10B981; display: inline-block;"></span>
+            </div>
+            <span class="prompt-portfolio-prompt-tag">Preset Cheat Sheet / Router FOH Mixer</span>
+          </div>
+          <button type="button" class="prompt-portfolio-copy-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:-2px;margin-right:4px;"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>Copy Preset
+          </button>
+        </div>
+        <pre class="prompt-portfolio-prompt">Router IP      : 192.168.1.1 (Router Mode, DHCP Server ON)
+Mixer Static IP: 192.168.1.10 (DHCP Address Reservation)
+DHCP Pool      : 192.168.1.100 - 192.168.1.120
+
+SSID 5 GHz     : FOH_MIXER_5G | Channel Manual Non-DFS (36/40/44/48 atau 149-161) | Width 20/40 MHz
+SSID 2.4 GHz   : FOH_MIXER_2G | Channel Manual (1, 6, atau 11) | Width 20 MHz
+Security       : WPA2-PSK (AES) | Tx Power: High (100%)
+Disable        : Smart Connect, WPS, Guest Network, Airtime Fairness</pre>
+      </div>
+
+      <h2 class="ap-section-title">3. Posisi Fisik Router &amp; Antena (Ini Penentu 50% Jarak!)</h2>
+      <p>Setting software sebagus apa pun akan percuma kalau penempatan fisik routernya salah. Ikuti 4 aturan ini di lapangan:</p>
+      <div class="ap-list">
+        <div class="ap-list-item">
+          <div class="ap-num">01</div>
+          <div class="ap-list-body"><strong>Taruh Router TINGGI (2 – 3 Meter di Atas Lantai):</strong> Pasang router di atas stand mic, tiang lighting, atau atas rak panggung yang tinggi. Tujuannya satu: <strong>Line of Sight (LOS)</strong> — antena router bisa "melihat" langsung tablet lo di FOH di atas kepala penonton.</div>
+        </div>
+        <div class="ap-list-item">
+          <div class="ap-num">02</div>
+          <div class="ap-list-body"><strong>Jangan Taruh di Dalam Hardcase / Dekat Besi &amp; Amplifier:</strong> Logam hardcase, rangka besi, dan interferensi elektromagnetik dari power amplifier/subwoofer bisa memangkas jarak sinyal hingga lebih dari setengahnya.</div>
+        </div>
+        <div class="ap-list-item">
+          <div class="ap-num">03</div>
+          <div class="ap-list-body"><strong>Arah Antena Harus Benar:</strong> Antena batang (<em>omnidirectional</em>) memancarkan sinyal menyamping <strong>seperti bentuk donat</strong>, bukan lurus keluar dari ujung atas antena. Untuk menjangkau FOH di lantai yang sama (horizontal), posisikan antena <strong>tegak lurus ke atas (vertikal)</strong>. Jangan arahkan ujung antena menunjuk ke FOH — itu justru titik <em>blind spot</em> (sinyal paling lemah).</div>
+        </div>
+        <div class="ap-list-item">
+          <div class="ap-num">04</div>
+          <div class="ap-list-body"><strong>Beri Jarak dari Receiver Mic Wireless:</strong> Jauhkan router minimal <strong>1 – 2 meter</strong> dari receiver mic wireless atau router lain supaya tidak saling mengganggu.</div>
+        </div>
+      </div>
+
+      <h2 class="ap-section-title">4. Setting Tambahan di Tablet / iPad Operator</h2>
+      <div class="ap-card">
+        <p style="color:hsl(var(--foreground));font-weight:600;">Biar koneksi dari sisi tablet juga sekokoh mungkin:</p>
+        <ul>
+          <li><strong>Nyalakan Airplane Mode, lalu hidupkan Wi-Fi saja:</strong> Mematikan sinyal seluler dan Bluetooth mengurangi interferensi radio di dalam tablet itu sendiri.</li>
+          <li><strong>Matikan <code>Auto-Join</code> di jaringan Wi-Fi lain:</strong> Supaya saat sinyal sedikit turun, iPad/Android tidak otomatis pindah ke Wi-Fi gedung atau hotspot lain.</li>
+          <li><strong>Matikan <code>Private Wi-Fi Address</code> / MAC Randomization</strong> (khusus untuk SSID mixer) jika lo mengaktifkan fitur <em>MAC Filtering</em> atau <em>DHCP Reservation</em> di router.</li>
+        </ul>
+      </div>
+
+      <h2 class="ap-section-title">5. Kapan Perlu Upgrade Hardware?</h2>
+      <div class="ap-grid-2">
+        <div class="ap-tier">
+          <span class="ap-tier-tag">Jarak 15 – 40 Meter</span>
+          <h3>Indoor / Hall / Panggung Sedang</h3>
+          <p>Router dual-band rumahan yang bagus sudah sangat cukup asal ditaruh tinggi dan disetting sesuai panduan di atas:</p>
+          <ul>
+            <li><strong>TP-Link Archer</strong> series</li>
+            <li><strong>Asus RT</strong> series</li>
+            <li><strong>MikroTik hAP ac2 / ac3</strong></li>
+          </ul>
+        </div>
+        <div class="ap-tier">
+          <span class="ap-tier-tag">Jarak 50 – 100+ Meter</span>
+          <h3>Lapangan / Outdoor / Festival</h3>
+          <p>Pertimbangkan <strong>Outdoor Access Point</strong> yang bisa dipasang tinggi di tiang lewat 1 kabel LAN (PoE):</p>
+          <ul>
+            <li><strong>Ubiquiti UniFi AC Mesh (UAP-AC-M)</strong> / UniFi Swiss Army Knife Ultra</li>
+            <li><strong>TP-Link EAP225-Outdoor</strong> / EAP610-Outdoor</li>
+            <li><strong>MikroTik Groove / Metal</strong> (antena omni eksternal)</li>
+          </ul>
+        </div>
+      </div>
+
+      <h2 class="ap-section-title">Checklist Cepat Sebelum Soundcheck</h2>
+      <p>Centang seluruh poin ini sebelum acara dimulai supaya mixing jalan tenang tanpa drama:</p>
+      <div class="ap-checklist">
+        <label class="ap-check-item"><input type="checkbox" /><span>Pakai router/AP eksternal (bukan Wi-Fi bawaan mixer).</span></label>
+        <label class="ap-check-item"><input type="checkbox" /><span>SSID 5 GHz dan 2.4 GHz dipisah (<code>Smart Connect</code> OFF).</span></label>
+        <label class="ap-check-item"><input type="checkbox" /><span>Channel diset <strong>manual</strong> setelah scan lokasi (<code>1/6/11</code> untuk 2.4 GHz; non-DFS <code>36–48</code> atau <code>149–161</code> untuk 5 GHz).</span></label>
+        <label class="ap-check-item"><input type="checkbox" /><span>Channel Width dikunci di <code>20 MHz</code> (2.4 GHz) dan <code>20/40 MHz</code> (5 GHz).</span></label>
+        <label class="ap-check-item"><input type="checkbox" /><span>Tx Power di <code>High / 100%</code>, keamanan <code>WPA2-PSK (AES)</code>.</span></label>
+        <label class="ap-check-item"><input type="checkbox" /><span>Router dipasang <strong>tinggi (2–3 meter)</strong> dengan antena <strong>tegak lurus vertikal</strong>, jauh dari hardcase besi &amp; receiver wireless.</span></label>
+        <label class="ap-check-item"><input type="checkbox" /><span>Tablet operator di <strong>Airplane Mode + Wi-Fi ON</strong> dan <code>Auto-Join</code> Wi-Fi lain dimatikan.</span></label>
+      </div>
+
+      <div class="ap-cta">
+        <div>
+          <p class="ap-cta-title">Follow @adityafakhrii</p>
+          <p class="ap-cta-desc">Semoga operasional mixing di lapangan makin tenang dan bebas drama disconnect. Punya pertanyaan soal networking, tech, atau AI? Mampir ke Instagram.</p>
+        </div>
+        <a href="https://instagram.com/adityafakhrii" target="_blank" rel="noopener noreferrer" class="ap-cta-btn">
+          Kunjungi @adityafakhrii
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        </a>
+      </div>
+    `,
+    date: "9 Des 2026",
+    readTime: "7 min read",
+    category: "Product & Workflow",
+    author: "Aditya Fakhri Riansyah",
+    tags: ["Networking", "Access Point", "Mixer Audio Digital", "Live Sound", "Wi-Fi", "Tutorial"],
+    imageSrc: "/images/blog/tutorial-setting-router-ap-mixer-audio-digital.webp",
+    relatedPosts: ["cheat-sheet-10-workflow-developer", "template-workflow-ide-ai-coding-deploy", "laptop-programming-mahasiswa-2026"],
+    isoDate: "2026-12-09T08:00:00.000Z",
+  },
+
   "ai-agent-vs-ai-chatbot-2026": {
     title: "AI Agent vs AI Chatbot: Bedanya Apa, Kapan Dipakai, dan Daftar Tools Developer 2026",
     excerpt: "Panduan praktis memahami perbedaan AI Chatbot dan AI Agent, 4 komponen inti cara kerja Agent, kapan memilih masing-masing, plus daftar tools dan framework AI Agent lengkap dengan link resminya.",
